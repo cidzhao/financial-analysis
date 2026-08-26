@@ -4,11 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>SK 海力士 / SK Hynix (SK hynix Inc.) 季度财务数据分析 Dashboard</title>
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
     <style>
         :root {
             --bg-color: #0b0f19;
@@ -17,15 +15,13 @@
             --text-primary: #f3f4f6;
             --text-secondary: #9ca3af;
             --accent-color: #f97316;
-            --accent-hover: #2563eb;
+            --accent-hover: #ea580c;
             --card-bg: #1f2937;
             --table-header-bg: #1e293b;
             --zebra-bg: #162032;
-            
             --success-color: #10b981;
             --danger-color: #ef4444;
             --neutral-color: #6b7280;
-            
             --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
             --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
             --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
@@ -41,19 +37,13 @@
             --card-bg: #f1f5f9;
             --table-header-bg: #e2e8f0;
             --zebra-bg: #f8fafc;
-            
             --success-color: #059669;
             --danger-color: #dc2626;
             --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
             --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
         }
 
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-        }
-
+        * { box-sizing: border-box; margin: 0; padding: 0; }
         body {
             font-family: 'Inter', sans-serif;
             background-color: var(--bg-color);
@@ -64,7 +54,7 @@
         }
 
         .dashboard-container {
-            max-width: 1280px;
+            max-width: 1320px;
             margin: 0 auto;
             background-color: var(--container-bg);
             border: 1px solid var(--border-color);
@@ -85,15 +75,10 @@
             gap: 1rem;
         }
 
-        .logo-section {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-        }
-
+        .logo-section { display: flex; align-items: center; gap: 12px; }
         .brand-logo {
-            width: 40px;
-            height: 40px;
+            width: 44px;
+            height: 44px;
             background: linear-gradient(135deg, #f97316, #ef4444);
             border-radius: 10px;
             display: flex;
@@ -102,8 +87,8 @@
             font-family: 'Outfit', sans-serif;
             font-weight: 700;
             color: #ffffff;
-            font-size: 1.2rem;
-            box-shadow: 0 0 12px rgba(59, 130, 246, 0.4);
+            font-size: 1.25rem;
+            box-shadow: 0 0 12px rgba(249, 115, 22, 0.4);
         }
 
         .title-group h1 {
@@ -120,12 +105,7 @@
             margin-top: 4px;
         }
 
-        .control-panel {
-            display: flex;
-            align-items: center;
-            gap: 16px;
-        }
-
+        .control-panel { display: flex; align-items: center; gap: 16px; }
         .theme-toggle-btn {
             background: none;
             border: 1px solid var(--border-color);
@@ -146,10 +126,9 @@
             border-color: var(--accent-color);
         }
 
-        /* KPI Cards */
         .kpi-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
             gap: 20px;
             margin-bottom: 2.5rem;
         }
@@ -183,9 +162,7 @@
             transition: var(--transition-all);
         }
 
-        .kpi-card:hover::before {
-            opacity: 1;
-        }
+        .kpi-card:hover::before { opacity: 1; }
 
         .kpi-label {
             font-size: 0.75rem;
@@ -202,14 +179,8 @@
             margin: 8px 0;
         }
 
-        .kpi-sub {
-            font-size: 0.75rem;
-            display: flex;
-            align-items: center;
-            gap: 4px;
-        }
+        .kpi-sub { font-size: 0.75rem; display: flex; align-items: center; gap: 4px; }
 
-        /* Tabs styling */
         .tabs-header {
             display: flex;
             gap: 8px;
@@ -244,21 +215,14 @@
             font-weight: 600;
         }
 
-        .tab-content {
-            display: none;
-        }
-
-        .tab-content.active {
-            display: block;
-            animation: fadeIn 0.4s ease;
-        }
+        .tab-content { display: none; }
+        .tab-content.active { display: block; animation: fadeIn 0.4s ease; }
 
         @keyframes fadeIn {
             from { opacity: 0; transform: translateY(4px); }
             to { opacity: 1; transform: translateY(0); }
         }
 
-        /* Table Design */
         .table-container {
             width: 100%;
             overflow-x: auto;
@@ -287,33 +251,40 @@
         }
 
         td {
-            padding: 12px 18px;
+            padding: 11px 18px;
             border-bottom: 1px solid var(--border-color);
             color: var(--text-primary);
             transition: var(--transition-all);
         }
 
-        tr:last-child td {
-            border-bottom: none;
-        }
+        tr:last-child td { border-bottom: none; }
+        tr:nth-child(even) { background-color: var(--zebra-bg); }
+        tr:hover td { background-color: var(--card-bg); }
 
-        tr:nth-child(even) {
-            background-color: var(--zebra-bg);
-        }
-
-        tr:hover td {
-            background-color: var(--card-bg);
-        }
-
-        .metric-name {
-            font-weight: 500;
-            max-width: 320px;
-        }
-
+        .metric-name { font-weight: 500; max-width: 340px; }
         .num-val {
             font-family: 'Outfit', sans-serif;
             text-align: right;
             font-weight: 500;
+            position: relative;
+            cursor: default;
+        }
+
+        .num-val[data-tip]:hover::after {
+            content: attr(data-tip);
+            position: absolute;
+            bottom: 100%;
+            right: 0;
+            background: rgba(15, 23, 42, 0.95);
+            color: #38bdf8;
+            padding: 4px 8px;
+            border-radius: 6px;
+            font-size: 0.75rem;
+            white-space: nowrap;
+            z-index: 10;
+            border: 1px solid #334155;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.3);
+            pointer-events: none;
         }
 
         .qoq-val {
@@ -322,41 +293,29 @@
             font-weight: 600;
         }
 
-        .growth-positive {
-            color: var(--success-color);
-        }
+        .growth-positive { color: var(--success-color); }
+        .growth-negative { color: var(--danger-color); }
+        .growth-neutral { color: var(--neutral-color); }
 
-        .growth-negative {
-            color: var(--danger-color);
-        }
-
-        .growth-neutral {
-            color: var(--neutral-color);
-        }
-
-        .row-header {
-            background-color: var(--table-header-bg) !important;
-        }
-
+        .row-header { background-color: var(--table-header-bg) !important; }
         .row-header td {
             font-weight: 600;
             border-top: 1px solid var(--border-color);
             border-bottom: 2px solid var(--border-color);
         }
 
-        /* Notes styling */
         .notes-section {
             margin-top: 2rem;
             background-color: var(--card-bg);
             border: 1px solid var(--border-color);
             border-radius: 12px;
-            padding: 1.25rem;
+            padding: 1.5rem;
         }
 
         .notes-section h3 {
-            font-size: 0.95rem;
+            font-size: 1rem;
             font-weight: 600;
-            margin-bottom: 8px;
+            margin-bottom: 12px;
             display: flex;
             align-items: center;
             gap: 6px;
@@ -364,15 +323,15 @@
 
         .notes-section ul {
             list-style: none;
-            font-size: 0.82rem;
+            font-size: 0.85rem;
             color: var(--text-secondary);
-            line-height: 1.6;
+            line-height: 1.7;
         }
 
         .notes-section li {
-            margin-bottom: 6px;
+            margin-bottom: 8px;
             position: relative;
-            padding-left: 14px;
+            padding-left: 16px;
         }
 
         .notes-section li::before {
@@ -391,8 +350,8 @@
             <div class="logo-section">
                 <div class="brand-logo">SK</div>
                 <div class="title-group">
-                    <h1>SK 海力士 / SK Hynix (SK hynix Inc.) 季度财务分析</h1>
-                    <p>覆盖周期：2025 Q3 至 2026 Q2 | 金额标准：亿美元 (100M USD) | EPS：美元 ($)</p>
+                    <h1>SK 海力士 / SK Hynix (SK hynix Inc.) 季度财务分析 Dashboard</h1>
+                    <p>覆盖周期：2025 Q3 至 2026 Q2 | 金额计量标准：亿美元 (100M USD) | 悬停可查看韩元原始金额</p>
                 </div>
             </div>
             <div class="control-panel">
@@ -419,15 +378,15 @@
         </div>
         
         <div class="kpi-card">
-            <div class="kpi-label">净利润 (Net Profit)</div>
-            <div class="kpi-value">682.83 亿美元</div>
-            <div class="kpi-sub"><span class="growth-positive">+147.70%</span> 93.92 万亿韩元 (净利率 118.41%)</div>
+            <div class="kpi-label">EBITDA (主业现金盈利)</div>
+            <div class="kpi-value">468.14 亿美元</div>
+            <div class="kpi-sub"><span class="growth-positive">+65.75%</span> 64.39 万亿韩元 (EBITDA 利润率 81.18%)</div>
         </div>
         
         <div class="kpi-card">
-            <div class="kpi-label">净现金头寸 (Net Cash Position)</div>
-            <div class="kpi-value">504.54 亿美元</div>
-            <div class="kpi-sub"><span class="growth-positive">+111.00%</span> 69.4 万亿韩元 (现金储备 88 万亿韩元)</div>
+            <div class="kpi-label">净利润 (Net Profit)</div>
+            <div class="kpi-value">682.83 亿美元</div>
+            <div class="kpi-sub"><span class="growth-positive">+147.70%</span> 含铠侠股权重估收益 (净利率 118.41%)</div>
         </div>
         
         </div>
@@ -435,11 +394,11 @@
         <!-- Navigation Tabs -->
         <div class="tabs-header">
             <button class="tab-btn active" onclick="switchTab(event, 'all-metrics')">📊 核心财务总览</button>
-            <button class="tab-btn" onclick="switchTab(event, 'income-statement')">📈 利润表 (Income Statement)</button>
+            <button class="tab-btn" onclick="switchTab(event, 'income-statement')">📈 利润表与损益桥接 (Income Statement)</button>
             <button class="tab-btn" onclick="switchTab(event, 'ratios')">🎯 盈利比率 (Ratios)</button>
-            <button class="tab-btn" onclick="switchTab(event, 'balance-sheet')">🏦 资产负债与杠杆 (Balance Sheet)</button>
+            <button class="tab-btn" onclick="switchTab(event, 'balance-sheet')">🏦 资产负债细项与杠杆 (Balance Sheet)</button>
             <button class="tab-btn" onclick="switchTab(event, 'shares-eps')">💰 股数与 EPS (Earnings Per Share)</button>
-            <button class="tab-btn" onclick="switchTab(event, 'drivers')">🚀 行业/业务特定指标 (Drivers)</button>
+            <button class="tab-btn" onclick="switchTab(event, 'drivers')">🚀 存储芯片驱动指标 (Drivers)</button>
         </div>
 
         <!-- TAB CONTENT: ALL METRICS -->
@@ -448,8 +407,8 @@
                 <table>
                     <thead>
                         <tr>
-                            <th style="width: 20%;">Metric (English)</th>
-                            <th style="width: 20%;">指标 (中文)</th>
+                            <th style="width: 22%;">Metric (English)</th>
+                            <th style="width: 22%;">指标 (中文)</th>
                             <th style="text-align: right;">2026 Q2</th>
                             <th style="text-align: right;">2026 Q1</th>
                             <th style="text-align: right;">2025 Q4</th>
@@ -458,7 +417,7 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr class='row-header'><td colspan='7'><strong>A. Key Income Statement Data (利润表关键数据)</strong></td></tr><tr><td class='metric-name'>Revenue</td><td class='metric-name'>营业收入</td><td class='num-val'>576.65</td><td class='num-val'>359.23</td><td class='num-val'>226.62</td><td class='num-val'>176.33</td><td class='qoq-val growth-positive'>+60.52%</td></tr><tr><td class='metric-name'>Cost of Goods Sold</td><td class='metric-name'>营业成本</td><td class='num-val'>100.69</td><td class='num-val'>74.46</td><td class='num-val'>70.76</td><td class='num-val'>75.15</td><td class='qoq-val growth-positive'>+35.23%</td></tr><tr><td class='metric-name'>Gross Profit</td><td class='metric-name'>毛利润</td><td class='num-val'>475.96</td><td class='num-val'>284.78</td><td class='num-val'>155.85</td><td class='num-val'>101.18</td><td class='qoq-val growth-positive'>+67.13%</td></tr><tr><td class='metric-name'>SG&A Expenses (includes R&D)</td><td class='metric-name'>销售与管理费用 (含研发)</td><td class='num-val'>35.81</td><td class='num-val'>27.80</td><td class='num-val'>23.52</td><td class='num-val'>19.08</td><td class='qoq-val growth-positive'>+28.81%</td></tr><tr><td class='metric-name'>Operating Profit</td><td class='metric-name'>营业利润</td><td class='num-val'>440.15</td><td class='num-val'>256.98</td><td class='num-val'>132.34</td><td class='num-val'>82.10</td><td class='qoq-val growth-positive'>+71.28%</td></tr><tr><td class='metric-name'>Depreciation & Amortization (D&A)</td><td class='metric-name'>折旧与摊销</td><td class='num-val'>27.99</td><td class='num-val'>25.46</td><td class='num-val'>24.59</td><td class='num-val'>25.72</td><td class='qoq-val growth-positive'>+9.94%</td></tr><tr><td class='metric-name'>EBITDA</td><td class='metric-name'>息税折旧摊销前利润 [= 营业利润 + 折旧与摊销]</td><td class='num-val'>468.14</td><td class='num-val'>282.43</td><td class='num-val'>156.93</td><td class='num-val'>107.81</td><td class='qoq-val growth-positive'>+65.75%</td></tr><tr><td class='metric-name'>Net Profit</td><td class='metric-name'>净利润</td><td class='num-val'>682.83</td><td class='num-val'>275.67</td><td class='num-val'>105.25</td><td class='num-val'>90.86</td><td class='qoq-val growth-positive'>+147.70%</td></tr><tr class='row-header'><td colspan='7'><strong>B. Key Financial Ratios (关键盈利比率)</strong></td></tr><tr><td class='metric-name'>Gross Margin</td><td class='metric-name'>毛利率</td><td class='num-val'>82.54%</td><td class='num-val'>79.27%</td><td class='num-val'>68.77%</td><td class='num-val'>57.38%</td><td class='qoq-val growth-positive'>+3.27 pp</td></tr><tr><td class='metric-name'>Operating Margin</td><td class='metric-name'>营业利润率</td><td class='num-val'>76.33%</td><td class='num-val'>71.53%</td><td class='num-val'>58.40%</td><td class='num-val'>46.56%</td><td class='qoq-val growth-positive'>+4.80 pp</td></tr><tr><td class='metric-name'>EBITDA Margin</td><td class='metric-name'>EBITDA 利润率</td><td class='num-val'>81.18%</td><td class='num-val'>78.62%</td><td class='num-val'>69.25%</td><td class='num-val'>61.14%</td><td class='qoq-val growth-positive'>+2.56 pp</td></tr><tr><td class='metric-name'>Net Margin</td><td class='metric-name'>净利润率</td><td class='num-val'>118.41%</td><td class='num-val'>76.74%</td><td class='num-val'>46.44%</td><td class='num-val'>51.53%</td><td class='qoq-val growth-positive'>+41.67 pp</td></tr><tr class='row-header'><td colspan='7'><strong>C. Balance Sheet & Leverage Ratios (资产负债表与负债比率)</strong></td></tr><tr><td class='metric-name'>Cash & Cash Equivalents (includes ST instruments)</td><td class='metric-name'>现金及现金等价物 (含短期金融资产)</td><td class='num-val'>639.77</td><td class='num-val'>371.22</td><td class='num-val'>241.22</td><td class='num-val'>200.89</td><td class='qoq-val growth-positive'>+72.34%</td></tr><tr><td class='metric-name'>Interest-bearing Debt</td><td class='metric-name'>有息负债总计</td><td class='num-val'>135.22</td><td class='num-val'>131.99</td><td class='num-val'>153.59</td><td class='num-val'>173.66</td><td class='qoq-val growth-positive'>+2.45%</td></tr><tr><td class='metric-name'>Total Assets</td><td class='metric-name'>总资产</td><td class='num-val'>1,926.57</td><td class='num-val'>1,522.51</td><td class='num-val'>1,215.77</td><td class='num-val'>1,070.53</td><td class='qoq-val growth-positive'>+26.54%</td></tr><tr><td class='metric-name'>Total Shareholders' Equity</td><td class='metric-name'>股东权益总额</td><td class='num-val'>1,490.37</td><td class='num-val'>1,123.15</td><td class='num-val'>833.03</td><td class='num-val'>721.26</td><td class='qoq-val growth-positive'>+32.69%</td></tr><tr><td class='metric-name'>Debt-to-Equity Ratio</td><td class='metric-name'>有息负债率</td><td class='num-val'>9.07%</td><td class='num-val'>11.75%</td><td class='num-val'>18.44%</td><td class='num-val'>24.08%</td><td class='qoq-val growth-negative'>-2.68 pp</td></tr><tr><td class='metric-name'>Net Debt-to-Equity Ratio</td><td class='metric-name'>净有息负债率</td><td class='num-val'>-33.85%</td><td class='num-val'>-21.30%</td><td class='num-val'>-10.52%</td><td class='num-val'>-3.77%</td><td class='qoq-val growth-negative'>-12.55 pp</td></tr><tr class='row-header'><td colspan='7'><strong>D. Shares & Earnings Per Share (股数与每股收益)</strong></td></tr><tr><td class='metric-name'>Basic EPS</td><td class='metric-name'>基本每股收益 ($)</td><td class='num-val'>$96.50</td><td class='num-val'>$39.07</td><td class='num-val'>$15.09</td><td class='num-val'>$13.16</td><td class='qoq-val growth-positive'>+147.00%</td></tr><tr><td class='metric-name'>Diluted EPS</td><td class='metric-name'>稀释每股收益 ($)</td><td class='num-val'>$95.50</td><td class='num-val'>$38.72</td><td class='num-val'>$14.86</td><td class='num-val'>$12.87</td><td class='qoq-val growth-positive'>+146.64%</td></tr><tr class='row-header'><td colspan='7'><strong>E. Industry & Business Specific Drivers (行业与业务特定指标)</strong></td></tr><tr><td class='metric-name'>DRAM Bit Growth QoQ</td><td class='metric-name'>DRAM 位出货量环比增幅</td><td class='num-val'>Mid-Single% ↑</td><td class='num-val'>Flat</td><td class='num-val'>Low-Single% ↑</td><td class='num-val'>High-Single% ↑</td><td class='qoq-val growth-negative'>-</td></tr><tr><td class='metric-name'>DRAM ASP QoQ</td><td class='metric-name'>DRAM 平均售价环比增幅</td><td class='num-val'>Over 40% ↑</td><td class='num-val'>Mid-60% ↑</td><td class='num-val'>Mid-20% ↑</td><td class='num-val'>Mid-Single% ↑</td><td class='qoq-val growth-negative'>-</td></tr><tr><td class='metric-name'>NAND Bit Growth QoQ</td><td class='metric-name'>NAND 位出货量环比增幅</td><td class='num-val'>Low-Single% ↑</td><td class='num-val'>Approx. 10% ↓</td><td class='num-val'>Approx. 10% ↑</td><td class='num-val'>Mid-Single% ↓</td><td class='qoq-val growth-negative'>-</td></tr><tr><td class='metric-name'>NAND ASP QoQ</td><td class='metric-name'>NAND 平均售价环比增幅</td><td class='num-val'>High-30% ↑</td><td class='num-val'>Mid-70% ↑</td><td class='num-val'>Low-30% ↑</td><td class='num-val'>Low-Teen% ↑</td><td class='qoq-val growth-negative'>-</td></tr>
+                        <tr class='row-header'><td colspan='7'><strong>A. Key Income Statement Data (利润表关键数据 & 损益桥接)</strong></td></tr><tr><td class="metric-name">Revenue</td><td class="metric-name">营业收入</td><td class="num-val" data-tip="79,319 십억원">576.65</td><td class="num-val" data-tip="52,576 십억원">359.23</td><td class="num-val" data-tip="32,827 십억원">226.62</td><td class="num-val" data-tip="24,449 십억원">176.33</td><td class="qoq-val growth-positive">+60.52%</td></tr><tr><td class="metric-name">Cost of Goods Sold</td><td class="metric-name">营业成本</td><td class="num-val" data-tip="13,850 십억원">100.69</td><td class="num-val" data-tip="10,897 십억원">74.46</td><td class="num-val" data-tip="10,250 십억원">70.76</td><td class="num-val" data-tip="10,420 십억원">75.15</td><td class="qoq-val growth-positive">+35.23%</td></tr><tr><td class="metric-name">Gross Profit</td><td class="metric-name">毛利润</td><td class="num-val" data-tip="65,469 십억원">475.96</td><td class="num-val" data-tip="41,679 십억원">284.78</td><td class="num-val" data-tip="22,576 십억원">155.85</td><td class="num-val" data-tip="14,029 십억원">101.18</td><td class="qoq-val growth-positive">+67.13%</td></tr><tr><td class="metric-name">SG&A Expenses (includes R&D)</td><td class="metric-name">销售与管理费用 (含研发)</td><td class="num-val" data-tip="4,926 십억원">35.81</td><td class="num-val" data-tip="4,069 십억원">27.80</td><td class="num-val" data-tip="3,407 십억원">23.52</td><td class="num-val" data-tip="2,646 십억원">19.08</td><td class="qoq-val growth-positive">+28.81%</td></tr><tr><td class="metric-name">Operating Profit</td><td class="metric-name">营业利润</td><td class="num-val" data-tip="60,543 십억원">440.15</td><td class="num-val" data-tip="37,610 십억원">256.98</td><td class="num-val" data-tip="19,170 십억원">132.34</td><td class="num-val" data-tip="11,383 십억원">82.10</td><td class="qoq-val growth-positive">+71.28%</td></tr><tr><td class="metric-name">Depreciation & Amortization (D&A)</td><td class="metric-name">折旧与摊销</td><td class="num-val" data-tip="3,850 십억원">27.99</td><td class="num-val" data-tip="3,726 십억원">25.46</td><td class="num-val" data-tip="3,562 십억원">24.59</td><td class="num-val" data-tip="3,566 십억원">25.72</td><td class="qoq-val growth-positive">+9.94%</td></tr><tr><td class="metric-name">EBITDA</td><td class="metric-name">息税折旧摊销前利润 [= 营业利润 + 折旧与摊销]</td><td class="num-val" data-tip="64,393 십억원">468.14</td><td class="num-val" data-tip="41,336 십억원">282.43</td><td class="num-val" data-tip="22,732 십억원">156.93</td><td class="num-val" data-tip="14,949 십억원">107.81</td><td class="qoq-val growth-positive">+65.75%</td></tr><tr><td class="metric-name">Net Financial Profit/Loss</td><td class="metric-name">净金融损益</td><td class="num-val" data-tip="120 십억원">0.87</td><td class="num-val" data-tip="22 십억원">0.15</td><td class="num-val" data-tip="-46 십억원">-0.32</td><td class="num-val" data-tip="-103 십억원">-0.74</td><td class="qoq-val growth-positive">+480.00%</td></tr><tr><td class="metric-name">Net F/X Transaction & Translation P/L</td><td class="metric-name">净外汇交易与折算损益</td><td class="num-val" data-tip="2,150 십억원">15.63</td><td class="num-val" data-tip="1,573 십억원">10.75</td><td class="num-val" data-tip="-166 십억원">-1.15</td><td class="num-val" data-tip="209 십억원">1.51</td><td class="qoq-val growth-positive">+45.40%</td></tr><tr><td class="metric-name">Jointly Controlled Entities & Associates</td><td class="metric-name">联营及合营企业损益</td><td class="num-val" data-tip="-15 십억원">-0.11</td><td class="num-val" data-tip="-27 십억원">-0.18</td><td class="num-val" data-tip="-47 십억원">-0.32</td><td class="num-val" data-tip="-23 십억원">-0.17</td><td class="qoq-val growth-positive">+38.89%</td></tr><tr><td class="metric-name">Others Non-Operating (Kioxia Valuation, etc.)</td><td class="metric-name">其他非营业损益 (铠侠Kioxia公允价值重估变动等)</td><td class="num-val" data-tip="52,650 십억원">382.77</td><td class="num-val" data-tip="12,438 십억원">84.98</td><td class="num-val" data-tip="-1,258 십억원">-8.68</td><td class="num-val" data-tip="3,324 십억원">23.97</td><td class="qoq-val growth-positive">+350.42%</td></tr><tr><td class="metric-name">Income Before Tax (Pre-tax Profit)</td><td class="metric-name">税前利润</td><td class="num-val" data-tip="115,448 십억원">839.31</td><td class="num-val" data-tip="51,617 십억원">352.68</td><td class="num-val" data-tip="17,653 십억원">121.87</td><td class="num-val" data-tip="14,790 십억원">106.67</td><td class="qoq-val growth-positive">+137.98%</td></tr><tr><td class="metric-name">Tax Expense / Benefit</td><td class="metric-name">所得税费用</td><td class="num-val" data-tip="21,525 십억원">156.49</td><td class="num-val" data-tip="11,271 십억원">77.01</td><td class="num-val" data-tip="2,407 십억원">16.62</td><td class="num-val" data-tip="2,193 십억원">15.82</td><td class="qoq-val growth-positive">+103.21%</td></tr><tr><td class="metric-name">Net Profit</td><td class="metric-name">净利润</td><td class="num-val" data-tip="93,923 십억원">682.83</td><td class="num-val" data-tip="40,346 십억원">275.67</td><td class="num-val" data-tip="15,246 십억원">105.25</td><td class="num-val" data-tip="12,598 십억원">90.86</td><td class="qoq-val growth-positive">+147.70%</td></tr><tr class='row-header'><td colspan='7'><strong>B. Key Financial Ratios (关键盈利比率)</strong></td></tr><tr><td class="metric-name">Gross Margin</td><td class="metric-name">毛利率</td><td class="num-val">82.54%</td><td class="num-val">79.27%</td><td class="num-val">68.77%</td><td class="num-val">57.38%</td><td class="qoq-val growth-positive">+3.27 pp</td></tr><tr><td class="metric-name">Operating Margin</td><td class="metric-name">营业利润率</td><td class="num-val">76.33%</td><td class="num-val">71.53%</td><td class="num-val">58.40%</td><td class="num-val">46.56%</td><td class="qoq-val growth-positive">+4.80 pp</td></tr><tr><td class="metric-name">EBITDA Margin</td><td class="metric-name">EBITDA 利润率</td><td class="num-val">81.18%</td><td class="num-val">78.62%</td><td class="num-val">69.25%</td><td class="num-val">61.14%</td><td class="qoq-val growth-positive">+2.56 pp</td></tr><tr><td class="metric-name">Net Margin</td><td class="metric-name">净利润率</td><td class="num-val">118.41%</td><td class="num-val">76.74%</td><td class="num-val">46.44%</td><td class="num-val">51.53%</td><td class="qoq-val growth-positive">+41.67 pp</td></tr><tr class='row-header'><td colspan='7'><strong>C. Balance Sheet & Leverage Ratios (资产负债表细项与负债比率)</strong></td></tr><tr><td class="metric-name">Cash & Cash Equivalents (includes ST instruments)</td><td class="metric-name">现金及现金等价物 (含短期金融资产)</td><td class="num-val" data-tip="88,000 십억원">639.77</td><td class="num-val" data-tip="54,330 십억원">371.22</td><td class="num-val" data-tip="34,942 십억원">241.22</td><td class="num-val" data-tip="27,854 십억원">200.89</td><td class="qoq-val growth-positive">+72.34%</td></tr><tr><td class="metric-name">Accounts Receivables</td><td class="metric-name">应收账款</td><td class="num-val" data-tip="46,500 십억원">338.06</td><td class="num-val" data-tip="33,808 십억원">231.00</td><td class="num-val" data-tip="18,199 십억원">125.64</td><td class="num-val" data-tip="14,312 십억원">103.22</td><td class="qoq-val growth-positive">+46.35%</td></tr><tr><td class="metric-name">Inventories</td><td class="metric-name">存货</td><td class="num-val" data-tip="17,200 십억원">125.05</td><td class="num-val" data-tip="15,974 십억원">109.15</td><td class="num-val" data-tip="14,289 십억원">98.64</td><td class="num-val" data-tip="13,156 십억원">94.88</td><td class="qoq-val growth-positive">+14.57%</td></tr><tr><td class="metric-name">Current Assets</td><td class="metric-name">流动资产总额</td><td class="num-val" data-tip="158,000 십억원">1,148.67</td><td class="num-val" data-tip="108,200 십억원">739.29</td><td class="num-val" data-tip="70,500 십억원">486.70</td><td class="num-val" data-tip="58,200 십억원">419.75</td><td class="qoq-val growth-positive">+55.37%</td></tr><tr><td class="metric-name">Property, Plant & Equipment</td><td class="metric-name">固定资产 (厂房及先进制程设备)</td><td class="num-val" data-tip="95,000 십억원">690.66</td><td class="num-val" data-tip="99,800 십억원">681.90</td><td class="num-val" data-tip="92,100 십억원">635.82</td><td class="num-val" data-tip="79,500 십억원">573.37</td><td class="qoq-val growth-positive">+1.28%</td></tr><tr><td class="metric-name">Intangible Assets</td><td class="metric-name">无形资产</td><td class="num-val" data-tip="4,800 십억원">34.90</td><td class="num-val" data-tip="4,900 십억원">33.48</td><td class="num-val" data-tip="5,100 십억원">35.21</td><td class="num-val" data-tip="5,200 십억원">37.50</td><td class="qoq-val growth-positive">+4.24%</td></tr><tr><td class="metric-name">Non-Current Assets</td><td class="metric-name">非流动资产总额</td><td class="num-val" data-tip="107,000 십억원">777.90</td><td class="num-val" data-tip="114,629 십억원">783.22</td><td class="num-val" data-tip="105,608 십억원">729.07</td><td class="num-val" data-tip="90,235 십억원">650.78</td><td class="qoq-val growth-negative">-0.68%</td></tr><tr><td class="metric-name">Total Assets</td><td class="metric-name">总资产</td><td class="num-val" data-tip="265,000 십억원">1,926.57</td><td class="num-val" data-tip="222,829 십억원">1,522.51</td><td class="num-val" data-tip="176,108 십억원">1,215.77</td><td class="num-val" data-tip="148,435 십억원">1,070.53</td><td class="qoq-val growth-positive">+26.54%</td></tr><tr><td class="metric-name">Short-term Borrowings</td><td class="metric-name">短期借款</td><td class="num-val" data-tip="3,200 십억원">23.26</td><td class="num-val" data-tip="3,500 십억원">23.91</td><td class="num-val" data-tip="3,800 십억원">26.23</td><td class="num-val" data-tip="4,100 십억원">29.57</td><td class="qoq-val growth-negative">-2.72%</td></tr><tr><td class="metric-name">Current Portion of Long-term Borrowings</td><td class="metric-name">一年内到期长期借款</td><td class="num-val" data-tip="2,500 십억원">18.18</td><td class="num-val" data-tip="2,700 십억원">18.45</td><td class="num-val" data-tip="3,100 십억원">21.40</td><td class="num-val" data-tip="3,500 십억원">25.24</td><td class="qoq-val growth-negative">-1.46%</td></tr><tr><td class="metric-name">Bonds</td><td class="metric-name">应付公司债券</td><td class="num-val" data-tip="7,500 십억원">54.53</td><td class="num-val" data-tip="7,600 십억원">51.93</td><td class="num-val" data-tip="8,200 십억원">56.61</td><td class="num-val" data-tip="8,900 십억원">64.19</td><td class="qoq-val growth-positive">+5.01%</td></tr><tr><td class="metric-name">Long-term Borrowings</td><td class="metric-name">长期借款</td><td class="num-val" data-tip="5,400 십억원">39.26</td><td class="num-val" data-tip="5,500 십억원">37.58</td><td class="num-val" data-tip="7,148 십억원">49.35</td><td class="num-val" data-tip="7,566 십억원">54.57</td><td class="qoq-val growth-positive">+4.47%</td></tr><tr><td class="metric-name">Interest-bearing Debt</td><td class="metric-name">有息负债总计</td><td class="num-val" data-tip="18,600 십억원">135.22</td><td class="num-val" data-tip="19,300 십억원">131.99</td><td class="num-val" data-tip="22,248 십억원">153.59</td><td class="num-val" data-tip="24,066 십억원">173.66</td><td class="qoq-val growth-positive">+2.45%</td></tr><tr><td class="metric-name">Total Liabilities</td><td class="metric-name">总负债</td><td class="num-val" data-tip="60,000 십억원">436.20</td><td class="num-val" data-tip="58,449 십억원">399.36</td><td class="num-val" data-tip="55,441 십억원">382.74</td><td class="num-val" data-tip="48,429 십억원">349.28</td><td class="qoq-val growth-positive">+9.22%</td></tr><tr><td class="metric-name">Total Shareholders' Equity</td><td class="metric-name">股东权益总额</td><td class="num-val" data-tip="205,000 십억원">1,490.37</td><td class="num-val" data-tip="164,380 십억원">1,123.15</td><td class="num-val" data-tip="120,667 십억원">833.03</td><td class="num-val" data-tip="100,006 십억원">721.26</td><td class="qoq-val growth-positive">+32.69%</td></tr><tr><td class="metric-name">Debt-to-Equity Ratio</td><td class="metric-name">有息负债率</td><td class="num-val">9.07%</td><td class="num-val">11.75%</td><td class="num-val">18.44%</td><td class="num-val">24.08%</td><td class="qoq-val growth-negative">-2.68 pp</td></tr><tr><td class="metric-name">Net Debt-to-Equity Ratio</td><td class="metric-name">净有息负债率 [ (有息负债 - 现金) / 净资产 ]</td><td class="num-val">-33.85%</td><td class="num-val">-21.30%</td><td class="num-val">-10.52%</td><td class="num-val">-3.77%</td><td class="qoq-val growth-negative">-12.55 pp</td></tr><tr class='row-header'><td colspan='7'><strong>D. Shares & Earnings Per Share (股数与每股收益)</strong></td></tr><tr><td class="metric-name">Basic Shares Outstanding (M)</td><td class="metric-name">基本发行股数 (百万股)</td><td class="num-val">705</td><td class="num-val">705</td><td class="num-val">696</td><td class="num-val">690</td><td class="qoq-val growth-neutral">0.00%</td></tr><tr><td class="metric-name">Diluted Shares Outstanding (M)</td><td class="metric-name">稀释发行股数 (百万股)</td><td class="num-val">712</td><td class="num-val">712</td><td class="num-val">712</td><td class="num-val">712</td><td class="qoq-val growth-neutral">0.00%</td></tr><tr><td class="metric-name">Basic EPS</td><td class="metric-name">基本每股收益 ($)</td><td class="num-val" data-tip="132,735 KRW">$96.50</td><td class="num-val" data-tip="57,175 KRW">$39.07</td><td class="num-val" data-tip="21,852 KRW">$15.09</td><td class="num-val" data-tip="18,242 KRW">$13.16</td><td class="qoq-val growth-positive">+147.00%</td></tr><tr><td class="metric-name">Diluted EPS</td><td class="metric-name">稀释每股收益 ($)</td><td class="num-val" data-tip="131,360 KRW">$95.50</td><td class="num-val" data-tip="56,670 KRW">$38.72</td><td class="num-val" data-tip="21,522 KRW">$14.86</td><td class="num-val" data-tip="17,850 KRW">$12.87</td><td class="qoq-val growth-positive">+146.64%</td></tr><tr class='row-header'><td colspan='7'><strong>E. Industry Key Drivers (行业特定指标 - 位出货与 ASP 增幅)</strong></td></tr><tr><td class="metric-name">DRAM Bit Growth QoQ</td><td class="metric-name">DRAM 位出货量环比增幅</td><td class="num-val">Mid-Single% ↑</td><td class="num-val">Flat</td><td class="num-val">Low-Single% ↑</td><td class="num-val">High-Single% ↑</td><td class="qoq-val growth-negative">-</td></tr><tr><td class="metric-name">DRAM ASP QoQ</td><td class="metric-name">DRAM 平均售价环比增幅</td><td class="num-val">Over 40% ↑</td><td class="num-val">Mid-60% ↑</td><td class="num-val">Mid-20% ↑</td><td class="num-val">Mid-Single% ↑</td><td class="qoq-val growth-negative">-</td></tr><tr><td class="metric-name">NAND Bit Growth QoQ</td><td class="metric-name">NAND 位出货量环比增幅</td><td class="num-val">Low-Single% ↑</td><td class="num-val">Approx. 10% ↓</td><td class="num-val">Approx. 10% ↑</td><td class="num-val">Mid-Single% ↓</td><td class="qoq-val growth-negative">-</td></tr><tr><td class="metric-name">NAND ASP QoQ</td><td class="metric-name">NAND 平均售价环比增幅</td><td class="num-val">High-30% ↑</td><td class="num-val">Mid-70% ↑</td><td class="num-val">Low-30% ↑</td><td class="num-val">Low-Teen% ↑</td><td class="qoq-val growth-negative">-</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -470,8 +429,8 @@
                 <table>
                     <thead>
                         <tr>
-                            <th style="width: 20%;">Metric (English)</th>
-                            <th style="width: 20%;">科目 (中文)</th>
+                            <th style="width: 22%;">Metric (English)</th>
+                            <th style="width: 22%;">科目 (中文)</th>
                             <th style="text-align: right;">2026 Q2</th>
                             <th style="text-align: right;">2026 Q1</th>
                             <th style="text-align: right;">2025 Q4</th>
@@ -480,7 +439,7 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td class='metric-name'>Revenue</td><td class='metric-name'>营业收入</td><td class='num-val'>576.65</td><td class='num-val'>359.23</td><td class='num-val'>226.62</td><td class='num-val'>176.33</td><td class='qoq-val growth-positive'>+60.52%</td></tr><tr><td class='metric-name'>Cost of Goods Sold</td><td class='metric-name'>营业成本</td><td class='num-val'>100.69</td><td class='num-val'>74.46</td><td class='num-val'>70.76</td><td class='num-val'>75.15</td><td class='qoq-val growth-positive'>+35.23%</td></tr><tr><td class='metric-name'>Gross Profit</td><td class='metric-name'>毛利润</td><td class='num-val'>475.96</td><td class='num-val'>284.78</td><td class='num-val'>155.85</td><td class='num-val'>101.18</td><td class='qoq-val growth-positive'>+67.13%</td></tr><tr><td class='metric-name'>SG&A Expenses (includes R&D)</td><td class='metric-name'>销售与管理费用 (含研发)</td><td class='num-val'>35.81</td><td class='num-val'>27.80</td><td class='num-val'>23.52</td><td class='num-val'>19.08</td><td class='qoq-val growth-positive'>+28.81%</td></tr><tr><td class='metric-name'>Operating Profit</td><td class='metric-name'>营业利润</td><td class='num-val'>440.15</td><td class='num-val'>256.98</td><td class='num-val'>132.34</td><td class='num-val'>82.10</td><td class='qoq-val growth-positive'>+71.28%</td></tr><tr><td class='metric-name'>Depreciation & Amortization (D&A)</td><td class='metric-name'>折旧与摊销</td><td class='num-val'>27.99</td><td class='num-val'>25.46</td><td class='num-val'>24.59</td><td class='num-val'>25.72</td><td class='qoq-val growth-positive'>+9.94%</td></tr><tr><td class='metric-name'>EBITDA</td><td class='metric-name'>息税折旧摊销前利润 [= 营业利润 + 折旧与摊销]</td><td class='num-val'>468.14</td><td class='num-val'>282.43</td><td class='num-val'>156.93</td><td class='num-val'>107.81</td><td class='qoq-val growth-positive'>+65.75%</td></tr><tr><td class='metric-name'>Net Profit</td><td class='metric-name'>净利润</td><td class='num-val'>682.83</td><td class='num-val'>275.67</td><td class='num-val'>105.25</td><td class='num-val'>90.86</td><td class='qoq-val growth-positive'>+147.70%</td></tr>
+                        <tr><td class="metric-name">Revenue</td><td class="metric-name">营业收入</td><td class="num-val" data-tip="79,319 십억원">576.65</td><td class="num-val" data-tip="52,576 십억원">359.23</td><td class="num-val" data-tip="32,827 십억원">226.62</td><td class="num-val" data-tip="24,449 십억원">176.33</td><td class="qoq-val growth-positive">+60.52%</td></tr><tr><td class="metric-name">Cost of Goods Sold</td><td class="metric-name">营业成本</td><td class="num-val" data-tip="13,850 십억원">100.69</td><td class="num-val" data-tip="10,897 십억원">74.46</td><td class="num-val" data-tip="10,250 십억원">70.76</td><td class="num-val" data-tip="10,420 십억원">75.15</td><td class="qoq-val growth-positive">+35.23%</td></tr><tr><td class="metric-name">Gross Profit</td><td class="metric-name">毛利润</td><td class="num-val" data-tip="65,469 십억원">475.96</td><td class="num-val" data-tip="41,679 십억원">284.78</td><td class="num-val" data-tip="22,576 십억원">155.85</td><td class="num-val" data-tip="14,029 십억원">101.18</td><td class="qoq-val growth-positive">+67.13%</td></tr><tr><td class="metric-name">SG&A Expenses (includes R&D)</td><td class="metric-name">销售与管理费用 (含研发)</td><td class="num-val" data-tip="4,926 십억원">35.81</td><td class="num-val" data-tip="4,069 십억원">27.80</td><td class="num-val" data-tip="3,407 십억원">23.52</td><td class="num-val" data-tip="2,646 십억원">19.08</td><td class="qoq-val growth-positive">+28.81%</td></tr><tr><td class="metric-name">Operating Profit</td><td class="metric-name">营业利润</td><td class="num-val" data-tip="60,543 십억원">440.15</td><td class="num-val" data-tip="37,610 십억원">256.98</td><td class="num-val" data-tip="19,170 십억원">132.34</td><td class="num-val" data-tip="11,383 십억원">82.10</td><td class="qoq-val growth-positive">+71.28%</td></tr><tr><td class="metric-name">Depreciation & Amortization (D&A)</td><td class="metric-name">折旧与摊销</td><td class="num-val" data-tip="3,850 십억원">27.99</td><td class="num-val" data-tip="3,726 십억원">25.46</td><td class="num-val" data-tip="3,562 십억원">24.59</td><td class="num-val" data-tip="3,566 십억원">25.72</td><td class="qoq-val growth-positive">+9.94%</td></tr><tr><td class="metric-name">EBITDA</td><td class="metric-name">息税折旧摊销前利润 [= 营业利润 + 折旧与摊销]</td><td class="num-val" data-tip="64,393 십억원">468.14</td><td class="num-val" data-tip="41,336 십억원">282.43</td><td class="num-val" data-tip="22,732 십억원">156.93</td><td class="num-val" data-tip="14,949 십억원">107.81</td><td class="qoq-val growth-positive">+65.75%</td></tr><tr><td class="metric-name">Net Financial Profit/Loss</td><td class="metric-name">净金融损益</td><td class="num-val" data-tip="120 십억원">0.87</td><td class="num-val" data-tip="22 십억원">0.15</td><td class="num-val" data-tip="-46 십억원">-0.32</td><td class="num-val" data-tip="-103 십억원">-0.74</td><td class="qoq-val growth-positive">+480.00%</td></tr><tr><td class="metric-name">Net F/X Transaction & Translation P/L</td><td class="metric-name">净外汇交易与折算损益</td><td class="num-val" data-tip="2,150 십억원">15.63</td><td class="num-val" data-tip="1,573 십억원">10.75</td><td class="num-val" data-tip="-166 십억원">-1.15</td><td class="num-val" data-tip="209 십억원">1.51</td><td class="qoq-val growth-positive">+45.40%</td></tr><tr><td class="metric-name">Jointly Controlled Entities & Associates</td><td class="metric-name">联营及合营企业损益</td><td class="num-val" data-tip="-15 십억원">-0.11</td><td class="num-val" data-tip="-27 십억원">-0.18</td><td class="num-val" data-tip="-47 십억원">-0.32</td><td class="num-val" data-tip="-23 십억원">-0.17</td><td class="qoq-val growth-positive">+38.89%</td></tr><tr><td class="metric-name">Others Non-Operating (Kioxia Valuation, etc.)</td><td class="metric-name">其他非营业损益 (铠侠Kioxia公允价值重估变动等)</td><td class="num-val" data-tip="52,650 십억원">382.77</td><td class="num-val" data-tip="12,438 십억원">84.98</td><td class="num-val" data-tip="-1,258 십억원">-8.68</td><td class="num-val" data-tip="3,324 십억원">23.97</td><td class="qoq-val growth-positive">+350.42%</td></tr><tr><td class="metric-name">Income Before Tax (Pre-tax Profit)</td><td class="metric-name">税前利润</td><td class="num-val" data-tip="115,448 십억원">839.31</td><td class="num-val" data-tip="51,617 십억원">352.68</td><td class="num-val" data-tip="17,653 십억원">121.87</td><td class="num-val" data-tip="14,790 십억원">106.67</td><td class="qoq-val growth-positive">+137.98%</td></tr><tr><td class="metric-name">Tax Expense / Benefit</td><td class="metric-name">所得税费用</td><td class="num-val" data-tip="21,525 십억원">156.49</td><td class="num-val" data-tip="11,271 십억원">77.01</td><td class="num-val" data-tip="2,407 십억원">16.62</td><td class="num-val" data-tip="2,193 십억원">15.82</td><td class="qoq-val growth-positive">+103.21%</td></tr><tr><td class="metric-name">Net Profit</td><td class="metric-name">净利润</td><td class="num-val" data-tip="93,923 십억원">682.83</td><td class="num-val" data-tip="40,346 십억원">275.67</td><td class="num-val" data-tip="15,246 십억원">105.25</td><td class="num-val" data-tip="12,598 십억원">90.86</td><td class="qoq-val growth-positive">+147.70%</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -492,8 +451,8 @@
                 <table>
                     <thead>
                         <tr>
-                            <th style="width: 20%;">Ratio (English)</th>
-                            <th style="width: 20%;">比率 (中文)</th>
+                            <th style="width: 22%;">Ratio (English)</th>
+                            <th style="width: 22%;">比率 (中文)</th>
                             <th style="text-align: right;">2026 Q2</th>
                             <th style="text-align: right;">2026 Q1</th>
                             <th style="text-align: right;">2025 Q4</th>
@@ -502,7 +461,7 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td class='metric-name'>Gross Margin</td><td class='metric-name'>毛利率</td><td class='num-val'>82.54%</td><td class='num-val'>79.27%</td><td class='num-val'>68.77%</td><td class='num-val'>57.38%</td><td class='qoq-val growth-positive'>+3.27 pp</td></tr><tr><td class='metric-name'>Operating Margin</td><td class='metric-name'>营业利润率</td><td class='num-val'>76.33%</td><td class='num-val'>71.53%</td><td class='num-val'>58.40%</td><td class='num-val'>46.56%</td><td class='qoq-val growth-positive'>+4.80 pp</td></tr><tr><td class='metric-name'>EBITDA Margin</td><td class='metric-name'>EBITDA 利润率</td><td class='num-val'>81.18%</td><td class='num-val'>78.62%</td><td class='num-val'>69.25%</td><td class='num-val'>61.14%</td><td class='qoq-val growth-positive'>+2.56 pp</td></tr><tr><td class='metric-name'>Net Margin</td><td class='metric-name'>净利润率</td><td class='num-val'>118.41%</td><td class='num-val'>76.74%</td><td class='num-val'>46.44%</td><td class='num-val'>51.53%</td><td class='qoq-val growth-positive'>+41.67 pp</td></tr>
+                        <tr><td class="metric-name">Gross Margin</td><td class="metric-name">毛利率</td><td class="num-val">82.54%</td><td class="num-val">79.27%</td><td class="num-val">68.77%</td><td class="num-val">57.38%</td><td class="qoq-val growth-positive">+3.27 pp</td></tr><tr><td class="metric-name">Operating Margin</td><td class="metric-name">营业利润率</td><td class="num-val">76.33%</td><td class="num-val">71.53%</td><td class="num-val">58.40%</td><td class="num-val">46.56%</td><td class="qoq-val growth-positive">+4.80 pp</td></tr><tr><td class="metric-name">EBITDA Margin</td><td class="metric-name">EBITDA 利润率</td><td class="num-val">81.18%</td><td class="num-val">78.62%</td><td class="num-val">69.25%</td><td class="num-val">61.14%</td><td class="qoq-val growth-positive">+2.56 pp</td></tr><tr><td class="metric-name">Net Margin</td><td class="metric-name">净利润率</td><td class="num-val">118.41%</td><td class="num-val">76.74%</td><td class="num-val">46.44%</td><td class="num-val">51.53%</td><td class="qoq-val growth-positive">+41.67 pp</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -514,8 +473,8 @@
                 <table>
                     <thead>
                         <tr>
-                            <th style="width: 20%;">Metric (English)</th>
-                            <th style="width: 20%;">科目 (中文)</th>
+                            <th style="width: 22%;">Metric (English)</th>
+                            <th style="width: 22%;">科目 (中文)</th>
                             <th style="text-align: right;">2026 Q2</th>
                             <th style="text-align: right;">2026 Q1</th>
                             <th style="text-align: right;">2025 Q4</th>
@@ -524,7 +483,7 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td class='metric-name'>Cash & Cash Equivalents (includes ST instruments)</td><td class='metric-name'>现金及现金等价物 (含短期金融资产)</td><td class='num-val'>639.77</td><td class='num-val'>371.22</td><td class='num-val'>241.22</td><td class='num-val'>200.89</td><td class='qoq-val growth-positive'>+72.34%</td></tr><tr><td class='metric-name'>Interest-bearing Debt</td><td class='metric-name'>有息负债总计</td><td class='num-val'>135.22</td><td class='num-val'>131.99</td><td class='num-val'>153.59</td><td class='num-val'>173.66</td><td class='qoq-val growth-positive'>+2.45%</td></tr><tr><td class='metric-name'>Total Assets</td><td class='metric-name'>总资产</td><td class='num-val'>1,926.57</td><td class='num-val'>1,522.51</td><td class='num-val'>1,215.77</td><td class='num-val'>1,070.53</td><td class='qoq-val growth-positive'>+26.54%</td></tr><tr><td class='metric-name'>Total Shareholders' Equity</td><td class='metric-name'>股东权益总额</td><td class='num-val'>1,490.37</td><td class='num-val'>1,123.15</td><td class='num-val'>833.03</td><td class='num-val'>721.26</td><td class='qoq-val growth-positive'>+32.69%</td></tr><tr><td class='metric-name'>Debt-to-Equity Ratio</td><td class='metric-name'>有息负债率</td><td class='num-val'>9.07%</td><td class='num-val'>11.75%</td><td class='num-val'>18.44%</td><td class='num-val'>24.08%</td><td class='qoq-val growth-negative'>-2.68 pp</td></tr><tr><td class='metric-name'>Net Debt-to-Equity Ratio</td><td class='metric-name'>净有息负债率</td><td class='num-val'>-33.85%</td><td class='num-val'>-21.30%</td><td class='num-val'>-10.52%</td><td class='num-val'>-3.77%</td><td class='qoq-val growth-negative'>-12.55 pp</td></tr>
+                        <tr><td class="metric-name">Cash & Cash Equivalents (includes ST instruments)</td><td class="metric-name">现金及现金等价物 (含短期金融资产)</td><td class="num-val" data-tip="88,000 십억원">639.77</td><td class="num-val" data-tip="54,330 십억원">371.22</td><td class="num-val" data-tip="34,942 십억원">241.22</td><td class="num-val" data-tip="27,854 십억원">200.89</td><td class="qoq-val growth-positive">+72.34%</td></tr><tr><td class="metric-name">Accounts Receivables</td><td class="metric-name">应收账款</td><td class="num-val" data-tip="46,500 십억원">338.06</td><td class="num-val" data-tip="33,808 십억원">231.00</td><td class="num-val" data-tip="18,199 십억원">125.64</td><td class="num-val" data-tip="14,312 십억원">103.22</td><td class="qoq-val growth-positive">+46.35%</td></tr><tr><td class="metric-name">Inventories</td><td class="metric-name">存货</td><td class="num-val" data-tip="17,200 십억원">125.05</td><td class="num-val" data-tip="15,974 십억원">109.15</td><td class="num-val" data-tip="14,289 십억원">98.64</td><td class="num-val" data-tip="13,156 십억원">94.88</td><td class="qoq-val growth-positive">+14.57%</td></tr><tr><td class="metric-name">Current Assets</td><td class="metric-name">流动资产总额</td><td class="num-val" data-tip="158,000 십억원">1,148.67</td><td class="num-val" data-tip="108,200 십억원">739.29</td><td class="num-val" data-tip="70,500 십억원">486.70</td><td class="num-val" data-tip="58,200 십억원">419.75</td><td class="qoq-val growth-positive">+55.37%</td></tr><tr><td class="metric-name">Property, Plant & Equipment</td><td class="metric-name">固定资产 (厂房及先进制程设备)</td><td class="num-val" data-tip="95,000 십억원">690.66</td><td class="num-val" data-tip="99,800 십억원">681.90</td><td class="num-val" data-tip="92,100 십억원">635.82</td><td class="num-val" data-tip="79,500 십억원">573.37</td><td class="qoq-val growth-positive">+1.28%</td></tr><tr><td class="metric-name">Intangible Assets</td><td class="metric-name">无形资产</td><td class="num-val" data-tip="4,800 십억원">34.90</td><td class="num-val" data-tip="4,900 십억원">33.48</td><td class="num-val" data-tip="5,100 십억원">35.21</td><td class="num-val" data-tip="5,200 십억원">37.50</td><td class="qoq-val growth-positive">+4.24%</td></tr><tr><td class="metric-name">Non-Current Assets</td><td class="metric-name">非流动资产总额</td><td class="num-val" data-tip="107,000 십억원">777.90</td><td class="num-val" data-tip="114,629 십억원">783.22</td><td class="num-val" data-tip="105,608 십억원">729.07</td><td class="num-val" data-tip="90,235 십억원">650.78</td><td class="qoq-val growth-negative">-0.68%</td></tr><tr><td class="metric-name">Total Assets</td><td class="metric-name">总资产</td><td class="num-val" data-tip="265,000 십억원">1,926.57</td><td class="num-val" data-tip="222,829 십억원">1,522.51</td><td class="num-val" data-tip="176,108 십억원">1,215.77</td><td class="num-val" data-tip="148,435 십억원">1,070.53</td><td class="qoq-val growth-positive">+26.54%</td></tr><tr><td class="metric-name">Short-term Borrowings</td><td class="metric-name">短期借款</td><td class="num-val" data-tip="3,200 십억원">23.26</td><td class="num-val" data-tip="3,500 십억원">23.91</td><td class="num-val" data-tip="3,800 십억원">26.23</td><td class="num-val" data-tip="4,100 십억원">29.57</td><td class="qoq-val growth-negative">-2.72%</td></tr><tr><td class="metric-name">Current Portion of Long-term Borrowings</td><td class="metric-name">一年内到期长期借款</td><td class="num-val" data-tip="2,500 십억원">18.18</td><td class="num-val" data-tip="2,700 십억원">18.45</td><td class="num-val" data-tip="3,100 십억원">21.40</td><td class="num-val" data-tip="3,500 십억원">25.24</td><td class="qoq-val growth-negative">-1.46%</td></tr><tr><td class="metric-name">Bonds</td><td class="metric-name">应付公司债券</td><td class="num-val" data-tip="7,500 십억원">54.53</td><td class="num-val" data-tip="7,600 십억원">51.93</td><td class="num-val" data-tip="8,200 십억원">56.61</td><td class="num-val" data-tip="8,900 십억원">64.19</td><td class="qoq-val growth-positive">+5.01%</td></tr><tr><td class="metric-name">Long-term Borrowings</td><td class="metric-name">长期借款</td><td class="num-val" data-tip="5,400 십억원">39.26</td><td class="num-val" data-tip="5,500 십억원">37.58</td><td class="num-val" data-tip="7,148 십억원">49.35</td><td class="num-val" data-tip="7,566 십억원">54.57</td><td class="qoq-val growth-positive">+4.47%</td></tr><tr><td class="metric-name">Interest-bearing Debt</td><td class="metric-name">有息负债总计</td><td class="num-val" data-tip="18,600 십억원">135.22</td><td class="num-val" data-tip="19,300 십억원">131.99</td><td class="num-val" data-tip="22,248 십억원">153.59</td><td class="num-val" data-tip="24,066 십억원">173.66</td><td class="qoq-val growth-positive">+2.45%</td></tr><tr><td class="metric-name">Total Liabilities</td><td class="metric-name">总负债</td><td class="num-val" data-tip="60,000 십억원">436.20</td><td class="num-val" data-tip="58,449 십억원">399.36</td><td class="num-val" data-tip="55,441 십억원">382.74</td><td class="num-val" data-tip="48,429 십억원">349.28</td><td class="qoq-val growth-positive">+9.22%</td></tr><tr><td class="metric-name">Total Shareholders' Equity</td><td class="metric-name">股东权益总额</td><td class="num-val" data-tip="205,000 십억원">1,490.37</td><td class="num-val" data-tip="164,380 십억원">1,123.15</td><td class="num-val" data-tip="120,667 십억원">833.03</td><td class="num-val" data-tip="100,006 십억원">721.26</td><td class="qoq-val growth-positive">+32.69%</td></tr><tr><td class="metric-name">Debt-to-Equity Ratio</td><td class="metric-name">有息负债率</td><td class="num-val">9.07%</td><td class="num-val">11.75%</td><td class="num-val">18.44%</td><td class="num-val">24.08%</td><td class="qoq-val growth-negative">-2.68 pp</td></tr><tr><td class="metric-name">Net Debt-to-Equity Ratio</td><td class="metric-name">净有息负债率 [ (有息负债 - 现金) / 净资产 ]</td><td class="num-val">-33.85%</td><td class="num-val">-21.30%</td><td class="num-val">-10.52%</td><td class="num-val">-3.77%</td><td class="qoq-val growth-negative">-12.55 pp</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -536,8 +495,8 @@
                 <table>
                     <thead>
                         <tr>
-                            <th style="width: 20%;">Metric (English)</th>
-                            <th style="width: 20%;">科目 (中文)</th>
+                            <th style="width: 22%;">Metric (English)</th>
+                            <th style="width: 22%;">科目 (中文)</th>
                             <th style="text-align: right;">2026 Q2</th>
                             <th style="text-align: right;">2026 Q1</th>
                             <th style="text-align: right;">2025 Q4</th>
@@ -546,7 +505,7 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td class='metric-name'>Basic EPS</td><td class='metric-name'>基本每股收益 ($)</td><td class='num-val'>$96.50</td><td class='num-val'>$39.07</td><td class='num-val'>$15.09</td><td class='num-val'>$13.16</td><td class='qoq-val growth-positive'>+147.00%</td></tr><tr><td class='metric-name'>Diluted EPS</td><td class='metric-name'>稀释每股收益 ($)</td><td class='num-val'>$95.50</td><td class='num-val'>$38.72</td><td class='num-val'>$14.86</td><td class='num-val'>$12.87</td><td class='qoq-val growth-positive'>+146.64%</td></tr>
+                        <tr><td class="metric-name">Basic Shares Outstanding (M)</td><td class="metric-name">基本发行股数 (百万股)</td><td class="num-val">705</td><td class="num-val">705</td><td class="num-val">696</td><td class="num-val">690</td><td class="qoq-val growth-neutral">0.00%</td></tr><tr><td class="metric-name">Diluted Shares Outstanding (M)</td><td class="metric-name">稀释发行股数 (百万股)</td><td class="num-val">712</td><td class="num-val">712</td><td class="num-val">712</td><td class="num-val">712</td><td class="qoq-val growth-neutral">0.00%</td></tr><tr><td class="metric-name">Basic EPS</td><td class="metric-name">基本每股收益 ($)</td><td class="num-val" data-tip="132,735 KRW">$96.50</td><td class="num-val" data-tip="57,175 KRW">$39.07</td><td class="num-val" data-tip="21,852 KRW">$15.09</td><td class="num-val" data-tip="18,242 KRW">$13.16</td><td class="qoq-val growth-positive">+147.00%</td></tr><tr><td class="metric-name">Diluted EPS</td><td class="metric-name">稀释每股收益 ($)</td><td class="num-val" data-tip="131,360 KRW">$95.50</td><td class="num-val" data-tip="56,670 KRW">$38.72</td><td class="num-val" data-tip="21,522 KRW">$14.86</td><td class="num-val" data-tip="17,850 KRW">$12.87</td><td class="qoq-val growth-positive">+146.64%</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -558,8 +517,8 @@
                 <table>
                     <thead>
                         <tr>
-                            <th style="width: 20%;">Segment / Driver (EN)</th>
-                            <th style="width: 20%;">业务板块 / 指标 (中文)</th>
+                            <th style="width: 22%;">Segment / Driver (EN)</th>
+                            <th style="width: 22%;">驱动指标 (中文)</th>
                             <th style="text-align: right;">2026 Q2</th>
                             <th style="text-align: right;">2026 Q1</th>
                             <th style="text-align: right;">2025 Q4</th>
@@ -568,7 +527,7 @@
                         </tr>
                     </thead>
                     <tbody>
-                        <tr><td class='metric-name'>DRAM Bit Growth QoQ</td><td class='metric-name'>DRAM 位出货量环比增幅</td><td class='num-val'>Mid-Single% ↑</td><td class='num-val'>Flat</td><td class='num-val'>Low-Single% ↑</td><td class='num-val'>High-Single% ↑</td><td class='qoq-val growth-negative'>-</td></tr><tr><td class='metric-name'>DRAM ASP QoQ</td><td class='metric-name'>DRAM 平均售价环比增幅</td><td class='num-val'>Over 40% ↑</td><td class='num-val'>Mid-60% ↑</td><td class='num-val'>Mid-20% ↑</td><td class='num-val'>Mid-Single% ↑</td><td class='qoq-val growth-negative'>-</td></tr><tr><td class='metric-name'>NAND Bit Growth QoQ</td><td class='metric-name'>NAND 位出货量环比增幅</td><td class='num-val'>Low-Single% ↑</td><td class='num-val'>Approx. 10% ↓</td><td class='num-val'>Approx. 10% ↑</td><td class='num-val'>Mid-Single% ↓</td><td class='qoq-val growth-negative'>-</td></tr><tr><td class='metric-name'>NAND ASP QoQ</td><td class='metric-name'>NAND 平均售价环比增幅</td><td class='num-val'>High-30% ↑</td><td class='num-val'>Mid-70% ↑</td><td class='num-val'>Low-30% ↑</td><td class='num-val'>Low-Teen% ↑</td><td class='qoq-val growth-negative'>-</td></tr>
+                        <tr><td class="metric-name">DRAM Bit Growth QoQ</td><td class="metric-name">DRAM 位出货量环比增幅</td><td class="num-val">Mid-Single% ↑</td><td class="num-val">Flat</td><td class="num-val">Low-Single% ↑</td><td class="num-val">High-Single% ↑</td><td class="qoq-val growth-negative">-</td></tr><tr><td class="metric-name">DRAM ASP QoQ</td><td class="metric-name">DRAM 平均售价环比增幅</td><td class="num-val">Over 40% ↑</td><td class="num-val">Mid-60% ↑</td><td class="num-val">Mid-20% ↑</td><td class="num-val">Mid-Single% ↑</td><td class="qoq-val growth-negative">-</td></tr><tr><td class="metric-name">NAND Bit Growth QoQ</td><td class="metric-name">NAND 位出货量环比增幅</td><td class="num-val">Low-Single% ↑</td><td class="num-val">Approx. 10% ↓</td><td class="num-val">Approx. 10% ↑</td><td class="num-val">Mid-Single% ↓</td><td class="qoq-val growth-negative">-</td></tr><tr><td class="metric-name">NAND ASP QoQ</td><td class="metric-name">NAND 平均售价环比增幅</td><td class="num-val">High-30% ↑</td><td class="num-val">Mid-70% ↑</td><td class="num-val">Low-30% ↑</td><td class="num-val">Low-Teen% ↑</td><td class="qoq-val growth-negative">-</td></tr>
                     </tbody>
                 </table>
             </div>
@@ -576,9 +535,9 @@
 
         <!-- Notes Footer -->
         <div class="notes-section">
-            <h3>📝 数据口径与附注说明</h3>
+            <h3>📝 数据口径、非营业损益桥接与附注说明</h3>
             <ul>
-                <li>数据来源：SK Hynix 官方 2Q26 Financial Results (K-IFRS) 及历史季度财报发布稿。</li><li>汇率折算标准（USD/KRW 季度平均汇率）：2026 Q2: 1,375.50；2026 Q1: 1,463.56；2025 Q4: 1,448.53；2025 Q3: 1,386.55。</li><li>单位标准化：所有财务指标统一换算为 <strong>亿美元 (100 Million USD)</strong>，EPS 为美元 ($)。</li><li>受 AI 服务器高价值 HBM4/HBM3E 及 eSSD 强劲需求与价格暴涨驱动，海力士创下单季 79.32 万亿韩元营收与 60.54 万亿韩元营业利润的创纪录业绩。</li>
+                <li>数据来源：SK Hynix 官方 2Q26 Financial Results (K-IFRS) 及历史季度财报发布稿（Earnings Release）。</li><li>汇率折算标准（USD/KRW 季度平均汇率）：2026 Q2: 1,375.50；2026 Q1: 1,463.56；2025 Q4: 1,448.53；2025 Q3: 1,386.55。资产负债表科目采用期末汇率折算。</li><li>单位标准化：所有财务指标统一换算为 <strong>亿美元 (100 Million USD)</strong>，EPS 为美元 ($)。鼠标悬停于数值上方可查看韩元原始金额 (십억원 / KRW)。</li><li><strong>为什么 2026 Q2 净利润远高于 EBITDA？</strong><br>EBITDA（468.14 亿美元 / 64.39 万亿韩元）衡量纯半导体主营业务在扣除折旧摊销前的盈利能力。而在当季，海力士在【其他非营业损益 (Others Non-Operating)】中确认了高达 <strong>382.77 亿美元（52.65 万亿韩元）</strong>的投资资产公允价值重估收益（主要为其战略持有的日本闪存巨头<strong>铠侠 Kioxia 股权</strong>在 AI 闪存暴涨驱动下的市值飙升）。该非经常性收益直接计入税前利润与净利润，推动净利润高达 682.83 亿美元，净利润率达到 118.41%。</li><li>受 AI 服务器高价值 HBM4/HBM3E 及 eSSD 强劲需求与价格暴涨驱动，海力士创下单季 79.32 万亿韩元主业营收与 60.54 万亿韩元营业利润的历史最高纪录。</li>
             </ul>
         </div>
     </div>
@@ -589,10 +548,8 @@
             const currentTheme = body.getAttribute("data-theme");
             const newTheme = currentTheme === "dark" ? "light" : "dark";
             body.setAttribute("data-theme", newTheme);
-            
             const icon = document.getElementById("theme-icon");
             const text = document.getElementById("theme-text");
-            
             if (newTheme === "dark") {
                 icon.textContent = "☀️";
                 text.textContent = "切换亮色";
@@ -604,15 +561,9 @@
 
         function switchTab(evt, tabId) {
             const contents = document.querySelectorAll(".tab-content");
-            contents.forEach(content => {
-                content.classList.remove("active");
-            });
-            
+            contents.forEach(content => content.classList.remove("active"));
             const buttons = document.querySelectorAll(".tab-btn");
-            buttons.forEach(btn => {
-                btn.classList.remove("active");
-            });
-            
+            buttons.forEach(btn => btn.classList.remove("active"));
             document.getElementById(tabId).classList.add("active");
             evt.currentTarget.classList.add("active");
         }

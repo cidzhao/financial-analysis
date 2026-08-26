@@ -20,7 +20,7 @@ For each company, extract data for the **latest 4 consecutive quarters** (ordere
 
 The output must cover the following core sections and metrics:
 
-### A. Key Income Statement Data (利润表关键数据)
+### A. Key Income Statement Data (利润表关键数据 & 损益桥接)
 1. **Revenue** (营业收入)
 2. **Cost of Goods Sold** (营业成本) *[if available]*
 3. **Gross Profit** (毛利润)
@@ -28,7 +28,12 @@ The output must cover the following core sections and metrics:
 5. **Operating Profit** (营业利润)
 6. **Depreciation & Amortization** (折旧与摊销)
 7. **EBITDA** (息税折旧摊销前利润) *[calculated as: Operating Profit + Depreciation & Amortization]*
-8. **Net Profit** (净利润)
+8. **Net Financial Profit/Loss** (净金融损益 / 利息净损益) *[if applicable]*
+9. **Net F/X Transaction & Translation P/L** (净外汇交易与折算损益) *[if applicable]*
+10. **Others Non-Operating / Investment Valuation Gains** (其他非营业损益 / 投资公允价值变动损益) *[MUST be included when material, e.g. Kioxia equity for SK Hynix, Bitcoin for Strategy, equity securities for Google/Meta]*
+11. **Income Before Tax / Pre-tax Profit** (税前利润)
+12. **Tax Expense / Benefit** (所得税费用)
+13. **Net Profit** (净利润)
 
 ### B. Key Financial Ratios (关键盈利比率)
 1. **Gross Margin** (毛利率)
@@ -36,13 +41,22 @@ The output must cover the following core sections and metrics:
 3. **EBITDA Margin** (EBITDA 利润率)
 4. **Net Margin** (净利润率)
 
-### C. Balance Sheet & Leverage Ratios (资产负债表与负债比率)
+### C. Balance Sheet & Leverage Ratios (资产负债表细项与负债比率)
 1. **Cash & Cash Equivalents** (现金及现金等价物) *[include short-term financial instruments/investments if marked]*
-2. **Interest-bearing Debt** (有息负债总计) *[sum of Short-term borrowings + Current portion of long-term borrowings + Bonds + Long-term borrowings]*
-3. **Total Assets** (总资产)
-4. **Total Shareholders' Equity** (股东权益总额)
-5. **Debt-to-Equity Ratio** (有息负债率) *[Interest-bearing Debt / Shareholders' Equity]*
-6. **Net Debt-to-Equity Ratio** (净有息负债率) *[(Interest-bearing Debt - Cash) / Shareholders' Equity]*
+2. **Accounts Receivables** (应收账款) *[if available]*
+3. **Inventories** (存货) *[if available]*
+4. **Current Assets** (流动资产总额)
+5. **Property, Plant & Equipment (PP&E)** (固定资产)
+6. **Intangible Assets** (无形资产) *[if available]*
+7. **Non-Current Assets** (非流动资产总额)
+8. **Total Assets** (总资产)
+9. **Short-term Borrowings & Current Portion of LT Debt** (短期借款与一年内到期借款)
+10. **Bonds & Long-term Borrowings** (应付公司债券与长期借款)
+11. **Interest-bearing Debt** (有息负债总计) *[sum of Short-term borrowings + Current portion of long-term borrowings + Bonds + Long-term borrowings]*
+12. **Total Liabilities** (总负债)
+13. **Total Shareholders' Equity** (股东权益总额)
+14. **Debt-to-Equity Ratio** (有息负债率) *[Interest-bearing Debt / Shareholders' Equity]*
+15. **Net Debt-to-Equity Ratio** (净有息负债率) *[(Interest-bearing Debt - Cash) / Shareholders' Equity]*
 
 ### D. Shares & Earnings Per Share (股数与每股收益)
 1. **Basic Shares Outstanding** (基本发行股数)
