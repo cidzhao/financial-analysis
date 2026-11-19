@@ -1,0 +1,25 @@
+{
+  "status": "passed",
+  "files_verified": 36,
+  "quarters": 12,
+  "pdf_pages": {
+    "MCD-2023-Q3-10-Q.pdf": 48,
+    "MCD-2023-Q4-10-K.pdf": 69,
+    "MCD-2024-Q1-10-Q.pdf": 44,
+    "MCD-2024-Q2-10-Q.pdf": 54,
+    "MCD-2024-Q3-10-Q.pdf": 47,
+    "MCD-2024-Q4-10-K.pdf": 92,
+    "MCD-2025-Q1-10-Q.pdf": 43,
+    "MCD-2025-Q2-10-Q.pdf": 47,
+    "MCD-2025-Q3-10-Q.pdf": 47,
+    "MCD-2025-Q4-10-K.pdf": 82,
+    "MCD-2026-Q1-10-Q.pdf": 44,
+    "MCD-2026-Q2-10-Q.pdf": 47
+  },
+  "income_reconciliations": 36,
+  "annual_reconciliations": "2024 and 2025 income and cash flows passed",
+  "source_archive_sha256": "passed",
+  "all_quarter_balance_sheet_components": "passed",
+  "embedded_snapshot_matches_json": true,
+  "report_has_no_external_runtime_dependencies": true
+}

@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "tabs": 8,
+  "quarter_views": [
+    4,
+    12
+  ],
+  "local_report_links": 36,
+  "csv_scope": "matches visible rows and selected quarters",
+  "chart_marks": "verified at both ranges",
+  "themes": [
+    "dark",
+    "light"
+  ],
+  "viewports": [
+    1440,
+    390
+  ],
+  "page_errors": [],
+  "screenshots": "Reviewed separately from /tmp/mcd-*.png"
+}

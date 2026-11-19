@@ -1,0 +1,384 @@
+{
+  "company": "McDonald's Corporation",
+  "ticker": "NYSE:MCD",
+  "as_of": "2026-10-20",
+  "coverage": "2023 Q3–2026 Q2",
+  "scope": "Latest 12 disclosed quarters; Q4 releases also include full-year statements.",
+  "reports": [
+    {
+      "quarter": "2023-Q3",
+      "source_url": "https://mcdonalds.mediaroom.com/2023-10-30-McDONALDS-REPORTS-THIRD-QUARTER-2023-RESULTS",
+      "local_file": "reports/MCD-2023-Q3-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 109858,
+      "sha256": "1dcfbcb6e5defd968e8558edc168b8a30405702058cf76dd0f6ab0a63c7a41d7"
+    },
+    {
+      "quarter": "2023-Q4",
+      "source_url": "https://mcdonalds.mediaroom.com/2024-02-05-McDONALDS-REPORTS-FOURTH-QUARTER-AND-FULL-YEAR-2023-RESULTS",
+      "local_file": "reports/MCD-2023-Q4-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 146684,
+      "sha256": "5fd8ea0249a041b9d11ec8223f0c49817789e2882063a4dae3c7fb5ebe8829b7"
+    },
+    {
+      "quarter": "2024-Q1",
+      "source_url": "https://mcdonalds.mediaroom.com/2024-04-30-McDONALDS-REPORTS-FIRST-QUARTER-2024-RESULTS",
+      "local_file": "reports/MCD-2024-Q1-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 70147,
+      "sha256": "5b51000f0872cbb7dd8051901e59d87187a1af2dc7a0746a6b880717c76404d4"
+    },
+    {
+      "quarter": "2024-Q2",
+      "source_url": "https://mcdonalds.mediaroom.com/2024-07-29-McDONALDS-REPORTS-SECOND-QUARTER-2024-RESULTS",
+      "local_file": "reports/MCD-2024-Q2-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 97235,
+      "sha256": "ec9367cc41d1170f04f082ff2013afdfa906a9256f887ca15317f62f597b7d31"
+    },
+    {
+      "quarter": "2024-Q3",
+      "source_url": "https://mcdonalds.mediaroom.com/2024-10-29-McDONALDS-REPORTS-THIRD-QUARTER-2024-RESULTS",
+      "local_file": "reports/MCD-2024-Q3-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 108788,
+      "sha256": "d248196c2b602be0aa45222a76986d2a952c79e45e9e6caf70c21caf289bdf1e"
+    },
+    {
+      "quarter": "2024-Q4",
+      "source_url": "https://mcdonalds.mediaroom.com/2025-02-10-McDONALDS-REPORTS-FOURTH-QUARTER-AND-FULL-YEAR-2024-RESULTS",
+      "local_file": "reports/MCD-2024-Q4-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 132278,
+      "sha256": "cee36e8d2703dd078b89176c2684411ef58eaa87dc7ea529a1d601c5e0e75603"
+    },
+    {
+      "quarter": "2025-Q1",
+      "source_url": "https://mcdonalds.mediaroom.com/2025-05-01-McDONALDS-REPORTS-FIRST-QUARTER-2025-RESULTS",
+      "local_file": "reports/MCD-2025-Q1-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 67099,
+      "sha256": "f59e0b475e09ddb874d4dcff06cb953fe47b9f5318d2a9d2e6c02371673c6076"
+    },
+    {
+      "quarter": "2025-Q2",
+      "source_url": "https://mcdonalds.mediaroom.com/2025-08-06-McDONALDS-REPORTS-SECOND-QUARTER-2025-RESULTS",
+      "local_file": "reports/MCD-2025-Q2-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 107707,
+      "sha256": "f511710eea9697fb0aac05f1a3729377f97f402d4bb50eb1f98621bbfeb44c3b"
+    },
+    {
+      "quarter": "2025-Q3",
+      "source_url": "https://mcdonalds.mediaroom.com/2025-11-05-McDONALDS-REPORTS-THIRD-QUARTER-2025-RESULTS",
+      "local_file": "reports/MCD-2025-Q3-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 103233,
+      "sha256": "192b6b012a895dd852539d78725c23696db3fe2993f6bed9305c3c443c16d371"
+    },
+    {
+      "quarter": "2025-Q4",
+      "source_url": "https://mcdonalds.mediaroom.com/2026-02-11-McDONALDS-REPORTS-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS",
+      "local_file": "reports/MCD-2025-Q4-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 139208,
+      "sha256": "343f6cd569c0273f27c246438749d8cf02de803bc85b15de3c1e7b05bf1b448b"
+    },
+    {
+      "quarter": "2026-Q1",
+      "source_url": "https://mcdonalds.mediaroom.com/2026-05-07-McDONALDS-REPORTS-FIRST-QUARTER-2026-RESULTS",
+      "local_file": "reports/MCD-2026-Q1-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 68141,
+      "sha256": "71f2cc64be943e50c29fee24db92329f2be8964793cdcfb27318f2c81ac81a8f"
+    },
+    {
+      "quarter": "2026-Q2",
+      "source_url": "https://mcdonalds.mediaroom.com/2026-08-04-McDONALDS-REPORTS-SECOND-QUARTER-2026-RESULTS",
+      "local_file": "reports/MCD-2026-Q2-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 106876,
+      "sha256": "b925db7f313b664d0b376b8ed7e5ae607aa8fa337a6075d359db606415c999d7"
+    }
+  ],
+  "filings": [
+    {
+      "quarter": "2023-Q3",
+      "form": "10-Q",
+      "period_end": "2023-09-30",
+      "filing_date": "2023-11-02",
+      "accession": "000006390823000101",
+      "files": [
+        {
+          "local_file": "reports/MCD-2023-Q3-10-Q.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000101/mcd-20230930.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2023/11/02/63908/000006390823000101/document/mcd-20230930.htm",
+          "bytes": 1514085,
+          "sha256": "a1513e47952824d0ddf76a104a96ae76ae0717c749f0c892d82041cc611c529b"
+        },
+        {
+          "local_file": "reports/MCD-2023-Q3-10-Q.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000101/mcd930202310q.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2023/11/02/63908/000006390823000101/document/mcd930202310q.pdf",
+          "bytes": 549605,
+          "sha256": "8115fcae7d6eb270b164d45ccb90e2c0e22f385b7b35d2a6f9cc79911be5566e"
+        }
+      ]
+    },
+    {
+      "quarter": "2023-Q4",
+      "form": "10-K",
+      "period_end": "2023-12-31",
+      "filing_date": "2024-02-22",
+      "accession": "000006390824000072",
+      "files": [
+        {
+          "local_file": "reports/MCD-2023-Q4-10-K.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000072/mcd-20231231.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2024/02/22/63908/000006390824000072/document/mcd-20231231.htm",
+          "bytes": 2124717,
+          "sha256": "ee8df3f3efab490c7301d669edefa1ef6b29c9f03dd2847313de20506dbe1925"
+        },
+        {
+          "local_file": "reports/MCD-2023-Q4-10-K.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000072/mcd1231202310k.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2024/02/22/63908/000006390824000072/document/mcd1231202310k.pdf",
+          "bytes": 485760,
+          "sha256": "514b1753a1b9d224e6f5bce83a1802274473c4dccc44191931a6fab4e0ff8166"
+        }
+      ]
+    },
+    {
+      "quarter": "2024-Q1",
+      "form": "10-Q",
+      "period_end": "2024-03-31",
+      "filing_date": "2024-05-08",
+      "accession": "000006390824000092",
+      "files": [
+        {
+          "local_file": "reports/MCD-2024-Q1-10-Q.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000092/mcd-20240331.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2024/05/08/63908/000006390824000092/document/mcd-20240331.htm",
+          "bytes": 1122086,
+          "sha256": "e80259757d44f34b9787e9d79978489b689518c67d65843e29eff8eabf9c71e3"
+        },
+        {
+          "local_file": "reports/MCD-2024-Q1-10-Q.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000092/10Q03312024.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2024/05/08/63908/000006390824000092/document/10Q03312024.pdf",
+          "bytes": 539542,
+          "sha256": "e1e77001eebc0b572830422898e0f0af7f8ae0535277d8c22012500ff897954c"
+        }
+      ]
+    },
+    {
+      "quarter": "2024-Q2",
+      "form": "10-Q",
+      "period_end": "2024-06-30",
+      "filing_date": "2024-08-08",
+      "accession": "000006390824000123",
+      "files": [
+        {
+          "local_file": "reports/MCD-2024-Q2-10-Q.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000123/mcd-20240630.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2024/08/08/63908/000006390824000123/document/mcd-20240630.htm",
+          "bytes": 1547851,
+          "sha256": "c2de62b594644a308fe897dd734c494dd97c020af33f802f60438bb242e7053e"
+        },
+        {
+          "local_file": "reports/MCD-2024-Q2-10-Q.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000123/10Q06302024.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2024/08/08/63908/000006390824000123/document/10Q06302024.pdf",
+          "bytes": 651090,
+          "sha256": "1cf7ee349aea9694c0081692a9af8168ecfa8d652ac6facc6108e2ffd0142780"
+        }
+      ]
+    },
+    {
+      "quarter": "2024-Q3",
+      "form": "10-Q",
+      "period_end": "2024-09-30",
+      "filing_date": "2024-11-07",
+      "accession": "000006390824000156",
+      "files": [
+        {
+          "local_file": "reports/MCD-2024-Q3-10-Q.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000156/mcd-20240930.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2024/11/07/63908/000006390824000156/document/mcd-20240930.htm",
+          "bytes": 1562845,
+          "sha256": "bce28abd1b835292b23acc7eaf53581ee5454bd5e8be9f167483b72ef0e35d76"
+        },
+        {
+          "local_file": "reports/MCD-2024-Q3-10-Q.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000156/10Q09302024.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2024/11/07/63908/000006390824000156/document/10Q09302024.pdf",
+          "bytes": 584298,
+          "sha256": "bc621878a2997cde882a87b2a0c538314522aaf8a8d90d57dc4d94c7a3bbcf85"
+        }
+      ]
+    },
+    {
+      "quarter": "2024-Q4",
+      "form": "10-K",
+      "period_end": "2024-12-31",
+      "filing_date": "2025-02-25",
+      "accession": "000006390825000012",
+      "files": [
+        {
+          "local_file": "reports/MCD-2024-Q4-10-K.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd-20241231.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2025/02/25/63908/000006390825000012/document/mcd-20241231.htm",
+          "bytes": 2177997,
+          "sha256": "5345d0e67b373f1ad72a76414046b20d43ee74604e647dab978bfcf3ea8dd49f"
+        },
+        {
+          "local_file": "reports/MCD-2024-Q4-10-K.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd1231202410k.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2025/02/25/63908/000006390825000012/document/mcd1231202410k.pdf",
+          "bytes": 731513,
+          "sha256": "7e5feaad1cdacedfd3150fd4891a5a761276d869f10f6c3d4113107db03d3dc9"
+        }
+      ]
+    },
+    {
+      "quarter": "2025-Q1",
+      "form": "10-Q",
+      "period_end": "2025-03-31",
+      "filing_date": "2025-05-12",
+      "accession": "000006390825000025",
+      "files": [
+        {
+          "local_file": "reports/MCD-2025-Q1-10-Q.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000025/mcd-20250331.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2025/05/12/63908/000006390825000025/document/mcd-20250331.htm",
+          "bytes": 1134292,
+          "sha256": "102fce553bde2ab5d4b29e1fb54cdb9f2b519cc83419bb5eb2c657c9d63760ec"
+        },
+        {
+          "local_file": "reports/MCD-2025-Q1-10-Q.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000025/10Q03312025.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2025/05/12/63908/000006390825000025/document/10Q03312025.pdf",
+          "bytes": 576780,
+          "sha256": "6f6b8a042673578078f88f068f9f25254b06ab65e10628b12977ddef9a6bdc1d"
+        }
+      ]
+    },
+    {
+      "quarter": "2025-Q2",
+      "form": "10-Q",
+      "period_end": "2025-06-30",
+      "filing_date": "2025-08-06",
+      "accession": "000006390825000039",
+      "files": [
+        {
+          "local_file": "reports/MCD-2025-Q2-10-Q.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000039/mcd-20250630.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2025/08/06/63908/000006390825000039/document/mcd-20250630.htm",
+          "bytes": 1560273,
+          "sha256": "2ca150281abeb34698902f9a7f8abaf7ddfee934d6808373e3c2437bbb5d9848"
+        },
+        {
+          "local_file": "reports/MCD-2025-Q2-10-Q.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000039/10Q06302025.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2025/08/06/63908/000006390825000039/document/10Q06302025.pdf",
+          "bytes": 573830,
+          "sha256": "7ad1d3a7c51c60629e2e4a12b90780a85926dab37cbf146993ea84ff7e0bc0f0"
+        }
+      ]
+    },
+    {
+      "quarter": "2025-Q3",
+      "form": "10-Q",
+      "period_end": "2025-09-30",
+      "filing_date": "2025-11-05",
+      "accession": "000006390825000059",
+      "files": [
+        {
+          "local_file": "reports/MCD-2025-Q3-10-Q.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000059/mcd-20250930.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2025/11/05/63908/000006390825000059/document/mcd-20250930.htm",
+          "bytes": 1579805,
+          "sha256": "f7125df152e7c54bb3c01b54d15eea3c480cd3d3a1b71bd6f9a1199d03dd3b59"
+        },
+        {
+          "local_file": "reports/MCD-2025-Q3-10-Q.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000059/10Q09302025.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2025/11/05/63908/000006390825000059/document/10Q09302025.pdf",
+          "bytes": 574351,
+          "sha256": "cdede1d585f601c9e5bc39e77cbcddb9233a52428c51910c95bb54ad51bd55df"
+        }
+      ]
+    },
+    {
+      "quarter": "2025-Q4",
+      "form": "10-K",
+      "period_end": "2025-12-31",
+      "filing_date": "2026-02-24",
+      "accession": "000006390826000035",
+      "files": [
+        {
+          "local_file": "reports/MCD-2025-Q4-10-K.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/02/24/63908/000006390826000035/document/mcd-20251231.htm",
+          "bytes": 2182265,
+          "sha256": "64e680630d5fe4448db26ff695aaf50189ec23427566f01508d3bf27aa8d8b3e"
+        },
+        {
+          "local_file": "reports/MCD-2025-Q4-10-K.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd1231202510k.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/02/24/63908/000006390826000035/document/mcd1231202510k.pdf",
+          "bytes": 564044,
+          "sha256": "a9c00cefe44ace69443b592c4c52f6906bb5f2767710e8a2a63edf57510c91e1"
+        }
+      ]
+    },
+    {
+      "quarter": "2026-Q1",
+      "form": "10-Q",
+      "period_end": "2026-03-31",
+      "filing_date": "2026-05-07",
+      "accession": "000006390826000051",
+      "files": [
+        {
+          "local_file": "reports/MCD-2026-Q1-10-Q.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000051/mcd-20260331.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/05/07/63908/000006390826000051/document/mcd-20260331.htm",
+          "bytes": 1103199,
+          "sha256": "7c9c3bbd13731e46d8fa68a7da1138826565451ec9976dae144b23fe1b5d10c6"
+        },
+        {
+          "local_file": "reports/MCD-2026-Q1-10-Q.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000051/10Q03312026.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/05/07/63908/000006390826000051/document/10Q03312026.pdf",
+          "bytes": 571556,
+          "sha256": "0ed9066a97290a0816206bc61aa67b5ae9a2ad44dfe1d12030a4cd01a6e4cc17"
+        }
+      ]
+    },
+    {
+      "quarter": "2026-Q2",
+      "form": "10-Q",
+      "period_end": "2026-06-30",
+      "filing_date": "2026-08-07",
+      "accession": "000006390826000073",
+      "files": [
+        {
+          "local_file": "reports/MCD-2026-Q2-10-Q.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000073/mcd-20260630.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/08/07/63908/000006390826000073/document/mcd-20260630.htm",
+          "bytes": 1521881,
+          "sha256": "c38fa0c79163efa015412767bb118b0adf478ef46f15557693b84871816e8386"
+        },
+        {
+          "local_file": "reports/MCD-2026-Q2-10-Q.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000073/10Q06302026.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/08/07/63908/000006390826000073/document/10Q06302026.pdf",
+          "bytes": 565530,
+          "sha256": "de00167d17b36a893e65bac62b12e641898183408c44a5943818653fb6252bb1"
+        }
+      ]
+    }
+  ],
+  "retrieval_note": "SEC and corporate PDF hosts returned HTTP 403 to direct downloads. Official releases were downloaded from McDonald’s MediaRoom; full SEC documents were retrieved from a public EDGAR mirror, with canonical SEC URLs, accession IDs and SHA-256 checksums retained."
+}

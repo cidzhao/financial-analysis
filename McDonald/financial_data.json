@@ -1,0 +1,4414 @@
+{
+  "company": "McDonald's Corporation",
+  "ticker": "MCD",
+  "as_of": "2026-10-20",
+  "units": {
+    "money": "USD millions",
+    "shares": "million shares",
+    "eps": "USD/share",
+    "comps": "percent"
+  },
+  "quarters": [
+    {
+      "quarter": "2023-Q3",
+      "period_end": "2023-09-30",
+      "release_file": "reports/MCD-2023-Q3-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2023-10-30-McDONALDS-REPORTS-THIRD-QUARTER-2023-RESULTS",
+      "filing_file": "reports/MCD-2023-Q3-10-Q.html",
+      "pdf_file": "reports/MCD-2023-Q3-10-Q.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390823000101/mcd-20230930.htm",
+      "filing_date": "2023-11-02",
+      "cashflow_method": "reported single quarter",
+      "prior_year": {
+        "revenue": 5872.1,
+        "franchise_revenue": 3671.2,
+        "company_revenue": 2124.8,
+        "other_revenue": 76.1,
+        "franchise_cost": 589.0,
+        "company_cost": 1779.6,
+        "other_restaurant_cost": 57.4,
+        "sga_da": 93.3,
+        "sga_other": 576.4,
+        "other_operating_cost": 12.5,
+        "operating_income": 2763.9,
+        "interest_expense": 306.2,
+        "nonoperating_cost": -78.5,
+        "pretax": 2536.2,
+        "tax": 554.6,
+        "net_income": 1981.6,
+        "diluted_eps": 2.68,
+        "diluted_shares": 739.5
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2023-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2023-07-01",
+          "end": "2023-09-30"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2023-07-01",
+          "end": "2023-09-30"
+        },
+        "cash": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2023-09-30"
+        },
+        "receivables": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2023-09-30"
+        },
+        "inventory": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2023-09-30"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2023-09-30"
+        },
+        "ppe": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2023-09-30"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2023-09-30"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2023-09-30"
+        },
+        "assets": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2023-09-30"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2023-09-30"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2023-09-30"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2023-09-30"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2023-09-30"
+        },
+        "equity": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2023-09-30"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2023-09-30"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2023-09-30"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2023-09-30"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2023-09-30"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2023-09-30"
+        },
+        "cfo": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "start": "2023-07-01",
+          "end": "2023-09-30"
+        },
+        "capex": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "start": "2023-07-01",
+          "end": "2023-09-30"
+        },
+        "da": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:DepreciationAndAmortization",
+          "start": "2023-07-01",
+          "end": "2023-09-30"
+        },
+        "dividends_paid": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:PaymentsOfDividendsCommonStock",
+          "start": "2023-07-01",
+          "end": "2023-09-30"
+        },
+        "buybacks": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+          "start": "2023-07-01",
+          "end": "2023-09-30"
+        },
+        "cfi": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+          "start": "2023-07-01",
+          "end": "2023-09-30"
+        },
+        "cff": {
+          "file": "reports/MCD-2023-Q3-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "start": "2023-07-01",
+          "end": "2023-09-30"
+        }
+      },
+      "revenue": 6692.2,
+      "franchise_revenue": 4047.1,
+      "company_revenue": 2556.2,
+      "other_revenue": 88.9,
+      "franchise_cost": 625.4,
+      "company_cost": 2135.0,
+      "other_restaurant_cost": 68.1,
+      "sga_da": 96.7,
+      "sga_other": 583.5,
+      "other_operating_cost": -24.8,
+      "operating_income": 3208.3,
+      "interest_expense": 340.7,
+      "nonoperating_cost": -55.9,
+      "pretax": 2923.5,
+      "tax": 606.4,
+      "net_income": 2317.1,
+      "diluted_eps": 3.17,
+      "diluted_shares": 731.6,
+      "basic_eps": 3.19,
+      "basic_shares": 727.2,
+      "cash": 3496.3,
+      "receivables": 2247.1,
+      "inventory": 47.6,
+      "current_assets": 6850.0,
+      "ppe": 23924.1,
+      "goodwill": 2965.2,
+      "rou_assets": 12249.5,
+      "assets": 52089.3,
+      "current_liabilities": 4002.7,
+      "long_debt": 37274.6,
+      "lease_current": 668.1,
+      "lease_noncurrent": 11807.2,
+      "equity": -4854.8,
+      "retained_earnings": 62649.0,
+      "treasury_stock": 73799.2,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": null,
+      "cfo": 3029.0,
+      "capex": 570.3,
+      "da": 498.0,
+      "dividends_paid": 1104.7,
+      "buybacks": 1054.4,
+      "cfi": -933.3,
+      "cff": -136.2,
+      "debt": 37274.6,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 56944.100000000006,
+      "noncurrent_assets": 45239.3,
+      "net_debt": 33778.299999999996,
+      "leases": 12475.300000000001,
+      "sga": 680.2,
+      "restaurant_cost": 2828.5,
+      "restaurant_profit": 3863.7,
+      "franchise_profit": 3421.7,
+      "company_profit": 421.1999999999998,
+      "ebitda": 3706.3,
+      "fcf": 2458.7,
+      "nonoperating_income": 55.9,
+      "net_financial_income": -284.8,
+      "operating_margin": 0.4794088640506859,
+      "net_margin": 0.34623890499387344,
+      "restaurant_margin": 0.5773437733480768,
+      "ebitda_margin": 0.5538238546367413,
+      "franchise_margin": 0.8454695955128363,
+      "company_margin": 0.16477583913621777,
+      "fcf_margin": 0.3673978661725591,
+      "fcf_conversion": 1.0611108713478055,
+      "debt_assets": 0.7155903419704238,
+      "liabilities_assets": 1.093201482838126,
+      "current_ratio": 1.7113448422314939,
+      "interest_coverage": 9.416788963897858,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": 8.1,
+      "iom_comps": 8.3,
+      "idl_comps": null,
+      "global_comps": 8.8,
+      "restaurants": 41198.0
+    },
+    {
+      "quarter": "2023-Q4",
+      "period_end": "2023-12-31",
+      "release_file": "reports/MCD-2023-Q4-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2024-02-05-McDONALDS-REPORTS-FOURTH-QUARTER-AND-FULL-YEAR-2023-RESULTS",
+      "filing_file": "reports/MCD-2023-Q4-10-K.html",
+      "pdf_file": "reports/MCD-2023-Q4-10-K.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000072/mcd-20231231.htm",
+      "filing_date": "2024-02-22",
+      "cashflow_method": "full-year minus nine-months",
+      "prior_year": {
+        "revenue": 5926.5,
+        "franchise_revenue": 3645.0,
+        "company_revenue": 2208.4,
+        "other_revenue": 73.1,
+        "franchise_cost": 588.1,
+        "company_cost": 1872.3,
+        "other_restaurant_cost": 57.2,
+        "sga_da": 91.4,
+        "sga_other": 720.3,
+        "other_operating_cost": 14.5,
+        "operating_income": 2582.7,
+        "interest_expense": 322.9,
+        "nonoperating_cost": -79.1,
+        "pretax": 2338.9,
+        "tax": 435.5,
+        "net_income": 1903.4,
+        "diluted_eps": 2.59,
+        "diluted_shares": 736.0
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2023-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2023-10-01",
+          "end": "2023-12-31"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2023-10-01",
+          "end": "2023-12-31"
+        },
+        "cash": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2023-12-31"
+        },
+        "receivables": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2023-12-31"
+        },
+        "inventory": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2023-12-31"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2023-12-31"
+        },
+        "ppe": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2023-12-31"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2023-12-31"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2023-12-31"
+        },
+        "assets": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2023-12-31"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2023-12-31"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2023-12-31"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2023-12-31"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2023-12-31"
+        },
+        "equity": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2023-12-31"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2023-12-31"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2023-12-31"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2023-12-31"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2023-12-31"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2023-Q4-10-K.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2023-12-31"
+        },
+        "cfo": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2023-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2023-Q3-10-Q.html",
+          "annual": 9611.9,
+          "nine_months": 7123.0
+        },
+        "capex": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2023-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2023-Q3-10-Q.html",
+          "annual": 2357.4,
+          "nine_months": 1600.1
+        },
+        "da": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2023-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2023-Q3-10-Q.html",
+          "annual": 1978.2,
+          "nine_months": 1480.7
+        },
+        "dividends_paid": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2023-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2023-Q3-10-Q.html",
+          "annual": 4532.8,
+          "nine_months": 3324.7
+        },
+        "buybacks": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2023-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2023-Q3-10-Q.html",
+          "annual": 3054.3,
+          "nine_months": 2202.5
+        },
+        "cfi": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2023-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2023-Q3-10-Q.html",
+          "annual": -3184.5,
+          "nine_months": -2345.1
+        },
+        "cff": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2023-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2023-Q3-10-Q.html",
+          "annual": -4374.1,
+          "nine_months": -3788.4
+        }
+      },
+      "revenue": 6406.2,
+      "franchise_revenue": 3868.6,
+      "company_revenue": 2474.1,
+      "other_revenue": 63.5,
+      "franchise_cost": 632.7,
+      "company_cost": 2074.7,
+      "other_restaurant_cost": 44.6,
+      "sga_da": 90.5,
+      "sga_other": 730.9,
+      "other_operating_cost": 30.9,
+      "operating_income": 2801.9,
+      "interest_expense": 360.2,
+      "nonoperating_cost": -73.3,
+      "pretax": 2515.0,
+      "tax": 476.0,
+      "net_income": 2039.0,
+      "diluted_eps": 2.8,
+      "diluted_shares": 727.8,
+      "basic_eps": null,
+      "basic_shares": null,
+      "cash": 4579.3,
+      "receivables": 2488.0,
+      "inventory": 52.8,
+      "current_assets": 7986.4,
+      "ppe": 24907.6,
+      "goodwill": 3040.4,
+      "rou_assets": 13514.4,
+      "assets": 56146.8,
+      "current_liabilities": 6859.0,
+      "long_debt": 37152.9,
+      "lease_current": 688.1,
+      "lease_noncurrent": 13057.7,
+      "equity": -4706.7,
+      "retained_earnings": 63479.9,
+      "treasury_stock": 74640.1,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": 2192.4,
+      "cfo": 2488.8999999999996,
+      "capex": 757.3000000000002,
+      "da": 497.5,
+      "dividends_paid": 1208.1000000000004,
+      "buybacks": 851.8000000000002,
+      "cfi": -839.4000000000001,
+      "cff": -585.7000000000003,
+      "debt": 39345.3,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 60853.5,
+      "noncurrent_assets": 48160.4,
+      "net_debt": 34766.0,
+      "leases": 13745.800000000001,
+      "sga": 821.4,
+      "restaurant_cost": 2751.9999999999995,
+      "restaurant_profit": 3654.2000000000003,
+      "franchise_profit": 3235.8999999999996,
+      "company_profit": 399.4000000000001,
+      "ebitda": 3299.4,
+      "fcf": 1731.5999999999995,
+      "nonoperating_income": 73.3,
+      "net_financial_income": -286.9,
+      "operating_margin": 0.4373731697418127,
+      "net_margin": 0.31828541100808594,
+      "restaurant_margin": 0.5704161593456339,
+      "ebitda_margin": 0.5150323124473167,
+      "franchise_margin": 0.8364524634234606,
+      "company_margin": 0.16143244007922078,
+      "fcf_margin": 0.27030064624894623,
+      "fcf_conversion": 0.8492398234428639,
+      "debt_assets": 0.700757656714185,
+      "liabilities_assets": 1.0838284639552032,
+      "current_ratio": 1.164367983671089,
+      "interest_coverage": 7.778734036646308,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": 4.3,
+      "iom_comps": 4.4,
+      "idl_comps": null,
+      "global_comps": 3.4,
+      "restaurants": 41822.0
+    },
+    {
+      "quarter": "2024-Q1",
+      "period_end": "2024-03-31",
+      "release_file": "reports/MCD-2024-Q1-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2024-04-30-McDONALDS-REPORTS-FIRST-QUARTER-2024-RESULTS",
+      "filing_file": "reports/MCD-2024-Q1-10-Q.html",
+      "pdf_file": "reports/MCD-2024-Q1-10-Q.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000092/mcd-20240331.htm",
+      "filing_date": "2024-05-08",
+      "cashflow_method": "reported single quarter",
+      "prior_year": {
+        "revenue": 5898.0,
+        "franchise_revenue": 3588.0,
+        "company_revenue": 2224.0,
+        "other_revenue": 86.0,
+        "franchise_cost": 598.0,
+        "company_cost": 1923.0,
+        "other_restaurant_cost": 63.0,
+        "sga_da": 99.0,
+        "sga_other": 553.0,
+        "other_operating_cost": 129.0,
+        "operating_income": 2532.0,
+        "interest_expense": 330.0,
+        "nonoperating_cost": -64.0,
+        "pretax": 2267.0,
+        "tax": 465.0,
+        "net_income": 1802.0,
+        "diluted_eps": 2.45,
+        "diluted_shares": 735.5
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2024-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2024-01-01",
+          "end": "2024-03-31"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2024-01-01",
+          "end": "2024-03-31"
+        },
+        "cash": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2024-03-31"
+        },
+        "receivables": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2024-03-31"
+        },
+        "inventory": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2024-03-31"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2024-03-31"
+        },
+        "ppe": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2024-03-31"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2024-03-31"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2024-03-31"
+        },
+        "assets": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2024-03-31"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2024-03-31"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2024-03-31"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2024-03-31"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2024-03-31"
+        },
+        "equity": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2024-03-31"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2024-03-31"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2024-03-31"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2024-03-31"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2024-03-31"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2024-03-31"
+        },
+        "cfo": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-01-01",
+          "end": "2024-03-31"
+        },
+        "capex": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "start": "2024-01-01",
+          "end": "2024-03-31"
+        },
+        "da": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:DepreciationAndAmortization",
+          "start": "2024-01-01",
+          "end": "2024-03-31"
+        },
+        "dividends_paid": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:PaymentsOfDividendsCommonStock",
+          "start": "2024-01-01",
+          "end": "2024-03-31"
+        },
+        "buybacks": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+          "start": "2024-01-01",
+          "end": "2024-03-31"
+        },
+        "cfi": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+          "start": "2024-01-01",
+          "end": "2024-03-31"
+        },
+        "cff": {
+          "file": "reports/MCD-2024-Q1-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "start": "2024-01-01",
+          "end": "2024-03-31"
+        }
+      },
+      "revenue": 6169.0,
+      "franchise_revenue": 3723.0,
+      "company_revenue": 2355.0,
+      "other_revenue": 91.0,
+      "franchise_cost": 627.0,
+      "company_cost": 2035.0,
+      "other_restaurant_cost": 68.0,
+      "sga_da": 99.0,
+      "sga_other": 622.0,
+      "other_operating_cost": -17.0,
+      "operating_income": 2736.0,
+      "interest_expense": 372.0,
+      "nonoperating_cost": -45.0,
+      "pretax": 2409.0,
+      "tax": 479.0,
+      "net_income": 1929.0,
+      "diluted_eps": 2.66,
+      "diluted_shares": 725.9,
+      "basic_eps": 2.67,
+      "basic_shares": 721.8,
+      "cash": 838.0,
+      "receivables": 2238.0,
+      "inventory": 46.0,
+      "current_assets": 4057.0,
+      "ppe": 24682.0,
+      "goodwill": 3028.0,
+      "rou_assets": 13277.0,
+      "assets": 53513.0,
+      "current_liabilities": 4886.0,
+      "long_debt": 36764.0,
+      "lease_current": 685.0,
+      "lease_noncurrent": 12828.0,
+      "equity": -4833.0,
+      "retained_earnings": 64203.0,
+      "treasury_stock": 75520.0,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": 604.0,
+      "cfo": 2390.0,
+      "capex": 547.0,
+      "da": 510.0,
+      "dividends_paid": 1206.0,
+      "buybacks": 918.0,
+      "cfi": -2493.0,
+      "cff": -3661.0,
+      "debt": 37368.0,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 58346.0,
+      "noncurrent_assets": 49456.0,
+      "net_debt": 36530.0,
+      "leases": 13513.0,
+      "sga": 721.0,
+      "restaurant_cost": 2730.0,
+      "restaurant_profit": 3439.0,
+      "franchise_profit": 3096.0,
+      "company_profit": 320.0,
+      "ebitda": 3246.0,
+      "fcf": 1843.0,
+      "nonoperating_income": 45.0,
+      "net_financial_income": -327.0,
+      "operating_margin": 0.44350786189009567,
+      "net_margin": 0.3126924947317231,
+      "restaurant_margin": 0.5574647430701897,
+      "ebitda_margin": 0.526179283514346,
+      "franchise_margin": 0.8315874294923449,
+      "company_margin": 0.13588110403397027,
+      "fcf_margin": 0.29875182363430053,
+      "fcf_conversion": 0.9554173146708139,
+      "debt_assets": 0.6982976099265599,
+      "liabilities_assets": 1.0903145030179582,
+      "current_ratio": 0.8303315595579206,
+      "interest_coverage": 7.354838709677419,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": 2.5,
+      "iom_comps": 2.7,
+      "idl_comps": -0.2,
+      "global_comps": 1.9,
+      "restaurants": 42018.0
+    },
+    {
+      "quarter": "2024-Q2",
+      "period_end": "2024-06-30",
+      "release_file": "reports/MCD-2024-Q2-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2024-07-29-McDONALDS-REPORTS-SECOND-QUARTER-2024-RESULTS",
+      "filing_file": "reports/MCD-2024-Q2-10-Q.html",
+      "pdf_file": "reports/MCD-2024-Q2-10-Q.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000123/mcd-20240630.htm",
+      "filing_date": "2024-08-08",
+      "cashflow_method": "reported single quarter",
+      "prior_year": {
+        "revenue": 6498.0,
+        "franchise_revenue": 3933.0,
+        "company_revenue": 2487.0,
+        "other_revenue": 77.0,
+        "franchise_cost": 618.0,
+        "company_cost": 2091.0,
+        "other_restaurant_cost": 57.0,
+        "sga_da": 95.0,
+        "sga_other": 567.0,
+        "other_operating_cost": -36.0,
+        "operating_income": 3104.0,
+        "interest_expense": 330.0,
+        "nonoperating_cost": -43.0,
+        "pretax": 2817.0,
+        "tax": 506.0,
+        "net_income": 2310.0,
+        "diluted_eps": 3.15,
+        "diluted_shares": 734.3
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2024-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        },
+        "cash": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2024-06-30"
+        },
+        "receivables": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2024-06-30"
+        },
+        "inventory": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2024-06-30"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2024-06-30"
+        },
+        "ppe": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2024-06-30"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2024-06-30"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2024-06-30"
+        },
+        "assets": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2024-06-30"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2024-06-30"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2024-06-30"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2024-06-30"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2024-06-30"
+        },
+        "equity": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2024-06-30"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2024-06-30"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2024-06-30"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2024-06-30"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2024-06-30"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2024-06-30"
+        },
+        "cfo": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        },
+        "capex": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        },
+        "da": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:DepreciationAndAmortization",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        },
+        "dividends_paid": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:PaymentsOfDividendsCommonStock",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        },
+        "buybacks": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        },
+        "cfi": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        },
+        "cff": {
+          "file": "reports/MCD-2024-Q2-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "start": "2024-04-01",
+          "end": "2024-06-30"
+        }
+      },
+      "revenue": 6490.0,
+      "franchise_revenue": 3940.0,
+      "company_revenue": 2461.0,
+      "other_revenue": 89.0,
+      "franchise_cost": 629.0,
+      "company_cost": 2074.0,
+      "other_restaurant_cost": 69.0,
+      "sga_da": 101.0,
+      "sga_other": 590.0,
+      "other_operating_cost": 107.0,
+      "operating_income": 2920.0,
+      "interest_expense": 373.0,
+      "nonoperating_cost": -9.0,
+      "pretax": 2555.0,
+      "tax": 533.0,
+      "net_income": 2022.0,
+      "diluted_eps": 2.8,
+      "diluted_shares": 722.0,
+      "basic_eps": 2.81,
+      "basic_shares": 718.8,
+      "cash": 792.0,
+      "receivables": 2404.0,
+      "inventory": 46.0,
+      "current_assets": 4205.0,
+      "ppe": 24811.0,
+      "goodwill": 3048.0,
+      "rou_assets": 13234.0,
+      "assets": 53801.0,
+      "current_liabilities": 3910.0,
+      "long_debt": 38524.0,
+      "lease_current": 655.0,
+      "lease_noncurrent": 12820.0,
+      "equity": -4824.0,
+      "retained_earnings": 65026.0,
+      "treasury_stock": 76459.0,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": 0.0,
+      "cfo": 1689.0,
+      "capex": 628.0,
+      "da": 502.0,
+      "dividends_paid": 1199.0,
+      "buybacks": 934.0,
+      "cfi": -846.0,
+      "cff": -869.0,
+      "debt": 38524.0,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 58625.0,
+      "noncurrent_assets": 49596.0,
+      "net_debt": 37732.0,
+      "leases": 13475.0,
+      "sga": 691.0,
+      "restaurant_cost": 2772.0,
+      "restaurant_profit": 3718.0,
+      "franchise_profit": 3311.0,
+      "company_profit": 387.0,
+      "ebitda": 3422.0,
+      "fcf": 1061.0,
+      "nonoperating_income": 9.0,
+      "net_financial_income": -364.0,
+      "operating_margin": 0.44992295839753466,
+      "net_margin": 0.3115562403697997,
+      "restaurant_margin": 0.5728813559322034,
+      "ebitda_margin": 0.5272727272727272,
+      "franchise_margin": 0.8403553299492386,
+      "company_margin": 0.1572531491263714,
+      "fcf_margin": 0.16348228043143298,
+      "fcf_conversion": 0.5247279920870426,
+      "debt_assets": 0.7160461701455363,
+      "liabilities_assets": 1.0896637608966375,
+      "current_ratio": 1.0754475703324808,
+      "interest_coverage": 7.828418230563003,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": -0.7,
+      "iom_comps": -1.1,
+      "idl_comps": -1.3,
+      "global_comps": -1.0,
+      "restaurants": 42406.0
+    },
+    {
+      "quarter": "2024-Q3",
+      "period_end": "2024-09-30",
+      "release_file": "reports/MCD-2024-Q3-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2024-10-29-McDONALDS-REPORTS-THIRD-QUARTER-2024-RESULTS",
+      "filing_file": "reports/MCD-2024-Q3-10-Q.html",
+      "pdf_file": "reports/MCD-2024-Q3-10-Q.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390824000156/mcd-20240930.htm",
+      "filing_date": "2024-11-07",
+      "cashflow_method": "reported single quarter",
+      "prior_year": {
+        "revenue": 6692.0,
+        "franchise_revenue": 4047.0,
+        "company_revenue": 2556.0,
+        "other_revenue": 89.0,
+        "franchise_cost": 625.0,
+        "company_cost": 2135.0,
+        "other_restaurant_cost": 68.0,
+        "sga_da": 97.0,
+        "sga_other": 584.0,
+        "other_operating_cost": -25.0,
+        "operating_income": 3208.0,
+        "interest_expense": 341.0,
+        "nonoperating_cost": -56.0,
+        "pretax": 2924.0,
+        "tax": 606.0,
+        "net_income": 2317.0,
+        "diluted_eps": 3.17,
+        "diluted_shares": 731.6
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2024-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2024-07-01",
+          "end": "2024-09-30"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2024-07-01",
+          "end": "2024-09-30"
+        },
+        "cash": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2024-09-30"
+        },
+        "receivables": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2024-09-30"
+        },
+        "inventory": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2024-09-30"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2024-09-30"
+        },
+        "ppe": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2024-09-30"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2024-09-30"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2024-09-30"
+        },
+        "assets": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2024-09-30"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2024-09-30"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2024-09-30"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2024-09-30"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2024-09-30"
+        },
+        "equity": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2024-09-30"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2024-09-30"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2024-09-30"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2024-09-30"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2024-09-30"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2024-09-30"
+        },
+        "cfo": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "start": "2024-07-01",
+          "end": "2024-09-30"
+        },
+        "capex": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "start": "2024-07-01",
+          "end": "2024-09-30"
+        },
+        "da": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:DepreciationAndAmortization",
+          "start": "2024-07-01",
+          "end": "2024-09-30"
+        },
+        "dividends_paid": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:PaymentsOfDividendsCommonStock",
+          "start": "2024-07-01",
+          "end": "2024-09-30"
+        },
+        "buybacks": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+          "start": "2024-07-01",
+          "end": "2024-09-30"
+        },
+        "cfi": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+          "start": "2024-07-01",
+          "end": "2024-09-30"
+        },
+        "cff": {
+          "file": "reports/MCD-2024-Q3-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "start": "2024-07-01",
+          "end": "2024-09-30"
+        }
+      },
+      "revenue": 6873.0,
+      "franchise_revenue": 4094.0,
+      "company_revenue": 2656.0,
+      "other_revenue": 124.0,
+      "franchise_cost": 646.0,
+      "company_cost": 2248.0,
+      "other_restaurant_cost": 104.0,
+      "sga_da": 111.0,
+      "sga_other": 536.0,
+      "other_operating_cost": 39.0,
+      "operating_income": 3188.0,
+      "interest_expense": 381.0,
+      "nonoperating_cost": -36.0,
+      "pretax": 2843.0,
+      "tax": 588.0,
+      "net_income": 2255.0,
+      "diluted_eps": 3.13,
+      "diluted_shares": 720.0,
+      "basic_eps": 3.15,
+      "basic_shares": 716.7,
+      "cash": 1221.0,
+      "receivables": 2460.0,
+      "inventory": 54.0,
+      "current_assets": 4912.0,
+      "ppe": 25775.0,
+      "goodwill": 3220.0,
+      "rou_assets": 13632.0,
+      "assets": 56172.0,
+      "current_liabilities": 6308.0,
+      "long_debt": 38990.0,
+      "lease_current": 668.0,
+      "lease_noncurrent": 13157.0,
+      "equity": -5177.0,
+      "retained_earnings": 64819.0,
+      "treasury_stock": 76870.0,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": 596.0,
+      "cfo": 2736.0,
+      "capex": 794.0,
+      "da": 532.0,
+      "dividends_paid": 1197.0,
+      "buybacks": 469.0,
+      "cfi": -1266.0,
+      "cff": -1087.0,
+      "debt": 39586.0,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 61349.0,
+      "noncurrent_assets": 51260.0,
+      "net_debt": 38365.0,
+      "leases": 13825.0,
+      "sga": 647.0,
+      "restaurant_cost": 2998.0,
+      "restaurant_profit": 3875.0,
+      "franchise_profit": 3448.0,
+      "company_profit": 408.0,
+      "ebitda": 3720.0,
+      "fcf": 1942.0,
+      "nonoperating_income": 36.0,
+      "net_financial_income": -345.0,
+      "operating_margin": 0.4638440273534119,
+      "net_margin": 0.3280954459479121,
+      "restaurant_margin": 0.5638003782918667,
+      "ebitda_margin": 0.5412483631601921,
+      "franchise_margin": 0.8422081094284318,
+      "company_margin": 0.1536144578313253,
+      "fcf_margin": 0.282554925069111,
+      "fcf_conversion": 0.8611973392461197,
+      "debt_assets": 0.7047283344014812,
+      "liabilities_assets": 1.0921633554083885,
+      "current_ratio": 0.7786937222574508,
+      "interest_coverage": 8.36745406824147,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": 0.3,
+      "iom_comps": -2.1,
+      "idl_comps": -3.5,
+      "global_comps": -1.5,
+      "restaurants": 42819.0
+    },
+    {
+      "quarter": "2024-Q4",
+      "period_end": "2024-12-31",
+      "release_file": "reports/MCD-2024-Q4-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2025-02-10-McDONALDS-REPORTS-FOURTH-QUARTER-AND-FULL-YEAR-2024-RESULTS",
+      "filing_file": "reports/MCD-2024-Q4-10-K.html",
+      "pdf_file": "reports/MCD-2024-Q4-10-K.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000012/mcd-20241231.htm",
+      "filing_date": "2025-02-25",
+      "cashflow_method": "full-year minus nine-months",
+      "prior_year": {
+        "revenue": 6406.0,
+        "franchise_revenue": 3869.0,
+        "company_revenue": 2474.0,
+        "other_revenue": 63.0,
+        "franchise_cost": 633.0,
+        "company_cost": 2075.0,
+        "other_restaurant_cost": 45.0,
+        "sga_da": 91.0,
+        "sga_other": 731.0,
+        "other_operating_cost": 31.0,
+        "operating_income": 2802.0,
+        "interest_expense": 360.0,
+        "nonoperating_cost": -73.0,
+        "pretax": 2515.0,
+        "tax": 476.0,
+        "net_income": 2039.0,
+        "diluted_eps": 2.8,
+        "diluted_shares": 727.8
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2024-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2024-10-01",
+          "end": "2024-12-31"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2024-10-01",
+          "end": "2024-12-31"
+        },
+        "cash": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2024-12-31"
+        },
+        "receivables": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2024-12-31"
+        },
+        "inventory": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2024-12-31"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2024-12-31"
+        },
+        "ppe": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2024-12-31"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2024-12-31"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2024-12-31"
+        },
+        "assets": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2024-12-31"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2024-12-31"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2024-12-31"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2024-12-31"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2024-12-31"
+        },
+        "equity": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2024-12-31"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2024-12-31"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2024-12-31"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2024-12-31"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2024-12-31"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2024-Q4-10-K.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2024-12-31"
+        },
+        "cfo": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2024-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2024-Q3-10-Q.html",
+          "annual": 9447.0,
+          "nine_months": 6816.0
+        },
+        "capex": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2024-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2024-Q3-10-Q.html",
+          "annual": 2775.0,
+          "nine_months": 1968.0
+        },
+        "da": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2024-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2024-Q3-10-Q.html",
+          "annual": 2097.0,
+          "nine_months": 1544.0
+        },
+        "dividends_paid": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2024-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2024-Q3-10-Q.html",
+          "annual": 4870.0,
+          "nine_months": 3602.0
+        },
+        "buybacks": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2024-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2024-Q3-10-Q.html",
+          "annual": 2824.0,
+          "nine_months": 2321.0
+        },
+        "cfi": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2024-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2024-Q3-10-Q.html",
+          "annual": -5346.0,
+          "nine_months": -4604.0
+        },
+        "cff": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2024-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2024-Q3-10-Q.html",
+          "annual": -7495.0,
+          "nine_months": -5617.0
+        }
+      },
+      "revenue": 6388.0,
+      "franchise_revenue": 3958.0,
+      "company_revenue": 2310.0,
+      "other_revenue": 120.0,
+      "franchise_cost": 635.0,
+      "company_cost": 1977.0,
+      "other_restaurant_cost": 98.0,
+      "sga_da": 136.0,
+      "sga_other": 664.0,
+      "other_operating_cost": 10.0,
+      "operating_income": 2868.0,
+      "interest_expense": 380.0,
+      "nonoperating_cost": -49.0,
+      "pretax": 2537.0,
+      "tax": 521.0,
+      "net_income": 2017.0,
+      "diluted_eps": 2.8,
+      "diluted_shares": 719.7,
+      "basic_eps": null,
+      "basic_shares": null,
+      "cash": 1085.0,
+      "receivables": 2383.0,
+      "inventory": 56.0,
+      "current_assets": 4599.0,
+      "ppe": 25295.0,
+      "goodwill": 3145.0,
+      "rou_assets": 13339.0,
+      "assets": 55182.0,
+      "current_liabilities": 3861.0,
+      "long_debt": 38424.0,
+      "lease_current": 636.0,
+      "lease_noncurrent": 12888.0,
+      "equity": -3797.0,
+      "retained_earnings": 66834.0,
+      "treasury_stock": 77375.0,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": 0.0,
+      "cfo": 2631.0,
+      "capex": 807.0,
+      "da": 553.0,
+      "dividends_paid": 1268.0,
+      "buybacks": 503.0,
+      "cfi": -742.0,
+      "cff": -1878.0,
+      "debt": 38424.0,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 58979.0,
+      "noncurrent_assets": 50583.0,
+      "net_debt": 37339.0,
+      "leases": 13524.0,
+      "sga": 800.0,
+      "restaurant_cost": 2710.0,
+      "restaurant_profit": 3678.0,
+      "franchise_profit": 3323.0,
+      "company_profit": 333.0,
+      "ebitda": 3421.0,
+      "fcf": 1824.0,
+      "nonoperating_income": 49.0,
+      "net_financial_income": -331.0,
+      "operating_margin": 0.4489668127739512,
+      "net_margin": 0.3157482780212899,
+      "restaurant_margin": 0.5757670632435817,
+      "ebitda_margin": 0.5355353788353162,
+      "franchise_margin": 0.8395654370894391,
+      "company_margin": 0.14415584415584415,
+      "fcf_margin": 0.2855353788353162,
+      "fcf_conversion": 0.9043133366385722,
+      "debt_assets": 0.6963140154398173,
+      "liabilities_assets": 1.0688086694936754,
+      "current_ratio": 1.191142191142191,
+      "interest_coverage": 7.5473684210526315,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": -1.4,
+      "iom_comps": 0.1,
+      "idl_comps": 4.1,
+      "global_comps": 0.4,
+      "restaurants": 43477.0
+    },
+    {
+      "quarter": "2025-Q1",
+      "period_end": "2025-03-31",
+      "release_file": "reports/MCD-2025-Q1-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2025-05-01-McDONALDS-REPORTS-FIRST-QUARTER-2025-RESULTS",
+      "filing_file": "reports/MCD-2025-Q1-10-Q.html",
+      "pdf_file": "reports/MCD-2025-Q1-10-Q.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000025/mcd-20250331.htm",
+      "filing_date": "2025-05-12",
+      "cashflow_method": "reported single quarter",
+      "prior_year": {
+        "revenue": 6169.0,
+        "franchise_revenue": 3723.0,
+        "company_revenue": 2355.0,
+        "other_revenue": 91.0,
+        "franchise_cost": 627.0,
+        "company_cost": 2035.0,
+        "other_restaurant_cost": 68.0,
+        "sga_da": 99.0,
+        "sga_other": 622.0,
+        "other_operating_cost": -17.0,
+        "operating_income": 2736.0,
+        "interest_expense": 372.0,
+        "nonoperating_cost": -45.0,
+        "pretax": 2409.0,
+        "tax": 479.0,
+        "net_income": 1929.0,
+        "diluted_eps": 2.66,
+        "diluted_shares": 725.9
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2025-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "cash": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2025-03-31"
+        },
+        "receivables": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2025-03-31"
+        },
+        "inventory": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2025-03-31"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2025-03-31"
+        },
+        "ppe": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2025-03-31"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2025-03-31"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2025-03-31"
+        },
+        "assets": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2025-03-31"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2025-03-31"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2025-03-31"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2025-03-31"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2025-03-31"
+        },
+        "equity": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2025-03-31"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2025-03-31"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2025-03-31"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2025-03-31"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2025-03-31"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2025-03-31"
+        },
+        "cfo": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "capex": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "da": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:DepreciationAndAmortization",
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "dividends_paid": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:PaymentsOfDividendsCommonStock",
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "buybacks": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "cfi": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        },
+        "cff": {
+          "file": "reports/MCD-2025-Q1-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "start": "2025-01-01",
+          "end": "2025-03-31"
+        }
+      },
+      "revenue": 5956.0,
+      "franchise_revenue": 3661.0,
+      "company_revenue": 2132.0,
+      "other_revenue": 162.0,
+      "franchise_cost": 620.0,
+      "company_cost": 1859.0,
+      "other_restaurant_cost": 140.0,
+      "sga_da": 107.0,
+      "sga_other": 575.0,
+      "other_operating_cost": 7.0,
+      "operating_income": 2648.0,
+      "interest_expense": 376.0,
+      "nonoperating_cost": -57.0,
+      "pretax": 2330.0,
+      "tax": 461.0,
+      "net_income": 1868.0,
+      "diluted_eps": 2.6,
+      "diluted_shares": 718.2,
+      "basic_eps": 2.61,
+      "basic_shares": 714.9,
+      "cash": 1238.0,
+      "receivables": 2387.0,
+      "inventory": 51.0,
+      "current_assets": 4735.0,
+      "ppe": 25749.0,
+      "goodwill": 3186.0,
+      "rou_assets": 13642.0,
+      "assets": 56329.0,
+      "current_liabilities": 4008.0,
+      "long_debt": 38845.0,
+      "lease_current": 663.0,
+      "lease_noncurrent": 13175.0,
+      "equity": -3454.0,
+      "retained_earnings": 67436.0,
+      "treasury_stock": 77773.0,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": 80.0,
+      "cfo": 2428.0,
+      "capex": 551.0,
+      "da": 520.0,
+      "dividends_paid": 1266.0,
+      "buybacks": 477.0,
+      "cfi": -771.0,
+      "cff": -1543.0,
+      "debt": 38925.0,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 59783.0,
+      "noncurrent_assets": 51594.0,
+      "net_debt": 37687.0,
+      "leases": 13838.0,
+      "sga": 682.0,
+      "restaurant_cost": 2619.0,
+      "restaurant_profit": 3337.0,
+      "franchise_profit": 3041.0,
+      "company_profit": 273.0,
+      "ebitda": 3168.0,
+      "fcf": 1877.0,
+      "nonoperating_income": 57.0,
+      "net_financial_income": -319.0,
+      "operating_margin": 0.4445936870382807,
+      "net_margin": 0.31363331094694424,
+      "restaurant_margin": 0.5602753525856279,
+      "ebitda_margin": 0.5319006044325051,
+      "franchise_margin": 0.8306473641081672,
+      "company_margin": 0.12804878048780488,
+      "fcf_margin": 0.3151443922095366,
+      "fcf_conversion": 1.0048179871520342,
+      "debt_assets": 0.691029487475368,
+      "liabilities_assets": 1.0613183262617834,
+      "current_ratio": 1.1813872255489022,
+      "interest_coverage": 7.042553191489362,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": -3.6,
+      "iom_comps": -1.0,
+      "idl_comps": 3.5,
+      "global_comps": -1.0,
+      "restaurants": 43756.0
+    },
+    {
+      "quarter": "2025-Q2",
+      "period_end": "2025-06-30",
+      "release_file": "reports/MCD-2025-Q2-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2025-08-06-McDONALDS-REPORTS-SECOND-QUARTER-2025-RESULTS",
+      "filing_file": "reports/MCD-2025-Q2-10-Q.html",
+      "pdf_file": "reports/MCD-2025-Q2-10-Q.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000039/mcd-20250630.htm",
+      "filing_date": "2025-08-06",
+      "cashflow_method": "reported single quarter",
+      "prior_year": {
+        "revenue": 6490.0,
+        "franchise_revenue": 3940.0,
+        "company_revenue": 2461.0,
+        "other_revenue": 89.0,
+        "franchise_cost": 629.0,
+        "company_cost": 2074.0,
+        "other_restaurant_cost": 69.0,
+        "sga_da": 101.0,
+        "sga_other": 590.0,
+        "other_operating_cost": 107.0,
+        "operating_income": 2920.0,
+        "interest_expense": 373.0,
+        "nonoperating_cost": -9.0,
+        "pretax": 2555.0,
+        "tax": 533.0,
+        "net_income": 2022.0,
+        "diluted_eps": 2.8,
+        "diluted_shares": 722.0
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2025-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "cash": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2025-06-30"
+        },
+        "receivables": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2025-06-30"
+        },
+        "inventory": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2025-06-30"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2025-06-30"
+        },
+        "ppe": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2025-06-30"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2025-06-30"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2025-06-30"
+        },
+        "assets": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2025-06-30"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2025-06-30"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2025-06-30"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2025-06-30"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2025-06-30"
+        },
+        "equity": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2025-06-30"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2025-06-30"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2025-06-30"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2025-06-30"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2025-06-30"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2025-06-30"
+        },
+        "cfo": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "capex": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "da": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:DepreciationAndAmortization",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "dividends_paid": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:PaymentsOfDividendsCommonStock",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "buybacks": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "cfi": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        },
+        "cff": {
+          "file": "reports/MCD-2025-Q2-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "start": "2025-04-01",
+          "end": "2025-06-30"
+        }
+      },
+      "revenue": 6843.0,
+      "franchise_revenue": 4213.0,
+      "company_revenue": 2458.0,
+      "other_revenue": 172.0,
+      "franchise_cost": 654.0,
+      "company_cost": 2078.0,
+      "other_restaurant_cost": 149.0,
+      "sga_da": 106.0,
+      "sga_other": 595.0,
+      "other_operating_cost": 29.0,
+      "operating_income": 3232.0,
+      "interest_expense": 390.0,
+      "nonoperating_cost": -18.0,
+      "pretax": 2861.0,
+      "tax": 608.0,
+      "net_income": 2253.0,
+      "diluted_eps": 3.14,
+      "diluted_shares": 717.6,
+      "basic_eps": 3.15,
+      "basic_shares": 714.5,
+      "cash": 1876.0,
+      "receivables": 2550.0,
+      "inventory": 55.0,
+      "current_assets": 5601.0,
+      "ppe": 27039.0,
+      "goodwill": 3308.0,
+      "rou_assets": 14286.0,
+      "assets": 59555.0,
+      "current_liabilities": 4298.0,
+      "long_debt": 40801.0,
+      "lease_current": 686.0,
+      "lease_noncurrent": 13778.0,
+      "equity": -2760.0,
+      "retained_earnings": 68424.0,
+      "treasury_stock": 78271.0,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": 602.0,
+      "cfo": 1998.0,
+      "capex": 744.0,
+      "da": 544.0,
+      "dividends_paid": 1265.0,
+      "buybacks": 505.0,
+      "cfi": -869.0,
+      "cff": -555.0,
+      "debt": 41403.0,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 62315.0,
+      "noncurrent_assets": 53954.0,
+      "net_debt": 39527.0,
+      "leases": 14464.0,
+      "sga": 701.0,
+      "restaurant_cost": 2881.0,
+      "restaurant_profit": 3962.0,
+      "franchise_profit": 3559.0,
+      "company_profit": 380.0,
+      "ebitda": 3776.0,
+      "fcf": 1254.0,
+      "nonoperating_income": 18.0,
+      "net_financial_income": -372.0,
+      "operating_margin": 0.47230746748502117,
+      "net_margin": 0.3292415607189829,
+      "restaurant_margin": 0.578985824930586,
+      "ebitda_margin": 0.551804763992401,
+      "franchise_margin": 0.8447661998575837,
+      "company_margin": 0.15459723352318958,
+      "fcf_margin": 0.1832529592284086,
+      "fcf_conversion": 0.5565912117177098,
+      "debt_assets": 0.6952061119973134,
+      "liabilities_assets": 1.0463437158928721,
+      "current_ratio": 1.30316426244765,
+      "interest_coverage": 8.287179487179488,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": 2.5,
+      "iom_comps": 4.0,
+      "idl_comps": 5.6,
+      "global_comps": 3.8,
+      "restaurants": 44113.0
+    },
+    {
+      "quarter": "2025-Q3",
+      "period_end": "2025-09-30",
+      "release_file": "reports/MCD-2025-Q3-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2025-11-05-McDONALDS-REPORTS-THIRD-QUARTER-2025-RESULTS",
+      "filing_file": "reports/MCD-2025-Q3-10-Q.html",
+      "pdf_file": "reports/MCD-2025-Q3-10-Q.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390825000059/mcd-20250930.htm",
+      "filing_date": "2025-11-05",
+      "cashflow_method": "reported single quarter",
+      "prior_year": {
+        "revenue": 6873.0,
+        "franchise_revenue": 4094.0,
+        "company_revenue": 2656.0,
+        "other_revenue": 124.0,
+        "franchise_cost": 646.0,
+        "company_cost": 2248.0,
+        "other_restaurant_cost": 104.0,
+        "sga_da": 111.0,
+        "sga_other": 536.0,
+        "other_operating_cost": 39.0,
+        "operating_income": 3188.0,
+        "interest_expense": 381.0,
+        "nonoperating_cost": -36.0,
+        "pretax": 2843.0,
+        "tax": 588.0,
+        "net_income": 2255.0,
+        "diluted_eps": 3.13,
+        "diluted_shares": 720.0
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2025-Q3-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2025-07-01",
+          "end": "2025-09-30"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2025-07-01",
+          "end": "2025-09-30"
+        },
+        "cash": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2025-09-30"
+        },
+        "receivables": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2025-09-30"
+        },
+        "inventory": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2025-09-30"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2025-09-30"
+        },
+        "ppe": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2025-09-30"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2025-09-30"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2025-09-30"
+        },
+        "assets": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2025-09-30"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2025-09-30"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2025-09-30"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2025-09-30"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2025-09-30"
+        },
+        "equity": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2025-09-30"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2025-09-30"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2025-09-30"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2025-09-30"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2025-09-30"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2025-09-30"
+        },
+        "cfo": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "start": "2025-07-01",
+          "end": "2025-09-30"
+        },
+        "capex": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "start": "2025-07-01",
+          "end": "2025-09-30"
+        },
+        "da": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:DepreciationAndAmortization",
+          "start": "2025-07-01",
+          "end": "2025-09-30"
+        },
+        "dividends_paid": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:PaymentsOfDividendsCommonStock",
+          "start": "2025-07-01",
+          "end": "2025-09-30"
+        },
+        "buybacks": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+          "start": "2025-07-01",
+          "end": "2025-09-30"
+        },
+        "cfi": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+          "start": "2025-07-01",
+          "end": "2025-09-30"
+        },
+        "cff": {
+          "file": "reports/MCD-2025-Q3-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "start": "2025-07-01",
+          "end": "2025-09-30"
+        }
+      },
+      "revenue": 7078.0,
+      "franchise_revenue": 4363.0,
+      "company_revenue": 2563.0,
+      "other_revenue": 151.0,
+      "franchise_cost": 666.0,
+      "company_cost": 2172.0,
+      "other_restaurant_cost": 135.0,
+      "sga_da": 121.0,
+      "sga_other": 664.0,
+      "other_operating_cost": -37.0,
+      "operating_income": 3357.0,
+      "interest_expense": 406.0,
+      "nonoperating_cost": 1.0,
+      "pretax": 2949.0,
+      "tax": 671.0,
+      "net_income": 2278.0,
+      "diluted_eps": 3.18,
+      "diluted_shares": 715.9,
+      "basic_eps": 3.2,
+      "basic_shares": 712.9,
+      "cash": 2413.0,
+      "receivables": 2579.0,
+      "inventory": 55.0,
+      "current_assets": 6079.0,
+      "ppe": 27486.0,
+      "goodwill": 3306.0,
+      "rou_assets": 14285.0,
+      "assets": 60608.0,
+      "current_liabilities": 6079.0,
+      "long_debt": 39483.0,
+      "lease_current": 698.0,
+      "lease_noncurrent": 13837.0,
+      "equity": -2163.0,
+      "retained_earnings": 69440.0,
+      "treasury_stock": 78766.0,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": 1800.0,
+      "cfo": 3428.0,
+      "capex": 1011.0,
+      "da": 559.0,
+      "dividends_paid": 1262.0,
+      "buybacks": 501.0,
+      "cfi": -1112.0,
+      "cff": -1786.0,
+      "debt": 41283.0,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 62771.0,
+      "noncurrent_assets": 54529.0,
+      "net_debt": 38870.0,
+      "leases": 14535.0,
+      "sga": 785.0,
+      "restaurant_cost": 2973.0,
+      "restaurant_profit": 4105.0,
+      "franchise_profit": 3697.0,
+      "company_profit": 391.0,
+      "ebitda": 3916.0,
+      "fcf": 2417.0,
+      "nonoperating_income": -1.0,
+      "net_financial_income": -407.0,
+      "operating_margin": 0.47428652161627577,
+      "net_margin": 0.32184232834133936,
+      "restaurant_margin": 0.579966092116417,
+      "ebitda_margin": 0.5532636337948573,
+      "franchise_margin": 0.8473527389410955,
+      "company_margin": 0.15255559890753023,
+      "fcf_margin": 0.3414806442497881,
+      "fcf_conversion": 1.0610184372256366,
+      "debt_assets": 0.6811477032734953,
+      "liabilities_assets": 1.0356883579725449,
+      "current_ratio": 1.0,
+      "interest_coverage": 8.268472906403941,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": 2.4,
+      "iom_comps": 4.3,
+      "idl_comps": 4.7,
+      "global_comps": 3.6,
+      "restaurants": 44599.0
+    },
+    {
+      "quarter": "2025-Q4",
+      "period_end": "2025-12-31",
+      "release_file": "reports/MCD-2025-Q4-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2026-02-11-McDONALDS-REPORTS-FOURTH-QUARTER-AND-FULL-YEAR-2025-RESULTS",
+      "filing_file": "reports/MCD-2025-Q4-10-K.html",
+      "pdf_file": "reports/MCD-2025-Q4-10-K.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/mcd-20251231.htm",
+      "filing_date": "2026-02-24",
+      "cashflow_method": "full-year minus nine-months",
+      "prior_year": {
+        "revenue": 6388.0,
+        "franchise_revenue": 3958.0,
+        "company_revenue": 2310.0,
+        "other_revenue": 120.0,
+        "franchise_cost": 635.0,
+        "company_cost": 1977.0,
+        "other_restaurant_cost": 98.0,
+        "sga_da": 136.0,
+        "sga_other": 664.0,
+        "other_operating_cost": 10.0,
+        "operating_income": 2868.0,
+        "interest_expense": 380.0,
+        "nonoperating_cost": -49.0,
+        "pretax": 2537.0,
+        "tax": 521.0,
+        "net_income": 2017.0,
+        "diluted_eps": 2.8,
+        "diluted_shares": 719.7
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2025-Q4-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2025-10-01",
+          "end": "2025-12-31"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2025-10-01",
+          "end": "2025-12-31"
+        },
+        "cash": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2025-12-31"
+        },
+        "receivables": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2025-12-31"
+        },
+        "inventory": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2025-12-31"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2025-12-31"
+        },
+        "ppe": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2025-12-31"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2025-12-31"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2025-12-31"
+        },
+        "assets": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2025-12-31"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2025-12-31"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2025-12-31"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2025-12-31"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2025-12-31"
+        },
+        "equity": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2025-12-31"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2025-12-31"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2025-12-31"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2025-12-31"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2025-12-31"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2025-Q4-10-K.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2025-12-31"
+        },
+        "cfo": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2025-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2025-Q3-10-Q.html",
+          "annual": 10551.0,
+          "nine_months": 7854.0
+        },
+        "capex": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2025-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2025-Q3-10-Q.html",
+          "annual": 3365.0,
+          "nine_months": 2306.0
+        },
+        "da": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2025-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2025-Q3-10-Q.html",
+          "annual": 2199.0,
+          "nine_months": 1623.0
+        },
+        "dividends_paid": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2025-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2025-Q3-10-Q.html",
+          "annual": 5115.0,
+          "nine_months": 3792.0
+        },
+        "buybacks": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2025-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2025-Q3-10-Q.html",
+          "annual": 2056.0,
+          "nine_months": 1483.0
+        },
+        "cfi": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2025-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2025-Q3-10-Q.html",
+          "annual": -3822.0,
+          "nine_months": -2753.0
+        },
+        "cff": {
+          "formula": "FY − 9M",
+          "annual_file": "reports/MCD-2025-Q4-10-K.html",
+          "nine_month_file": "reports/MCD-2025-Q3-10-Q.html",
+          "annual": -7125.0,
+          "nine_months": -3884.0
+        }
+      },
+      "revenue": 7009.0,
+      "franchise_revenue": 4311.0,
+      "company_revenue": 2536.0,
+      "other_revenue": 162.0,
+      "franchise_cost": 678.0,
+      "company_cost": 2159.0,
+      "other_restaurant_cost": 140.0,
+      "sga_da": 123.0,
+      "sga_other": 749.0,
+      "other_operating_cost": 4.0,
+      "operating_income": 3156.0,
+      "interest_expense": 410.0,
+      "nonoperating_cost": -12.0,
+      "pretax": 2757.0,
+      "tax": 594.0,
+      "net_income": 2164.0,
+      "diluted_eps": 3.03,
+      "diluted_shares": 714.2,
+      "basic_eps": null,
+      "basic_shares": null,
+      "cash": 774.0,
+      "receivables": 2466.0,
+      "inventory": 61.0,
+      "current_assets": 4163.0,
+      "ppe": 28241.0,
+      "goodwill": 3354.0,
+      "rou_assets": 14606.0,
+      "assets": 59515.0,
+      "current_liabilities": 4361.0,
+      "long_debt": 39973.0,
+      "lease_current": 694.0,
+      "lease_noncurrent": 14147.0,
+      "equity": -1791.0,
+      "retained_earnings": 70282.0,
+      "treasury_stock": 79316.0,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": null,
+      "cfo": 2697.0,
+      "capex": 1059.0,
+      "da": 576.0,
+      "dividends_paid": 1323.0,
+      "buybacks": 573.0,
+      "cfi": -1069.0,
+      "cff": -3241.0,
+      "debt": 39973.0,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 61306.0,
+      "noncurrent_assets": 55352.0,
+      "net_debt": 39199.0,
+      "leases": 14841.0,
+      "sga": 872.0,
+      "restaurant_cost": 2977.0,
+      "restaurant_profit": 4032.0,
+      "franchise_profit": 3633.0,
+      "company_profit": 377.0,
+      "ebitda": 3732.0,
+      "fcf": 1638.0,
+      "nonoperating_income": 12.0,
+      "net_financial_income": -398.0,
+      "operating_margin": 0.45027821372521043,
+      "net_margin": 0.30874589813097447,
+      "restaurant_margin": 0.5752603795120559,
+      "ebitda_margin": 0.5324582679412184,
+      "franchise_margin": 0.8427279053583855,
+      "company_margin": 0.14865930599369084,
+      "fcf_margin": 0.23369952917677272,
+      "fcf_conversion": 0.7569316081330869,
+      "debt_assets": 0.6716458035789297,
+      "liabilities_assets": 1.0300932538015626,
+      "current_ratio": 0.9545975693648245,
+      "interest_coverage": 7.697560975609756,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": 6.8,
+      "iom_comps": 5.2,
+      "idl_comps": 4.5,
+      "global_comps": 5.7,
+      "restaurants": 45356.0
+    },
+    {
+      "quarter": "2026-Q1",
+      "period_end": "2026-03-31",
+      "release_file": "reports/MCD-2026-Q1-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2026-05-07-McDONALDS-REPORTS-FIRST-QUARTER-2026-RESULTS",
+      "filing_file": "reports/MCD-2026-Q1-10-Q.html",
+      "pdf_file": "reports/MCD-2026-Q1-10-Q.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000051/mcd-20260331.htm",
+      "filing_date": "2026-05-07",
+      "cashflow_method": "reported single quarter",
+      "prior_year": {
+        "revenue": 5956.0,
+        "franchise_revenue": 3661.0,
+        "company_revenue": 2132.0,
+        "other_revenue": 162.0,
+        "franchise_cost": 620.0,
+        "company_cost": 1859.0,
+        "other_restaurant_cost": 140.0,
+        "sga_da": 107.0,
+        "sga_other": 575.0,
+        "other_operating_cost": 7.0,
+        "operating_income": 2648.0,
+        "interest_expense": 376.0,
+        "nonoperating_cost": -57.0,
+        "pretax": 2330.0,
+        "tax": 461.0,
+        "net_income": 1868.0,
+        "diluted_eps": 2.6,
+        "diluted_shares": 718.2
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2026-Q1-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "cash": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2026-03-31"
+        },
+        "receivables": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2026-03-31"
+        },
+        "inventory": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2026-03-31"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2026-03-31"
+        },
+        "ppe": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2026-03-31"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2026-03-31"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2026-03-31"
+        },
+        "assets": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2026-03-31"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2026-03-31"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2026-03-31"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2026-03-31"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2026-03-31"
+        },
+        "equity": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2026-03-31"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2026-03-31"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2026-03-31"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2026-03-31"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2026-03-31"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2026-03-31"
+        },
+        "cfo": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "capex": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "da": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:DepreciationAndAmortization",
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "dividends_paid": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:PaymentsOfDividendsCommonStock",
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "buybacks": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "cfi": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        },
+        "cff": {
+          "file": "reports/MCD-2026-Q1-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "start": "2026-01-01",
+          "end": "2026-03-31"
+        }
+      },
+      "revenue": 6517.0,
+      "franchise_revenue": 4007.0,
+      "company_revenue": 2317.0,
+      "other_revenue": 193.0,
+      "franchise_cost": 676.0,
+      "company_cost": 2032.0,
+      "other_restaurant_cost": 166.0,
+      "sga_da": 111.0,
+      "sga_other": 648.0,
+      "other_operating_cost": -69.0,
+      "operating_income": 2953.0,
+      "interest_expense": 400.0,
+      "nonoperating_cost": 11.0,
+      "pretax": 2542.0,
+      "tax": 559.0,
+      "net_income": 1983.0,
+      "diluted_eps": 2.78,
+      "diluted_shares": 713.5,
+      "basic_eps": 2.79,
+      "basic_shares": 710.7,
+      "cash": 1170.0,
+      "receivables": 2432.0,
+      "inventory": 61.0,
+      "current_assets": 4709.0,
+      "ppe": 28245.0,
+      "goodwill": 3349.0,
+      "rou_assets": 14513.0,
+      "assets": 60037.0,
+      "current_liabilities": 4146.0,
+      "long_debt": 40105.0,
+      "lease_current": 707.0,
+      "lease_noncurrent": 14069.0,
+      "equity": -1286.0,
+      "retained_earnings": 70942.0,
+      "treasury_stock": 79673.0,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": null,
+      "cfo": 2412.0,
+      "capex": 682.0,
+      "da": 566.0,
+      "dividends_paid": 1323.0,
+      "buybacks": 396.0,
+      "cfi": -777.0,
+      "cff": -1225.0,
+      "debt": 40105.0,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 61323.0,
+      "noncurrent_assets": 55328.0,
+      "net_debt": 38935.0,
+      "leases": 14776.0,
+      "sga": 759.0,
+      "restaurant_cost": 2874.0,
+      "restaurant_profit": 3643.0,
+      "franchise_profit": 3331.0,
+      "company_profit": 285.0,
+      "ebitda": 3519.0,
+      "fcf": 1730.0,
+      "nonoperating_income": -11.0,
+      "net_financial_income": -411.0,
+      "operating_margin": 0.4531226024244284,
+      "net_margin": 0.30428111094061683,
+      "restaurant_margin": 0.5589995396654902,
+      "ebitda_margin": 0.5399723799294154,
+      "franchise_margin": 0.8312952333416521,
+      "company_margin": 0.12300388433318947,
+      "fcf_margin": 0.26545956728556086,
+      "fcf_conversion": 0.8724155320221886,
+      "debt_assets": 0.6680047304162433,
+      "liabilities_assets": 1.0214201242567085,
+      "current_ratio": 1.1357935359382538,
+      "interest_coverage": 7.3825,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": 3.9,
+      "iom_comps": 3.9,
+      "idl_comps": 3.4,
+      "global_comps": 3.8,
+      "restaurants": 45699.0
+    },
+    {
+      "quarter": "2026-Q2",
+      "period_end": "2026-06-30",
+      "release_file": "reports/MCD-2026-Q2-earnings-release.html",
+      "release_url": "https://mcdonalds.mediaroom.com/2026-08-04-McDONALDS-REPORTS-SECOND-QUARTER-2026-RESULTS",
+      "filing_file": "reports/MCD-2026-Q2-10-Q.html",
+      "pdf_file": "reports/MCD-2026-Q2-10-Q.pdf",
+      "filing_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000073/mcd-20260630.htm",
+      "filing_date": "2026-08-07",
+      "cashflow_method": "reported single quarter",
+      "prior_year": {
+        "revenue": 6843.0,
+        "franchise_revenue": 4213.0,
+        "company_revenue": 2458.0,
+        "other_revenue": 172.0,
+        "franchise_cost": 654.0,
+        "company_cost": 2078.0,
+        "other_restaurant_cost": 149.0,
+        "sga_da": 106.0,
+        "sga_other": 595.0,
+        "other_operating_cost": 29.0,
+        "operating_income": 3232.0,
+        "interest_expense": 390.0,
+        "nonoperating_cost": -18.0,
+        "pretax": 2861.0,
+        "tax": 608.0,
+        "net_income": 2253.0,
+        "diluted_eps": 3.14,
+        "diluted_shares": 717.6
+      },
+      "provenance": {
+        "revenue": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "TOTAL REVENUES"
+        },
+        "franchise_revenue": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Revenues from franchised restaurants"
+        },
+        "company_revenue": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Sales by Company-owned and operated restaurants"
+        },
+        "other_revenue": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other revenues"
+        },
+        "franchise_cost": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Franchised restaurants-occupancy expenses"
+        },
+        "company_cost": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Company-owned and operated restaurant expenses"
+        },
+        "other_restaurant_cost": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other restaurant expenses"
+        },
+        "sga_da": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Depreciation and amortization"
+        },
+        "sga_other": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other"
+        },
+        "other_operating_cost": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Other operating (income) expense, net"
+        },
+        "operating_income": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "OPERATING INCOME"
+        },
+        "interest_expense": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Interest expense"
+        },
+        "nonoperating_cost": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Nonoperating (income) expense, net"
+        },
+        "pretax": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Income before provision for income taxes"
+        },
+        "tax": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Provision for income taxes"
+        },
+        "net_income": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "NET INCOME"
+        },
+        "diluted_eps": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "EARNINGS PER SHARE-DILUTED"
+        },
+        "diluted_shares": {
+          "file": "reports/MCD-2026-Q2-earnings-release.html",
+          "table": "Quarterly consolidated income statement",
+          "row": "Weighted average shares outstanding-diluted"
+        },
+        "basic_eps": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:EarningsPerShareBasic",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "basic_shares": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:WeightedAverageNumberOfSharesOutstandingBasic",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "cash": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:CashAndCashEquivalentsAtCarryingValue",
+          "instant": "2026-06-30"
+        },
+        "receivables": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:AccountsNotesAndLoansReceivableNetCurrent",
+          "instant": "2026-06-30"
+        },
+        "inventory": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:InventoryNet",
+          "instant": "2026-06-30"
+        },
+        "current_assets": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:AssetsCurrent",
+          "instant": "2026-06-30"
+        },
+        "ppe": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:PropertyPlantAndEquipmentNet",
+          "instant": "2026-06-30"
+        },
+        "goodwill": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:Goodwill",
+          "instant": "2026-06-30"
+        },
+        "rou_assets": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseRightOfUseAsset",
+          "instant": "2026-06-30"
+        },
+        "assets": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:Assets",
+          "instant": "2026-06-30"
+        },
+        "current_liabilities": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:LiabilitiesCurrent",
+          "instant": "2026-06-30"
+        },
+        "long_debt": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:LongTermDebtNoncurrent",
+          "instant": "2026-06-30"
+        },
+        "lease_current": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityCurrent",
+          "instant": "2026-06-30"
+        },
+        "lease_noncurrent": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:OperatingLeaseLiabilityNoncurrent",
+          "instant": "2026-06-30"
+        },
+        "equity": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:StockholdersEquity",
+          "instant": "2026-06-30"
+        },
+        "retained_earnings": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:RetainedEarningsAccumulatedDeficit",
+          "instant": "2026-06-30"
+        },
+        "treasury_stock": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:TreasuryStockValue",
+          "instant": "2026-06-30"
+        },
+        "intangibles": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:FiniteLivedIntangibleAssetsNet",
+          "instant": "2026-06-30"
+        },
+        "short_debt": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:ShortTermBorrowings",
+          "instant": "2026-06-30"
+        },
+        "current_debt": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:LongTermDebtCurrent",
+          "instant": "2026-06-30"
+        },
+        "cfo": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInOperatingActivities",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "capex": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "da": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:DepreciationAndAmortization",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "dividends_paid": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:PaymentsOfDividendsCommonStock",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "buybacks": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "cfi": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInInvestingActivities",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        },
+        "cff": {
+          "file": "reports/MCD-2026-Q2-10-Q.html",
+          "tag": "us-gaap:NetCashProvidedByUsedInFinancingActivities",
+          "start": "2026-04-01",
+          "end": "2026-06-30"
+        }
+      },
+      "revenue": 7099.0,
+      "franchise_revenue": 4393.0,
+      "company_revenue": 2525.0,
+      "other_revenue": 182.0,
+      "franchise_cost": 680.0,
+      "company_cost": 2138.0,
+      "other_restaurant_cost": 163.0,
+      "sga_da": 111.0,
+      "sga_other": 706.0,
+      "other_operating_cost": -37.0,
+      "operating_income": 3338.0,
+      "interest_expense": 409.0,
+      "nonoperating_cost": -6.0,
+      "pretax": 2936.0,
+      "tax": 574.0,
+      "net_income": 2362.0,
+      "diluted_eps": 3.32,
+      "diluted_shares": 711.1,
+      "basic_eps": 3.33,
+      "basic_shares": 709.1,
+      "cash": 822.0,
+      "receivables": 2485.0,
+      "inventory": 58.0,
+      "current_assets": 4345.0,
+      "ppe": 28479.0,
+      "goodwill": 3347.0,
+      "rou_assets": 14459.0,
+      "assets": 59920.0,
+      "current_liabilities": 4018.0,
+      "long_debt": 39863.0,
+      "lease_current": 690.0,
+      "lease_noncurrent": 14039.0,
+      "equity": -1023.0,
+      "retained_earnings": 71987.0,
+      "treasury_stock": 80527.0,
+      "intangibles": null,
+      "short_debt": null,
+      "current_debt": null,
+      "cfo": 2807.0,
+      "capex": 831.0,
+      "da": 565.0,
+      "dividends_paid": 1317.0,
+      "buybacks": 856.0,
+      "cfi": -868.0,
+      "cff": -2387.0,
+      "debt": 39863.0,
+      "debt_definition": "Reported debt carrying amount; operating lease liabilities excluded.",
+      "liabilities": 60943.0,
+      "noncurrent_assets": 55575.0,
+      "net_debt": 39041.0,
+      "leases": 14729.0,
+      "sga": 817.0,
+      "restaurant_cost": 2981.0,
+      "restaurant_profit": 4118.0,
+      "franchise_profit": 3713.0,
+      "company_profit": 387.0,
+      "ebitda": 3903.0,
+      "fcf": 1976.0,
+      "nonoperating_income": 6.0,
+      "net_financial_income": -403.0,
+      "operating_margin": 0.47020707141850965,
+      "net_margin": 0.3327229187209466,
+      "restaurant_margin": 0.5800817016481195,
+      "ebitda_margin": 0.5497957458797014,
+      "franchise_margin": 0.8452082859094013,
+      "company_margin": 0.15326732673267326,
+      "fcf_margin": 0.27834906324834485,
+      "fcf_conversion": 0.8365791701947503,
+      "debt_assets": 0.6652703604806408,
+      "liabilities_assets": 1.0170727636849133,
+      "current_ratio": 1.0813837730214038,
+      "interest_coverage": 8.161369193154034,
+      "debt_equity": null,
+      "net_debt_equity": null,
+      "us_comps": 0.8,
+      "iom_comps": 1.5,
+      "idl_comps": 1.9,
+      "global_comps": 1.3,
+      "restaurants": 46028.0
+    }
+  ],
+  "checks": [
+    {
+      "quarter": "2023-Q3",
+      "check": "revenue_streams",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2023-Q3",
+      "check": "income_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2023-Q3",
+      "check": "tax_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2023-Q4",
+      "check": "revenue_streams",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2023-Q4",
+      "check": "income_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2023-Q4",
+      "check": "tax_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q1",
+      "check": "revenue_streams",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q1",
+      "check": "income_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q1",
+      "check": "tax_bridge",
+      "difference_usd_millions": 1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q2",
+      "check": "revenue_streams",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q2",
+      "check": "income_bridge",
+      "difference_usd_millions": 1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q2",
+      "check": "tax_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q3",
+      "check": "revenue_streams",
+      "difference_usd_millions": -1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q3",
+      "check": "income_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q3",
+      "check": "tax_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q4",
+      "check": "revenue_streams",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q4",
+      "check": "income_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2024-Q4",
+      "check": "tax_bridge",
+      "difference_usd_millions": -1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q1",
+      "check": "revenue_streams",
+      "difference_usd_millions": 1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q1",
+      "check": "income_bridge",
+      "difference_usd_millions": -1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q1",
+      "check": "tax_bridge",
+      "difference_usd_millions": 1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q2",
+      "check": "revenue_streams",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q2",
+      "check": "income_bridge",
+      "difference_usd_millions": -1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q2",
+      "check": "tax_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q3",
+      "check": "revenue_streams",
+      "difference_usd_millions": 1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q3",
+      "check": "income_bridge",
+      "difference_usd_millions": 1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q3",
+      "check": "tax_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q4",
+      "check": "revenue_streams",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q4",
+      "check": "income_bridge",
+      "difference_usd_millions": 1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2025-Q4",
+      "check": "tax_bridge",
+      "difference_usd_millions": -1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2026-Q1",
+      "check": "revenue_streams",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2026-Q1",
+      "check": "income_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2026-Q1",
+      "check": "tax_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    },
+    {
+      "quarter": "2026-Q2",
+      "check": "revenue_streams",
+      "difference_usd_millions": -1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2026-Q2",
+      "check": "income_bridge",
+      "difference_usd_millions": -1.0,
+      "pass": true
+    },
+    {
+      "quarter": "2026-Q2",
+      "check": "tax_bridge",
+      "difference_usd_millions": 0.0,
+      "pass": true
+    }
+  ],
+  "notes": [
+    "Q4 earnings come directly from the quarterly earnings release; Q4 cash flows and total D&A are FY less 9M.",
+    "Cash-flow total D&A is used for EBITDA; the D&A line within SG&A is only a subset and must not be substituted.",
+    "Restaurant contribution = revenue less restaurant operating/occupancy costs; this is an analytical subtotal, not a reported GAAP gross profit.",
+    "Debt/Equity and Net Debt/Equity are N/M when equity is non-positive; missing fields remain null.",
+    "Source documents round USD amounts to millions (2023 releases also use tenths); small bridges can differ by USD 1 million.",
+    "Revenue and expenses are quarterly flows, balance sheet values are quarter-end stocks; comparisons do not mix these grains.",
+    "Quarterly basic EPS and basic shares unavailable in the annual filing remain null; annual EPS is never subtracted to infer Q4 EPS.",
+    "FX transaction income is included in nonoperating income/expense; a consolidated standalone FX P/L is not consistently separately disclosed."
+  ]
+}
