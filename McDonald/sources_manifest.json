@@ -1,9 +1,9 @@
 {
   "company": "McDonald's Corporation",
   "ticker": "NYSE:MCD",
-  "as_of": "2026-10-20",
-  "coverage": "2023 Q3–2026 Q2",
-  "scope": "Latest 12 disclosed quarters; Q4 releases also include full-year statements.",
+  "as_of": "2026-12-25",
+  "coverage": "2023 Q3–2026 Q3",
+  "scope": "Latest 13 disclosed quarters; Q4 releases also include full-year statements.",
   "reports": [
     {
       "quarter": "2023-Q3",
@@ -100,6 +100,14 @@
       "document_type": "Official quarterly earnings release (HTML)",
       "bytes": 106876,
       "sha256": "b925db7f313b664d0b376b8ed7e5ae607aa8fa337a6075d359db606415c999d7"
+    },
+    {
+      "quarter": "2026-Q3",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000080/exhibit991-9302026.htm",
+      "local_file": "reports/MCD-2026-Q3-earnings-release.html",
+      "document_type": "Official quarterly earnings release (HTML)",
+      "bytes": 177125,
+      "sha256": "69345eb8f4054ea0b7cdccb5d1415fc70dbcb26aadc48687d89942742c5696ea"
     }
   ],
   "filings": [
@@ -376,6 +384,29 @@
           "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/08/07/63908/000006390826000073/document/10Q06302026.pdf",
           "bytes": 565530,
           "sha256": "de00167d17b36a893e65bac62b12e641898183408c44a5943818653fb6252bb1"
+        }
+      ]
+    },
+    {
+      "quarter": "2026-Q3",
+      "form": "10-Q",
+      "period_end": "2026-09-30",
+      "filing_date": "2026-11-06",
+      "accession": "000006390826000083",
+      "files": [
+        {
+          "local_file": "reports/MCD-2026-Q3-10-Q.html",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/mcd-20260930.htm",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/11/06/63908/000006390826000083/document/mcd-20260930.htm",
+          "bytes": 1556077,
+          "sha256": "7a901fac1bf55acffeaa9457c819dc21121e594bdc3a0c498447e87fee6fb3c5"
+        },
+        {
+          "local_file": "reports/MCD-2026-Q3-10-Q.pdf",
+          "source_url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000083/10Q09302026.pdf",
+          "download_url": "https://d1f19qmytqk9eo.cloudfront.net/edgar0105/2026/11/06/63908/000006390826000083/document/10Q09302026.pdf",
+          "bytes": 576263,
+          "sha256": "19851dfb88cb86a034018b56b71417306ef5172597d6b10ef7fd9a3c265d6e7c"
         }
       ]
     }

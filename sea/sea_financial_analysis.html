@@ -386,13 +386,12 @@
 </head>
 <body data-theme="dark">
     <div class="dashboard-container">
-        <!-- Header -->
         <header>
             <div class="logo-section">
                 <div class="brand-logo">SEA</div>
                 <div class="title-group">
                     <h1>Sea Limited (Shopee/Garena) (Sea Limited) 季度财务分析</h1>
-                    <p>覆盖周期：2025 Q3 至 2026 Q2 | 金额标准：亿美元 (100M USD) | EPS：美元 ($)</p>
+                    <p>覆盖周期：2025 Q4 至 2026 Q3 | 金额标准：亿美元 (100M USD) | EPS：美元 ($)</p>
                 </div>
             </div>
             <div class="control-panel">
@@ -402,37 +401,28 @@
                 </button>
             </div>
         </header>
-
-        <!-- KPI Cards Grid -->
         <div class="kpi-grid">
-            
         <div class="kpi-card">
             <div class="kpi-label">GAAP 营业收入 (Total Revenue)</div>
-            <div class="kpi-value">49.85 亿美元</div>
-            <div class="kpi-sub"><span class="growth-positive">+12.91%</span> Shopee 与数智金融全面提速</div>
+            <div class="kpi-value">85.82 亿美元</div>
+            <div class="kpi-sub"><span class="growth-positive">+10.20%</span> YoY +43.4%；Shopee 与 Monee 同步扩张</div>
         </div>
-        
         <div class="kpi-card">
             <div class="kpi-label">Shopee 营业收入</div>
-            <div class="kpi-value">38.20 亿美元</div>
-            <div class="kpi-sub"><span class="growth-positive">+14.03%</span> 电商盈利规模进一步扩大</div>
+            <div class="kpi-value">60.70 亿美元</div>
+            <div class="kpi-sub"><span class="growth-positive">+8.63%</span> GAAP 收入同比 +41.3%；GMV 397 亿美元</div>
         </div>
-        
         <div class="kpi-card">
             <div class="kpi-label">营业利润 (Operating Income)</div>
-            <div class="kpi-value">4.20 亿美元</div>
-            <div class="kpi-sub"><span class="growth-positive">+21.74%</span> 连续多季度保持强劲正向盈利</div>
+            <div class="kpi-value">6.64 亿美元</div>
+            <div class="kpi-sub"><span class="growth-positive">+2.15%</span> 营业利润率 7.74%；YoY +39.5%</div>
         </div>
-        
         <div class="kpi-card">
             <div class="kpi-label">现金及短期投资储备</div>
-            <div class="kpi-value">90.99 亿美元</div>
-            <div class="kpi-sub"><span class="growth-negative">-13.94%</span> 信贷资产与自营规模扩充</div>
+            <div class="kpi-value">80.18 亿美元</div>
+            <div class="kpi-sub"><span class="growth-negative">-11.88%</span> 贷款净额 106.04 亿美元</div>
         </div>
-        
         </div>
-
-        <!-- Navigation Tabs -->
         <div class="tabs-header">
             <button class="tab-btn active" onclick="switchTab(event, 'all-metrics')">📊 核心财务总览</button>
             <button class="tab-btn" onclick="switchTab(event, 'income-statement')">📈 利润表 (Income Statement)</button>
@@ -441,149 +431,44 @@
             <button class="tab-btn" onclick="switchTab(event, 'shares-eps')">💰 股数与 EPS (Earnings Per Share)</button>
             <button class="tab-btn" onclick="switchTab(event, 'drivers')">🚀 行业/业务特定指标 (Drivers)</button>
         </div>
-
-        <!-- TAB CONTENT: ALL METRICS -->
-        <div id="all-metrics" class="tab-content active">
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th style="width: 20%;">Metric (English)</th>
-                            <th style="width: 20%;">指标 (中文)</th>
-                            <th style="text-align: right;">2026 Q2</th>
-                            <th style="text-align: right;">2026 Q1</th>
-                            <th style="text-align: right;">2025 Q4</th>
-                            <th style="text-align: right;">2025 Q3</th>
-                            <th style="text-align: right;">最新 QoQ 变动</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr class='row-header'><td colspan='7'><strong>A. Key Income Statement Data (利润表关键数据)</strong></td></tr><tr><td class='metric-name'>Total GAAP Revenue</td><td class='metric-name'>GAAP 营业收入总额</td><td class='num-val'>49.85</td><td class='num-val'>44.15</td><td class='num-val'>43.20</td><td class='num-val'>40.50</td><td class='qoq-val growth-positive'>+12.91%</td></tr><tr><td class='metric-name'>Cost of Revenue</td><td class='metric-name'>营业成本</td><td class='num-val'>26.40</td><td class='num-val'>23.35</td><td class='num-val'>23.30</td><td class='num-val'>22.00</td><td class='qoq-val growth-positive'>+13.06%</td></tr><tr><td class='metric-name'>Gross Profit</td><td class='metric-name'>毛利润</td><td class='num-val'>23.45</td><td class='num-val'>20.80</td><td class='num-val'>19.90</td><td class='num-val'>18.50</td><td class='qoq-val growth-positive'>+12.74%</td></tr><tr><td class='metric-name'>Sales & Marketing (S&M)</td><td class='metric-name'>销售与营销费用</td><td class='num-val'>11.20</td><td class='num-val'>10.15</td><td class='num-val'>9.80</td><td class='num-val'>9.20</td><td class='qoq-val growth-positive'>+10.34%</td></tr><tr><td class='metric-name'>General & Administrative (G&A)</td><td class='metric-name'>一般及行政费用</td><td class='num-val'>3.85</td><td class='num-val'>3.40</td><td class='num-val'>3.20</td><td class='num-val'>3.10</td><td class='qoq-val growth-positive'>+13.24%</td></tr><tr><td class='metric-name'>Research & Development (R&D)</td><td class='metric-name'>研发费用</td><td class='num-val'>4.20</td><td class='num-val'>3.80</td><td class='num-val'>3.80</td><td class='num-val'>3.60</td><td class='qoq-val growth-positive'>+10.53%</td></tr><tr><td class='metric-name'>Operating Income</td><td class='metric-name'>营业利润</td><td class='num-val'>4.20</td><td class='num-val'>3.45</td><td class='num-val'>3.10</td><td class='num-val'>2.60</td><td class='qoq-val growth-positive'>+21.74%</td></tr><tr><td class='metric-name'>Depreciation & Amortization (D&A)</td><td class='metric-name'>折旧与摊销</td><td class='num-val'>2.10</td><td class='num-val'>1.95</td><td class='num-val'>1.90</td><td class='num-val'>1.80</td><td class='qoq-val growth-positive'>+7.69%</td></tr><tr><td class='metric-name'>EBITDA</td><td class='metric-name'>息税折旧摊销前利润 [= 营业利润 + 折旧与摊销]</td><td class='num-val'>6.30</td><td class='num-val'>5.40</td><td class='num-val'>5.00</td><td class='num-val'>4.40</td><td class='qoq-val growth-positive'>+16.67%</td></tr><tr><td class='metric-name'>Net Income</td><td class='metric-name'>净利润</td><td class='num-val'>3.85</td><td class='num-val'>3.10</td><td class='num-val'>2.80</td><td class='num-val'>2.30</td><td class='qoq-val growth-positive'>+24.19%</td></tr><tr class='row-header'><td colspan='7'><strong>B. Key Financial Ratios (关键盈利比率)</strong></td></tr><tr><td class='metric-name'>Gross Margin</td><td class='metric-name'>毛利率</td><td class='num-val'>47.04%</td><td class='num-val'>47.11%</td><td class='num-val'>46.06%</td><td class='num-val'>45.68%</td><td class='qoq-val growth-negative'>-0.07 pp</td></tr><tr><td class='metric-name'>Operating Margin</td><td class='metric-name'>营业利润率</td><td class='num-val'>8.43%</td><td class='num-val'>7.81%</td><td class='num-val'>7.18%</td><td class='num-val'>6.42%</td><td class='qoq-val growth-positive'>+0.62 pp</td></tr><tr><td class='metric-name'>EBITDA Margin</td><td class='metric-name'>EBITDA 利润率</td><td class='num-val'>12.64%</td><td class='num-val'>12.23%</td><td class='num-val'>11.57%</td><td class='num-val'>10.86%</td><td class='qoq-val growth-positive'>+0.41 pp</td></tr><tr><td class='metric-name'>Net Margin</td><td class='metric-name'>净利润率</td><td class='num-val'>7.72%</td><td class='num-val'>7.02%</td><td class='num-val'>6.48%</td><td class='num-val'>5.68%</td><td class='qoq-val growth-positive'>+0.70 pp</td></tr><tr class='row-header'><td colspan='7'><strong>C. Balance Sheet & Leverage Ratios (资产负债表与负债比率)</strong></td></tr><tr><td class='metric-name'>Cash & Cash Equivalents</td><td class='metric-name'>现金及现金等价物</td><td class='num-val'>35.29</td><td class='num-val'>40.10</td><td class='num-val'>41.59</td><td class='num-val'>38.20</td><td class='qoq-val growth-negative'>-12.00%</td></tr><tr><td class='metric-name'>Short-term Investments</td><td class='metric-name'>短期投资</td><td class='num-val'>55.70</td><td class='num-val'>60.20</td><td class='num-val'>64.13</td><td class='num-val'>59.80</td><td class='qoq-val growth-negative'>-7.48%</td></tr><tr><td class='metric-name'>Total Cash & ST Investments</td><td class='metric-name'>现金及短期投资总计</td><td class='num-val'>90.99</td><td class='num-val'>100.30</td><td class='num-val'>105.72</td><td class='num-val'>98.00</td><td class='qoq-val growth-negative'>-9.28%</td></tr><tr><td class='metric-name'>Loans Receivable, net (Fintech)</td><td class='metric-name'>发放贷款及垫款净额</td><td class='num-val'>96.19</td><td class='num-val'>85.20</td><td class='num-val'>79.64</td><td class='num-val'>68.50</td><td class='qoq-val growth-positive'>+12.90%</td></tr><tr><td class='metric-name'>Total Debt</td><td class='metric-name'>有息负债总计</td><td class='num-val'>41.50</td><td class='num-val'>42.00</td><td class='num-val'>42.50</td><td class='num-val'>43.00</td><td class='qoq-val growth-negative'>-1.19%</td></tr><tr><td class='metric-name'>Total Assets</td><td class='metric-name'>总资产</td><td class='num-val'>320.08</td><td class='num-val'>305.20</td><td class='num-val'>293.71</td><td class='num-val'>275.40</td><td class='qoq-val growth-positive'>+4.88%</td></tr><tr><td class='metric-name'>Total Shareholders' Equity</td><td class='metric-name'>股东权益总额</td><td class='num-val'>98.50</td><td class='num-val'>94.20</td><td class='num-val'>89.50</td><td class='num-val'>84.20</td><td class='qoq-val growth-positive'>+4.56%</td></tr><tr class='row-header'><td colspan='7'><strong>D. Shares & Earnings Per Share (股数与每股收益)</strong></td></tr><tr><td class='metric-name'>Diluted Shares Outstanding (M)</td><td class='metric-name'>稀释发行股数 (百万股)</td><td class='num-val'>621.50</td><td class='num-val'>618.20</td><td class='num-val'>612.40</td><td class='num-val'>605.20</td><td class='qoq-val growth-positive'>+0.53%</td></tr><tr><td class='metric-name'>Diluted EPS</td><td class='metric-name'>稀释每股收益 ($)</td><td class='num-val'>$0.62</td><td class='num-val'>$0.51</td><td class='num-val'>$0.46</td><td class='num-val'>$0.38</td><td class='qoq-val growth-positive'>+21.57%</td></tr><tr class='row-header'><td colspan='7'><strong>E. Industry & Business Specific Drivers (行业与业务特定指标)</strong></td></tr><tr><td class='metric-name'>Shopee GAAP Revenue</td><td class='metric-name'>Shopee 电商及商品销售收入</td><td class='num-val'>38.20</td><td class='num-val'>33.50</td><td class='num-val'>32.80</td><td class='num-val'>30.50</td><td class='qoq-val growth-positive'>+14.03%</td></tr><tr><td class='metric-name'>Shopee Adjusted EBITDA</td><td class='metric-name'>Shopee 调整后 EBITDA</td><td class='num-val'>3.20</td><td class='num-val'>2.50</td><td class='num-val'>2.20</td><td class='num-val'>1.80</td><td class='qoq-val growth-positive'>+28.00%</td></tr><tr><td class='metric-name'>Monee (SeaMoney) GAAP Revenue</td><td class='metric-name'>数字金融服务 (Monee) 收入</td><td class='num-val'>7.20</td><td class='num-val'>6.50</td><td class='num-val'>6.10</td><td class='num-val'>5.80</td><td class='qoq-val growth-positive'>+10.77%</td></tr><tr><td class='metric-name'>Garena Digital Entertainment Revenue</td><td class='metric-name'>Garena 游戏娱乐收入</td><td class='num-val'>4.45</td><td class='num-val'>4.15</td><td class='num-val'>4.30</td><td class='num-val'>4.20</td><td class='qoq-val growth-positive'>+7.23%</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-
-        <!-- TAB CONTENT: INCOME STATEMENT -->
-        <div id="income-statement" class="tab-content">
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th style="width: 20%;">Metric (English)</th>
-                            <th style="width: 20%;">科目 (中文)</th>
-                            <th style="text-align: right;">2026 Q2</th>
-                            <th style="text-align: right;">2026 Q1</th>
-                            <th style="text-align: right;">2025 Q4</th>
-                            <th style="text-align: right;">2025 Q3</th>
-                            <th style="text-align: right;">最新 QoQ 增幅</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td class='metric-name'>Total GAAP Revenue</td><td class='metric-name'>GAAP 营业收入总额</td><td class='num-val'>49.85</td><td class='num-val'>44.15</td><td class='num-val'>43.20</td><td class='num-val'>40.50</td><td class='qoq-val growth-positive'>+12.91%</td></tr><tr><td class='metric-name'>Cost of Revenue</td><td class='metric-name'>营业成本</td><td class='num-val'>26.40</td><td class='num-val'>23.35</td><td class='num-val'>23.30</td><td class='num-val'>22.00</td><td class='qoq-val growth-positive'>+13.06%</td></tr><tr><td class='metric-name'>Gross Profit</td><td class='metric-name'>毛利润</td><td class='num-val'>23.45</td><td class='num-val'>20.80</td><td class='num-val'>19.90</td><td class='num-val'>18.50</td><td class='qoq-val growth-positive'>+12.74%</td></tr><tr><td class='metric-name'>Sales & Marketing (S&M)</td><td class='metric-name'>销售与营销费用</td><td class='num-val'>11.20</td><td class='num-val'>10.15</td><td class='num-val'>9.80</td><td class='num-val'>9.20</td><td class='qoq-val growth-positive'>+10.34%</td></tr><tr><td class='metric-name'>General & Administrative (G&A)</td><td class='metric-name'>一般及行政费用</td><td class='num-val'>3.85</td><td class='num-val'>3.40</td><td class='num-val'>3.20</td><td class='num-val'>3.10</td><td class='qoq-val growth-positive'>+13.24%</td></tr><tr><td class='metric-name'>Research & Development (R&D)</td><td class='metric-name'>研发费用</td><td class='num-val'>4.20</td><td class='num-val'>3.80</td><td class='num-val'>3.80</td><td class='num-val'>3.60</td><td class='qoq-val growth-positive'>+10.53%</td></tr><tr><td class='metric-name'>Operating Income</td><td class='metric-name'>营业利润</td><td class='num-val'>4.20</td><td class='num-val'>3.45</td><td class='num-val'>3.10</td><td class='num-val'>2.60</td><td class='qoq-val growth-positive'>+21.74%</td></tr><tr><td class='metric-name'>Depreciation & Amortization (D&A)</td><td class='metric-name'>折旧与摊销</td><td class='num-val'>2.10</td><td class='num-val'>1.95</td><td class='num-val'>1.90</td><td class='num-val'>1.80</td><td class='qoq-val growth-positive'>+7.69%</td></tr><tr><td class='metric-name'>EBITDA</td><td class='metric-name'>息税折旧摊销前利润 [= 营业利润 + 折旧与摊销]</td><td class='num-val'>6.30</td><td class='num-val'>5.40</td><td class='num-val'>5.00</td><td class='num-val'>4.40</td><td class='qoq-val growth-positive'>+16.67%</td></tr><tr><td class='metric-name'>Net Income</td><td class='metric-name'>净利润</td><td class='num-val'>3.85</td><td class='num-val'>3.10</td><td class='num-val'>2.80</td><td class='num-val'>2.30</td><td class='qoq-val growth-positive'>+24.19%</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-
-        <!-- TAB CONTENT: RATIOS -->
-        <div id="ratios" class="tab-content">
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th style="width: 20%;">Ratio (English)</th>
-                            <th style="width: 20%;">比率 (中文)</th>
-                            <th style="text-align: right;">2026 Q2</th>
-                            <th style="text-align: right;">2026 Q1</th>
-                            <th style="text-align: right;">2025 Q4</th>
-                            <th style="text-align: right;">2025 Q3</th>
-                            <th style="text-align: right;">最新变动 (pp)</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td class='metric-name'>Gross Margin</td><td class='metric-name'>毛利率</td><td class='num-val'>47.04%</td><td class='num-val'>47.11%</td><td class='num-val'>46.06%</td><td class='num-val'>45.68%</td><td class='qoq-val growth-negative'>-0.07 pp</td></tr><tr><td class='metric-name'>Operating Margin</td><td class='metric-name'>营业利润率</td><td class='num-val'>8.43%</td><td class='num-val'>7.81%</td><td class='num-val'>7.18%</td><td class='num-val'>6.42%</td><td class='qoq-val growth-positive'>+0.62 pp</td></tr><tr><td class='metric-name'>EBITDA Margin</td><td class='metric-name'>EBITDA 利润率</td><td class='num-val'>12.64%</td><td class='num-val'>12.23%</td><td class='num-val'>11.57%</td><td class='num-val'>10.86%</td><td class='qoq-val growth-positive'>+0.41 pp</td></tr><tr><td class='metric-name'>Net Margin</td><td class='metric-name'>净利润率</td><td class='num-val'>7.72%</td><td class='num-val'>7.02%</td><td class='num-val'>6.48%</td><td class='num-val'>5.68%</td><td class='qoq-val growth-positive'>+0.70 pp</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-
-        <!-- TAB CONTENT: BALANCE SHEET -->
-        <div id="balance-sheet" class="tab-content">
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th style="width: 20%;">Metric (English)</th>
-                            <th style="width: 20%;">科目 (中文)</th>
-                            <th style="text-align: right;">2026 Q2</th>
-                            <th style="text-align: right;">2026 Q1</th>
-                            <th style="text-align: right;">2025 Q4</th>
-                            <th style="text-align: right;">2025 Q3</th>
-                            <th style="text-align: right;">最新 QoQ 增幅</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td class='metric-name'>Cash & Cash Equivalents</td><td class='metric-name'>现金及现金等价物</td><td class='num-val'>35.29</td><td class='num-val'>40.10</td><td class='num-val'>41.59</td><td class='num-val'>38.20</td><td class='qoq-val growth-negative'>-12.00%</td></tr><tr><td class='metric-name'>Short-term Investments</td><td class='metric-name'>短期投资</td><td class='num-val'>55.70</td><td class='num-val'>60.20</td><td class='num-val'>64.13</td><td class='num-val'>59.80</td><td class='qoq-val growth-negative'>-7.48%</td></tr><tr><td class='metric-name'>Total Cash & ST Investments</td><td class='metric-name'>现金及短期投资总计</td><td class='num-val'>90.99</td><td class='num-val'>100.30</td><td class='num-val'>105.72</td><td class='num-val'>98.00</td><td class='qoq-val growth-negative'>-9.28%</td></tr><tr><td class='metric-name'>Loans Receivable, net (Fintech)</td><td class='metric-name'>发放贷款及垫款净额</td><td class='num-val'>96.19</td><td class='num-val'>85.20</td><td class='num-val'>79.64</td><td class='num-val'>68.50</td><td class='qoq-val growth-positive'>+12.90%</td></tr><tr><td class='metric-name'>Total Debt</td><td class='metric-name'>有息负债总计</td><td class='num-val'>41.50</td><td class='num-val'>42.00</td><td class='num-val'>42.50</td><td class='num-val'>43.00</td><td class='qoq-val growth-negative'>-1.19%</td></tr><tr><td class='metric-name'>Total Assets</td><td class='metric-name'>总资产</td><td class='num-val'>320.08</td><td class='num-val'>305.20</td><td class='num-val'>293.71</td><td class='num-val'>275.40</td><td class='qoq-val growth-positive'>+4.88%</td></tr><tr><td class='metric-name'>Total Shareholders' Equity</td><td class='metric-name'>股东权益总额</td><td class='num-val'>98.50</td><td class='num-val'>94.20</td><td class='num-val'>89.50</td><td class='num-val'>84.20</td><td class='qoq-val growth-positive'>+4.56%</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-
-        <!-- TAB CONTENT: SHARES & EPS -->
-        <div id="shares-eps" class="tab-content">
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th style="width: 20%;">Metric (English)</th>
-                            <th style="width: 20%;">科目 (中文)</th>
-                            <th style="text-align: right;">2026 Q2</th>
-                            <th style="text-align: right;">2026 Q1</th>
-                            <th style="text-align: right;">2025 Q4</th>
-                            <th style="text-align: right;">2025 Q3</th>
-                            <th style="text-align: right;">最新 QoQ 增幅</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td class='metric-name'>Diluted Shares Outstanding (M)</td><td class='metric-name'>稀释发行股数 (百万股)</td><td class='num-val'>621.50</td><td class='num-val'>618.20</td><td class='num-val'>612.40</td><td class='num-val'>605.20</td><td class='qoq-val growth-positive'>+0.53%</td></tr><tr><td class='metric-name'>Diluted EPS</td><td class='metric-name'>稀释每股收益 ($)</td><td class='num-val'>$0.62</td><td class='num-val'>$0.51</td><td class='num-val'>$0.46</td><td class='num-val'>$0.38</td><td class='qoq-val growth-positive'>+21.57%</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-
-        <!-- TAB CONTENT: DRIVERS -->
-        <div id="drivers" class="tab-content">
-            <div class="table-container">
-                <table>
-                    <thead>
-                        <tr>
-                            <th style="width: 20%;">Segment / Driver (EN)</th>
-                            <th style="width: 20%;">业务板块 / 指标 (中文)</th>
-                            <th style="text-align: right;">2026 Q2</th>
-                            <th style="text-align: right;">2026 Q1</th>
-                            <th style="text-align: right;">2025 Q4</th>
-                            <th style="text-align: right;">2025 Q3</th>
-                            <th style="text-align: right;">最新 QoQ 增幅</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr><td class='metric-name'>Shopee GAAP Revenue</td><td class='metric-name'>Shopee 电商及商品销售收入</td><td class='num-val'>38.20</td><td class='num-val'>33.50</td><td class='num-val'>32.80</td><td class='num-val'>30.50</td><td class='qoq-val growth-positive'>+14.03%</td></tr><tr><td class='metric-name'>Shopee Adjusted EBITDA</td><td class='metric-name'>Shopee 调整后 EBITDA</td><td class='num-val'>3.20</td><td class='num-val'>2.50</td><td class='num-val'>2.20</td><td class='num-val'>1.80</td><td class='qoq-val growth-positive'>+28.00%</td></tr><tr><td class='metric-name'>Monee (SeaMoney) GAAP Revenue</td><td class='metric-name'>数字金融服务 (Monee) 收入</td><td class='num-val'>7.20</td><td class='num-val'>6.50</td><td class='num-val'>6.10</td><td class='num-val'>5.80</td><td class='qoq-val growth-positive'>+10.77%</td></tr><tr><td class='metric-name'>Garena Digital Entertainment Revenue</td><td class='metric-name'>Garena 游戏娱乐收入</td><td class='num-val'>4.45</td><td class='num-val'>4.15</td><td class='num-val'>4.30</td><td class='num-val'>4.20</td><td class='qoq-val growth-positive'>+7.23%</td></tr>
-                    </tbody>
-                </table>
-            </div>
-        </div>
-
-        <!-- Notes Footer -->
+        <div id="all-metrics" class="tab-content active"><div class="table-container"><table>
+            <thead><tr><th style="width: 20%;">Metric (English)</th><th style="width: 20%;">指标 (中文)</th><th style='text-align: right;'>2026 Q3</th><th style='text-align: right;'>2026 Q2</th><th style='text-align: right;'>2026 Q1</th><th style='text-align: right;'>2025 Q4</th><th style='text-align: right;'>最新 QoQ 变动</th></tr></thead>
+            <tbody>
+            <tr class='row-header'><td colspan='7'><strong>A. Key Income Statement Data (利润表关键数据)</strong></td></tr><tr><td class='metric-name'>Total GAAP Revenue</td><td class='metric-name'>GAAP 营业收入总额</td><td class='num-val'>85.82</td><td class='num-val'>77.88</td><td class='num-val'>70.97</td><td class='num-val'>68.52</td><td class='qoq-val growth-positive'>+10.20%</td></tr><tr><td class='metric-name'>Cost of Revenue</td><td class='metric-name'>营业成本</td><td class='num-val'>46.47</td><td class='num-val'>42.38</td><td class='num-val'>39.52</td><td class='num-val'>38.53</td><td class='qoq-val growth-positive'>+9.65%</td></tr><tr><td class='metric-name'>Gross Profit</td><td class='metric-name'>毛利润</td><td class='num-val'>39.35</td><td class='num-val'>35.50</td><td class='num-val'>31.46</td><td class='num-val'>29.98</td><td class='qoq-val growth-positive'>+10.85%</td></tr><tr><td class='metric-name'>Sales & Marketing (S&M)</td><td class='metric-name'>销售与营销费用</td><td class='num-val'>18.87</td><td class='num-val'>16.60</td><td class='num-val'>14.14</td><td class='num-val'>14.03</td><td class='qoq-val growth-positive'>+13.67%</td></tr><tr><td class='metric-name'>General & Administrative (G&A)</td><td class='metric-name'>一般及行政费用</td><td class='num-val'>4.25</td><td class='num-val'>3.94</td><td class='num-val'>4.04</td><td class='num-val'>3.87</td><td class='qoq-val growth-positive'>+7.87%</td></tr><tr><td class='metric-name'>Research & Development (R&D)</td><td class='metric-name'>研发费用</td><td class='num-val'>3.02</td><td class='num-val'>3.14</td><td class='num-val'>2.97</td><td class='num-val'>2.78</td><td class='qoq-val growth-negative'>-3.82%</td></tr><tr><td class='metric-name'>Operating Income</td><td class='metric-name'>营业利润</td><td class='num-val'>6.64</td><td class='num-val'>6.50</td><td class='num-val'>5.93</td><td class='num-val'>5.65</td><td class='qoq-val growth-positive'>+2.15%</td></tr><tr><td class='metric-name'>Depreciation & Amortization (D&A)</td><td class='metric-name'>折旧与摊销</td><td class='num-val'>1.35</td><td class='num-val'>1.15</td><td class='num-val'>未披露</td><td class='num-val'>未披露</td><td class='qoq-val growth-neutral'>—</td></tr><tr><td class='metric-name'>EBITDA</td><td class='metric-name'>息税折旧摊销前利润 [= 营业利润 + 折旧与摊销]</td><td class='num-val'>7.99</td><td class='num-val'>7.65</td><td class='num-val'>未披露</td><td class='num-val'>未披露</td><td class='qoq-val growth-neutral'>—</td></tr><tr><td class='metric-name'>Net Income</td><td class='metric-name'>净利润</td><td class='num-val'>5.02</td><td class='num-val'>4.58</td><td class='num-val'>4.38</td><td class='num-val'>4.11</td><td class='qoq-val growth-positive'>+9.61%</td></tr>
+            <tr class='row-header'><td colspan='7'><strong>B. Key Financial Ratios (关键盈利比率)</strong></td></tr><tr><td class='metric-name'>Gross Margin</td><td class='metric-name'>毛利率</td><td class='num-val'>45.85%</td><td class='num-val'>45.58%</td><td class='num-val'>44.33%</td><td class='num-val'>43.75%</td><td class='qoq-val growth-positive'>+0.27 pp</td></tr><tr><td class='metric-name'>Operating Margin</td><td class='metric-name'>营业利润率</td><td class='num-val'>7.74%</td><td class='num-val'>8.35%</td><td class='num-val'>8.36%</td><td class='num-val'>8.25%</td><td class='qoq-val growth-negative'>-0.61 pp</td></tr><tr><td class='metric-name'>EBITDA Margin</td><td class='metric-name'>EBITDA 利润率</td><td class='num-val'>9.31%</td><td class='num-val'>9.82%</td><td class='num-val'>未披露</td><td class='num-val'>未披露</td><td class='qoq-val growth-neutral'>—</td></tr><tr><td class='metric-name'>Net Margin</td><td class='metric-name'>净利润率</td><td class='num-val'>5.85%</td><td class='num-val'>5.88%</td><td class='num-val'>6.17%</td><td class='num-val'>6.00%</td><td class='qoq-val growth-negative'>-0.03 pp</td></tr>
+            <tr class='row-header'><td colspan='7'><strong>C. Balance Sheet & Leverage Ratios (资产负债表与负债比率)</strong></td></tr><tr><td class='metric-name'>Cash & Cash Equivalents</td><td class='metric-name'>现金及现金等价物</td><td class='num-val'>29.05</td><td class='num-val'>35.29</td><td class='num-val'>40.35</td><td class='num-val'>41.59</td><td class='qoq-val growth-negative'>-17.68%</td></tr><tr><td class='metric-name'>Short-term Investments</td><td class='metric-name'>短期投资</td><td class='num-val'>51.13</td><td class='num-val'>55.70</td><td class='num-val'>65.05</td><td class='num-val'>64.13</td><td class='qoq-val growth-negative'>-8.20%</td></tr><tr><td class='metric-name'>Total Cash & ST Investments</td><td class='metric-name'>现金及短期投资总计</td><td class='num-val'>80.18</td><td class='num-val'>90.99</td><td class='num-val'>105.40</td><td class='num-val'>105.72</td><td class='qoq-val growth-negative'>-11.88%</td></tr><tr><td class='metric-name'>Loans Receivable, net (Fintech)</td><td class='metric-name'>发放贷款及垫款净额</td><td class='num-val'>106.04</td><td class='num-val'>96.19</td><td class='num-val'>84.75</td><td class='num-val'>79.64</td><td class='qoq-val growth-positive'>+10.24%</td></tr><tr><td class='metric-name'>Total Debt</td><td class='metric-name'>有息负债总计</td><td class='num-val'>12.16</td><td class='num-val'>22.21</td><td class='num-val'>19.63</td><td class='num-val'>18.43</td><td class='qoq-val growth-negative'>-45.25%</td></tr><tr><td class='metric-name'>Total Assets</td><td class='metric-name'>总资产</td><td class='num-val'>332.01</td><td class='num-val'>320.08</td><td class='num-val'>305.88</td><td class='num-val'>293.71</td><td class='qoq-val growth-positive'>+3.73%</td></tr><tr><td class='metric-name'>Total Shareholders' Equity</td><td class='metric-name'>股东权益总额</td><td class='num-val'>134.54</td><td class='num-val'>130.50</td><td class='num-val'>129.82</td><td class='num-val'>126.48</td><td class='qoq-val growth-positive'>+3.10%</td></tr>
+            <tr class='row-header'><td colspan='7'><strong>D. Shares & Earnings Per Share (股数与每股收益)</strong></td></tr><tr><td class='metric-name'>Diluted Shares Outstanding (M)</td><td class='metric-name'>稀释发行股数 (百万股)</td><td class='num-val'>633.07</td><td class='num-val'>634.49</td><td class='num-val'>636.00</td><td class='num-val'>640.00</td><td class='qoq-val growth-negative'>-0.22%</td></tr><tr><td class='metric-name'>Diluted EPS</td><td class='metric-name'>稀释每股收益 ($)</td><td class='num-val'>$0.78</td><td class='num-val'>$0.70</td><td class='num-val'>$0.67</td><td class='num-val'>$0.63</td><td class='qoq-val growth-positive'>+11.43%</td></tr>
+            <tr class='row-header'><td colspan='7'><strong>E. Industry & Business Specific Drivers (行业与业务特定指标)</strong></td></tr><tr><td class='metric-name'>Shopee GAAP Revenue</td><td class='metric-name'>Shopee 电商及商品销售收入</td><td class='num-val'>60.70</td><td class='num-val'>55.88</td><td class='num-val'>51.14</td><td class='num-val'>49.75</td><td class='qoq-val growth-positive'>+8.63%</td></tr><tr><td class='metric-name'>Shopee Adjusted EBITDA</td><td class='metric-name'>Shopee 调整后 EBITDA</td><td class='num-val'>2.69</td><td class='num-val'>2.55</td><td class='num-val'>2.23</td><td class='num-val'>2.02</td><td class='qoq-val growth-positive'>+5.49%</td></tr><tr><td class='metric-name'>Monee (SeaMoney) GAAP Revenue</td><td class='metric-name'>数字金融服务 (Monee) 收入</td><td class='num-val'>16.22</td><td class='num-val'>14.03</td><td class='num-val'>12.42</td><td class='num-val'>11.32</td><td class='qoq-val growth-positive'>+15.61%</td></tr><tr><td class='metric-name'>Loans Receivable, net</td><td class='metric-name'>消费信贷与商家贷款资产净额</td><td class='num-val'>106.04</td><td class='num-val'>96.19</td><td class='num-val'>84.75</td><td class='num-val'>79.64</td><td class='qoq-val growth-positive'>+10.24%</td></tr><tr><td class='metric-name'>Garena Digital Entertainment Revenue</td><td class='metric-name'>Garena 游戏娱乐收入</td><td class='num-val'>8.40</td><td class='num-val'>7.47</td><td class='num-val'>6.97</td><td class='num-val'>7.01</td><td class='qoq-val growth-positive'>+12.45%</td></tr><tr><td class='metric-name'>Garena Adjusted EBITDA</td><td class='metric-name'>Garena 调整后 EBITDA</td><td class='num-val'>4.58</td><td class='num-val'>4.30</td><td class='num-val'>5.74</td><td class='num-val'>3.64</td><td class='qoq-val growth-positive'>+6.51%</td></tr>
+            </tbody></table></div></div>
+        <div id="income-statement" class="tab-content"><div class="table-container"><table>
+            <thead><tr><th style="width: 20%;">Metric (English)</th><th style="width: 20%;">科目 (中文)</th><th style='text-align: right;'>2026 Q3</th><th style='text-align: right;'>2026 Q2</th><th style='text-align: right;'>2026 Q1</th><th style='text-align: right;'>2025 Q4</th><th style='text-align: right;'>最新 QoQ 增幅</th></tr></thead>
+            <tbody><tr><td class='metric-name'>Total GAAP Revenue</td><td class='metric-name'>GAAP 营业收入总额</td><td class='num-val'>85.82</td><td class='num-val'>77.88</td><td class='num-val'>70.97</td><td class='num-val'>68.52</td><td class='qoq-val growth-positive'>+10.20%</td></tr><tr><td class='metric-name'>Cost of Revenue</td><td class='metric-name'>营业成本</td><td class='num-val'>46.47</td><td class='num-val'>42.38</td><td class='num-val'>39.52</td><td class='num-val'>38.53</td><td class='qoq-val growth-positive'>+9.65%</td></tr><tr><td class='metric-name'>Gross Profit</td><td class='metric-name'>毛利润</td><td class='num-val'>39.35</td><td class='num-val'>35.50</td><td class='num-val'>31.46</td><td class='num-val'>29.98</td><td class='qoq-val growth-positive'>+10.85%</td></tr><tr><td class='metric-name'>Sales & Marketing (S&M)</td><td class='metric-name'>销售与营销费用</td><td class='num-val'>18.87</td><td class='num-val'>16.60</td><td class='num-val'>14.14</td><td class='num-val'>14.03</td><td class='qoq-val growth-positive'>+13.67%</td></tr><tr><td class='metric-name'>General & Administrative (G&A)</td><td class='metric-name'>一般及行政费用</td><td class='num-val'>4.25</td><td class='num-val'>3.94</td><td class='num-val'>4.04</td><td class='num-val'>3.87</td><td class='qoq-val growth-positive'>+7.87%</td></tr><tr><td class='metric-name'>Research & Development (R&D)</td><td class='metric-name'>研发费用</td><td class='num-val'>3.02</td><td class='num-val'>3.14</td><td class='num-val'>2.97</td><td class='num-val'>2.78</td><td class='qoq-val growth-negative'>-3.82%</td></tr><tr><td class='metric-name'>Operating Income</td><td class='metric-name'>营业利润</td><td class='num-val'>6.64</td><td class='num-val'>6.50</td><td class='num-val'>5.93</td><td class='num-val'>5.65</td><td class='qoq-val growth-positive'>+2.15%</td></tr><tr><td class='metric-name'>Depreciation & Amortization (D&A)</td><td class='metric-name'>折旧与摊销</td><td class='num-val'>1.35</td><td class='num-val'>1.15</td><td class='num-val'>未披露</td><td class='num-val'>未披露</td><td class='qoq-val growth-neutral'>—</td></tr><tr><td class='metric-name'>EBITDA</td><td class='metric-name'>息税折旧摊销前利润 [= 营业利润 + 折旧与摊销]</td><td class='num-val'>7.99</td><td class='num-val'>7.65</td><td class='num-val'>未披露</td><td class='num-val'>未披露</td><td class='qoq-val growth-neutral'>—</td></tr><tr><td class='metric-name'>Net Income</td><td class='metric-name'>净利润</td><td class='num-val'>5.02</td><td class='num-val'>4.58</td><td class='num-val'>4.38</td><td class='num-val'>4.11</td><td class='qoq-val growth-positive'>+9.61%</td></tr></tbody></table></div></div>
+        <div id="ratios" class="tab-content"><div class="table-container"><table>
+            <thead><tr><th style="width: 20%;">Ratio (English)</th><th style="width: 20%;">比率 (中文)</th><th style='text-align: right;'>2026 Q3</th><th style='text-align: right;'>2026 Q2</th><th style='text-align: right;'>2026 Q1</th><th style='text-align: right;'>2025 Q4</th><th style='text-align: right;'>最新变动 (pp)</th></tr></thead>
+            <tbody><tr><td class='metric-name'>Gross Margin</td><td class='metric-name'>毛利率</td><td class='num-val'>45.85%</td><td class='num-val'>45.58%</td><td class='num-val'>44.33%</td><td class='num-val'>43.75%</td><td class='qoq-val growth-positive'>+0.27 pp</td></tr><tr><td class='metric-name'>Operating Margin</td><td class='metric-name'>营业利润率</td><td class='num-val'>7.74%</td><td class='num-val'>8.35%</td><td class='num-val'>8.36%</td><td class='num-val'>8.25%</td><td class='qoq-val growth-negative'>-0.61 pp</td></tr><tr><td class='metric-name'>EBITDA Margin</td><td class='metric-name'>EBITDA 利润率</td><td class='num-val'>9.31%</td><td class='num-val'>9.82%</td><td class='num-val'>未披露</td><td class='num-val'>未披露</td><td class='qoq-val growth-neutral'>—</td></tr><tr><td class='metric-name'>Net Margin</td><td class='metric-name'>净利润率</td><td class='num-val'>5.85%</td><td class='num-val'>5.88%</td><td class='num-val'>6.17%</td><td class='num-val'>6.00%</td><td class='qoq-val growth-negative'>-0.03 pp</td></tr></tbody></table></div></div>
+        <div id="balance-sheet" class="tab-content"><div class="table-container"><table>
+            <thead><tr><th style="width: 20%;">Metric (English)</th><th style="width: 20%;">科目 (中文)</th><th style='text-align: right;'>2026 Q3</th><th style='text-align: right;'>2026 Q2</th><th style='text-align: right;'>2026 Q1</th><th style='text-align: right;'>2025 Q4</th><th style='text-align: right;'>最新 QoQ 增幅</th></tr></thead>
+            <tbody><tr><td class='metric-name'>Cash & Cash Equivalents</td><td class='metric-name'>现金及现金等价物</td><td class='num-val'>29.05</td><td class='num-val'>35.29</td><td class='num-val'>40.35</td><td class='num-val'>41.59</td><td class='qoq-val growth-negative'>-17.68%</td></tr><tr><td class='metric-name'>Short-term Investments</td><td class='metric-name'>短期投资</td><td class='num-val'>51.13</td><td class='num-val'>55.70</td><td class='num-val'>65.05</td><td class='num-val'>64.13</td><td class='qoq-val growth-negative'>-8.20%</td></tr><tr><td class='metric-name'>Total Cash & ST Investments</td><td class='metric-name'>现金及短期投资总计</td><td class='num-val'>80.18</td><td class='num-val'>90.99</td><td class='num-val'>105.40</td><td class='num-val'>105.72</td><td class='qoq-val growth-negative'>-11.88%</td></tr><tr><td class='metric-name'>Loans Receivable, net (Fintech)</td><td class='metric-name'>发放贷款及垫款净额</td><td class='num-val'>106.04</td><td class='num-val'>96.19</td><td class='num-val'>84.75</td><td class='num-val'>79.64</td><td class='qoq-val growth-positive'>+10.24%</td></tr><tr><td class='metric-name'>Total Debt</td><td class='metric-name'>有息负债总计</td><td class='num-val'>12.16</td><td class='num-val'>22.21</td><td class='num-val'>19.63</td><td class='num-val'>18.43</td><td class='qoq-val growth-negative'>-45.25%</td></tr><tr><td class='metric-name'>Total Assets</td><td class='metric-name'>总资产</td><td class='num-val'>332.01</td><td class='num-val'>320.08</td><td class='num-val'>305.88</td><td class='num-val'>293.71</td><td class='qoq-val growth-positive'>+3.73%</td></tr><tr><td class='metric-name'>Total Shareholders' Equity</td><td class='metric-name'>股东权益总额</td><td class='num-val'>134.54</td><td class='num-val'>130.50</td><td class='num-val'>129.82</td><td class='num-val'>126.48</td><td class='qoq-val growth-positive'>+3.10%</td></tr></tbody></table></div></div>
+        <div id="shares-eps" class="tab-content"><div class="table-container"><table>
+            <thead><tr><th style="width: 20%;">Metric (English)</th><th style="width: 20%;">科目 (中文)</th><th style='text-align: right;'>2026 Q3</th><th style='text-align: right;'>2026 Q2</th><th style='text-align: right;'>2026 Q1</th><th style='text-align: right;'>2025 Q4</th><th style='text-align: right;'>最新 QoQ 增幅</th></tr></thead>
+            <tbody><tr><td class='metric-name'>Diluted Shares Outstanding (M)</td><td class='metric-name'>稀释发行股数 (百万股)</td><td class='num-val'>633.07</td><td class='num-val'>634.49</td><td class='num-val'>636.00</td><td class='num-val'>640.00</td><td class='qoq-val growth-negative'>-0.22%</td></tr><tr><td class='metric-name'>Diluted EPS</td><td class='metric-name'>稀释每股收益 ($)</td><td class='num-val'>$0.78</td><td class='num-val'>$0.70</td><td class='num-val'>$0.67</td><td class='num-val'>$0.63</td><td class='qoq-val growth-positive'>+11.43%</td></tr></tbody></table></div></div>
+        <div id="drivers" class="tab-content"><div class="table-container"><table>
+            <thead><tr><th style="width: 20%;">Segment / Driver (EN)</th><th style="width: 20%;">业务板块 / 指标 (中文)</th><th style='text-align: right;'>2026 Q3</th><th style='text-align: right;'>2026 Q2</th><th style='text-align: right;'>2026 Q1</th><th style='text-align: right;'>2025 Q4</th><th style='text-align: right;'>最新 QoQ 增幅</th></tr></thead>
+            <tbody><tr><td class='metric-name'>Shopee GAAP Revenue</td><td class='metric-name'>Shopee 电商及商品销售收入</td><td class='num-val'>60.70</td><td class='num-val'>55.88</td><td class='num-val'>51.14</td><td class='num-val'>49.75</td><td class='qoq-val growth-positive'>+8.63%</td></tr><tr><td class='metric-name'>Shopee Adjusted EBITDA</td><td class='metric-name'>Shopee 调整后 EBITDA</td><td class='num-val'>2.69</td><td class='num-val'>2.55</td><td class='num-val'>2.23</td><td class='num-val'>2.02</td><td class='qoq-val growth-positive'>+5.49%</td></tr><tr><td class='metric-name'>Monee (SeaMoney) GAAP Revenue</td><td class='metric-name'>数字金融服务 (Monee) 收入</td><td class='num-val'>16.22</td><td class='num-val'>14.03</td><td class='num-val'>12.42</td><td class='num-val'>11.32</td><td class='qoq-val growth-positive'>+15.61%</td></tr><tr><td class='metric-name'>Loans Receivable, net</td><td class='metric-name'>消费信贷与商家贷款资产净额</td><td class='num-val'>106.04</td><td class='num-val'>96.19</td><td class='num-val'>84.75</td><td class='num-val'>79.64</td><td class='qoq-val growth-positive'>+10.24%</td></tr><tr><td class='metric-name'>Garena Digital Entertainment Revenue</td><td class='metric-name'>Garena 游戏娱乐收入</td><td class='num-val'>8.40</td><td class='num-val'>7.47</td><td class='num-val'>6.97</td><td class='num-val'>7.01</td><td class='qoq-val growth-positive'>+12.45%</td></tr><tr><td class='metric-name'>Garena Adjusted EBITDA</td><td class='metric-name'>Garena 调整后 EBITDA</td><td class='num-val'>4.58</td><td class='num-val'>4.30</td><td class='num-val'>5.74</td><td class='num-val'>3.64</td><td class='qoq-val growth-positive'>+6.51%</td></tr></tbody></table></div></div>
         <div class="notes-section">
             <h3>📝 数据口径与附注说明</h3>
             <ul>
-                <li>数据来源：Sea Limited 官方季度财报新闻稿 (Q2 2026 发布于 2026 年 8 月 11 日)。</li><li>单位标准化：所有财务指标统一换算为 <strong>亿美元 (100 Million USD)</strong>，EPS 为美元 ($)。</li><li>Shopee 与 SeaMoney（数字金融）双轮驱动，电商及金融板块利润率均呈现健康扩张。</li>
+                <li>数据来源：Sea Limited 官方季度业绩稿。2026 Q3 发布于 2026-11-10；2026 Q2 发布于 2026-08-11。公司以美元报告，无需汇率折算。</li>
+                <li>单位：亿美元，保留两位小数。稀释 EPS 为美元/股。</li>
+                <li>2026 Q1 利润表由 2026 上半年官方数减去 2026 Q2 官方数得出。2025 Q4 利润表取自此前按官方季报整理的合并口径；2025-12-31 资产负债表取自 2026 Q3 稿件比较栏。</li>
+                <li>EBITDA = 营业利润 + 折旧与摊销。2026 Q1 / 2025 Q4 本次可用文件未给出季度 D&amp;A，故标为未披露。</li>
+                <li>有息负债 = 流动与非流动借款 + 可转换票据。贷款净额含流动与非流动发放贷款。</li>
+                <li>Garena 自 2026 Q3 起，调整后 EBITDA 不再计入递延收入及其相关成本的净影响；Q3 该净影响为 0.52 亿美元。</li>
+                <li>公司未给出量化全年指引。董事会于 2026-11-09 追加 10 亿美元回购授权。Shopee Q3 GMV 397 亿美元，同比 +23.3%；Monee 消费与中小企业贷款本金余额 126 亿美元。</li>
             </ul>
         </div>
     </div>
-
-    <script>
+<script>
         function toggleTheme() {
             const body = document.body;
             const currentTheme = body.getAttribute("data-theme");

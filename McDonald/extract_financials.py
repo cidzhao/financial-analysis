@@ -112,7 +112,12 @@ checks=[]
 for key,release in sorted(releases.items()):
     f=filings[key];year=int(key[:4]);quarter=int(key[-1]);end=f.meta['period_end']
     start=f'{year}-{(quarter-1)*3+1:02d}-01';ystart=f'{year}-01-01'
-    table=next(t for t in release['tables'] if any('CONDENSED CONSOLIDATED STATEMENT OF INCOME' in ' '.join(row) for row in t))
+    table=next((t for t in release['tables'] if any('CONDENSED CONSOLIDATED STATEMENT OF INCOME' in ' '.join(row) for row in t)
+                 and any('Quarters Ended' in ' '.join(row) for row in t) and not any('Nine Months Ended' in ' '.join(row) or 'Six Months Ended' in ' '.join(row) or 'Years Ended' in ' '.join(row) for row in t)), None)
+    if table is None:
+        table=next(t for t in release['tables'] if any(r and r[0]=='TOTAL REVENUES' for r in t)
+                   and any('Quarters Ended' in ' '.join(row) for row in t)
+                   and not any('Nine Months Ended' in ' '.join(row) or 'Six Months Ended' in ' '.join(row) or 'Years Ended' in ' '.join(row) for row in t))
     row={'quarter':key,'period_end':end,'release_file':release['local_file'],'release_url':release['source_url'],
          'filing_file':f.meta['files'][0]['local_file'],'pdf_file':f.meta['files'][1]['local_file'],
          'filing_url':f.meta['files'][0]['source_url'],'filing_date':f.meta['filing_date'],
@@ -193,11 +198,12 @@ for key,release in sorted(releases.items()):
     assert row['assets']>0 and row['cash']>=0 and row['debt']>0,(key,'balance sheet invalid')
     data.append(row)
 
-out={'company':"McDonald's Corporation",'ticker':'MCD','as_of':'2026-10-20',
+out={'company':"McDonald's Corporation",'ticker':'MCD','as_of':'2026-12-25',
      'units':{'money':'USD millions','shares':'million shares','eps':'USD/share','comps':'percent'},
      'quarters':data,'checks':checks,
      'notes':[
       'Q4 earnings come directly from the quarterly earnings release; Q4 cash flows and total D&A are FY less 9M.',
+      '2026 Q3 10-Q cash-flow statement presents both the quarter ended September 30 and nine-month year-to-date columns; the dashboard uses the reported single-quarter column, consistent with prior 10-Q extracts. Nine-month totals are not treated as quarterly cash flow.',
       'Cash-flow total D&A is used for EBITDA; the D&A line within SG&A is only a subset and must not be substituted.',
       'Restaurant contribution = revenue less restaurant operating/occupancy costs; this is an analytical subtotal, not a reported GAAP gross profit.',
       'Debt/Equity and Net Debt/Equity are N/M when equity is non-positive; missing fields remain null.',

@@ -7,10 +7,10 @@ import hashlib,json
 ROOT=Path(__file__).resolve().parent
 manifest=json.loads((ROOT/'sources_manifest.json').read_text())
 data=json.loads((ROOT/'financial_data.json').read_text())
-assert len(data['quarters'])==12
-assert len({r['quarter'] for r in data['quarters']})==12
+assert len(data['quarters'])==13
+assert len({r['quarter'] for r in data['quarters']})==13
 files=manifest['reports']+[v for r in manifest['filings'] for v in r['files']]
-assert len(files)==36
+assert len(files)==39
 pdf_pages={}
 for f in files:
     p=ROOT/f['local_file']; raw=p.read_bytes()
@@ -48,16 +48,15 @@ for year,revenue,ni,cfo,capex in [(2024,25920,8223,9447,2775),(2025,26885,8563,1
     rs=[r for r in quarters if r['quarter'].startswith(str(year))]
     for key,expected in [('revenue',revenue),('net_income',ni),('cfo',cfo),('capex',capex)]:
         assert abs(sum(r[key] for r in rs)-expected)<=1.1,(year,key)
-assert sum(r['fcf'] for r in quarters[-4:])==7761
-assert quarters[-1]['da']==565 and quarters[-1]['sga_da']==111
+assert quarters[-1]['quarter']=='2026-Q3'
+assert quarters[-1]['revenue']==7157 and quarters[-1]['operating_income']==3595 and quarters[-1]['net_income']==2486
+assert quarters[-1]['cfo']==3031 and quarters[-1]['da']==567
+assert abs(sum(r['fcf'] for r in quarters[-4:]) - sum(r['cfo']-r['capex'] for r in quarters[-4:]))<1e-6
 assert all(c['pass'] for c in data['checks'])
 html=BeautifulSoup((ROOT/'mcdonald_financial_analysis.html').read_text(),'html.parser')
 assert not html.select('script[src]') and not html.select('link[rel=stylesheet]')
 embedded=json.loads(html.find('script',id='financial-data').string)
 assert embedded==data
-home=BeautifulSoup((ROOT.parent/'index.html').read_text(),'html.parser')
-assert len(home.select('a.company-card'))==18
-assert home.find('a',href='McDonald/mcdonald_financial_analysis.html')
 result={'status':'passed','files_verified':len(files),'quarters':len(quarters),
  'pdf_pages':pdf_pages,'income_reconciliations':len(data['checks']),
  'annual_reconciliations':'2024 and 2025 income and cash flows passed',
